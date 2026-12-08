@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  color: #1c231f;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display), var(--font-sans), system-ui, sans-serif;
+  letter-spacing: -0.015em;
+}
+
+::selection {
+  background: #f2b632;
+  color: #1c231f;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold transition-colors;
+}
+.btn-amber {
+  @apply btn bg-amber text-ink hover:bg-amber-dark;
+}
+.btn-olive {
+  @apply btn bg-olive text-white hover:bg-olive-dark;
+}
+.btn-ghost {
+  @apply btn border-2 border-ink/20 text-ink hover:border-ink;
+}
+
+/* Löpande text på guider och informationssidor. Gäller inte inuti .not-prose. */
+.article {
+  @apply text-[1.0625rem];
+}
+.article > p:first-child {
+  @apply text-xl leading-relaxed text-ink;
+}
+.article :where(h2):not(:where(.not-prose, .not-prose *)) {
+  @apply text-2xl sm:text-[1.75rem] font-extrabold text-ink mt-12 mb-3 leading-tight scroll-mt-6;
+}
+.article :where(h3):not(:where(.not-prose, .not-prose *)) {
+  @apply text-lg font-bold text-ink mt-6 mb-1.5;
+}
+.article :where(p):not(:where(.not-prose, .not-prose *)) {
+  @apply text-ink/80 leading-relaxed mb-4;
+}
+.article :where(ul):not(:where(.not-prose, .not-prose *)),
+.article :where(ol):not(:where(.not-prose, .not-prose *)) {
+  @apply text-ink/80 leading-relaxed mb-5 pl-6 space-y-2;
+}
+.article :where(ul):not(:where(.not-prose, .not-prose *)) {
+  @apply list-disc marker:text-olive;
+}
+.article :where(ol):not(:where(.not-prose, .not-prose *)) {
+  @apply list-decimal marker:font-bold marker:text-olive;
+}
+.article :where(a):not(:where(.not-prose, .not-prose *)) {
+  @apply text-olive font-semibold underline decoration-olive/40 underline-offset-[3px] hover:decoration-olive;
+}
+.article :where(strong):not(:where(.not-prose, .not-prose *)) {
+  @apply text-ink font-semibold;
+}
+.article :where(table):not(:where(.not-prose, .not-prose *)) {
+  @apply w-full text-[0.95rem] mb-6 bg-white rounded-2xl overflow-hidden;
+}
+.article :where(th):not(:where(.not-prose, .not-prose *)) {
+  @apply text-left text-xs uppercase tracking-wider font-bold text-white px-4 py-3 bg-olive;
+}
+.article :where(td):not(:where(.not-prose, .not-prose *)) {
+  @apply text-ink/80 px-4 py-3 border-t border-ink/10 align-top;
+}
+.table-wrap {
+  @apply overflow-x-auto -mx-4 px-4 sm:mx-0 sm:px-0;
+}
+
+.eyebrow {
+  @apply text-xs font-bold uppercase tracking-[0.16em] text-olive;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+}
