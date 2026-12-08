@@ -1,75 +1,107 @@
 # Idéer till guider och faktaord
 
-Bocka av (flytta till "Klara") när de är publicerade. Sorterat ungefär efter sökvolym och affiliatepotential.
+Bocka av med `[x]` och sluggen när de är publicerade. Den dagliga rutinen (`docs/daglig-rutin.md`) tar
+den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och affiliatepotential.
 
 ## Guider
 
 ### Grunderna
-- [ ] Krisväska / go-bag: packlista om ni måste lämna hemmet
-- [ ] Hemberedskap i lägenhet (lite förvaringsutrymme)
-- [ ] Hemberedskap för barnfamiljer
-- [ ] Hemberedskap för äldre och personer med funktionsnedsättning
-- [ ] Beredskap för husdjur (hund och katt)
-- [ ] Skyddsrum: så hittar du närmaste och vad du tar med
-- [ ] Om krisen eller kriget kommer – sammanfattning av broschyren
-- [ ] Krisberedskap i fritidshuset / på landet
-- [ ] Beredskap i bilen på vintern
+- [x] Krisväska / go-bag: packlista om ni måste lämna hemmet → `krisvaska-packlista`
+- [x] Hemberedskap i lägenhet (lite förvaringsutrymme) → `hemberedskap-i-lagenhet`
+- [x] Hemberedskap för barnfamiljer → `hemberedskap-for-barnfamiljer`
+- [x] Hemberedskap för äldre och personer med funktionsnedsättning → `beredskap-for-aldre-och-funktionsnedsattning`
+- [x] Beredskap för husdjur (hund och katt) → `beredskap-for-husdjur`
+- [x] Skyddsrum: så hittar du närmaste och vad du tar med → `skyddsrum`
+- [x] Om krisen eller kriget kommer – sammanfattning av broschyren → `om-krisen-eller-kriget-kommer`
+- [x] Krisberedskap i fritidshuset / på landet → `beredskap-i-fritidshuset`
+- [x] Beredskap i bilen på vintern → `beredskap-i-bilen-pa-vintern`
 
 ### Vatten
-- [ ] Bästa vattendunken – jämförelse (affiliate)
-- [ ] Vattenfilter för kris: test och jämförelse (affiliate)
-- [ ] Egen brunn vid strömavbrott
-- [ ] Samla regnvatten
+- [x] Bästa vattendunken – jämförelse (affiliate) → `valj-vattendunk`
+- [x] Vattenfilter för kris: test och jämförelse (affiliate) → `vattenfilter-for-kris`
+- [x] Egen brunn vid strömavbrott → `egen-brunn-vid-stromavbrott`
+- [x] Samla regnvatten → `samla-regnvatten`
 
 ### Mat
-- [ ] Krismat som inte behöver tillagas – 30 exempel
-- [ ] Frystorkad mat: jämförelse av märken (affiliate)
-- [ ] Hållbarhet: hur länge håller konserver efter bäst före?
-- [ ] Krismeny för en vecka med inköpslista
-- [ ] Laga mat utan el: stormkök, gaskök, vedspis
-- [ ] Odla själv – grönsaker som ger mest
+- [x] Krismat som inte behöver tillagas – 30 exempel → `krismat-utan-tillagning`
+- [x] Frystorkad mat: jämförelse av märken (affiliate) → `frystorkad-mat`
+- [x] Hållbarhet: hur länge håller konserver efter bäst före? → `hallbarhet-bast-fore`
+- [x] Krismeny för en vecka med inköpslista → `krismeny-for-en-vecka`
+- [x] Laga mat utan el: stormkök, gaskök, vedspis → `laga-mat-utan-el`
+- [x] Odla själv – grönsaker som ger mest → `odla-sjalv-for-beredskap`
 
 ### Värme
-- [ ] Bästa gasolvärmaren för inomhusbruk (affiliate, försiktigt)
-- [ ] Braskamin som reservvärme – vad gäller?
-- [ ] Bästa vintersovsäcken för hemberedskap (affiliate)
+- [x] Bästa gasolvärmaren för inomhusbruk (affiliate, försiktigt) → `gasolvarmare-inomhus`
+- [x] Braskamin som reservvärme – vad gäller? → `braskamin-som-reservvarme`
+- [x] Bästa vintersovsäcken för hemberedskap (affiliate) → `valj-sovsack-for-beredskap`
 
 ### Kommunikation
-- [ ] Bästa vevradion – jämförelse (affiliate)
-- [ ] Kommunikationsradio: PMR, jaktradio och 27 MHz
-- [ ] Källkritik och desinformation i kris
+- [x] Bästa vevradion – jämförelse (affiliate) → `valj-vevradio`
+- [x] Kommunikationsradio: PMR, jaktradio och 27 MHz → `pmr-och-jaktradio`
+- [x] Källkritik och desinformation i kris → `kallkritik-i-kris`
 
 ### Pengar
-- [ ] Vilka sedlar och mynt gäller just nu?
-- [ ] Ekonomisk beredskap: buffert, försäkringar, viktiga papper
+- [x] Vilka sedlar och mynt gäller just nu? → `giltiga-sedlar-och-mynt`
+- [x] Ekonomisk beredskap: buffert, försäkringar, viktiga papper → `ekonomisk-beredskap`
 
 ### Ström och ljus
-- [ ] Bästa portabla kraftstationen (affiliate, hög provision)
-- [ ] Elverk för villan – storlek, inkoppling, säkerhet
-- [ ] Bästa pannlampan för hemberedskap (affiliate)
-- [ ] Solceller och batteri som reservkraft (länka till Smartstyra)
+- [x] Bästa portabla kraftstationen (affiliate, hög provision) → `valj-portabel-kraftstation`
+- [x] Elverk för villan – storlek, inkoppling, säkerhet → `elverk-for-villan`
+- [x] Bästa pannlampan för hemberedskap (affiliate) → `valj-pannlampa`
+- [x] Solceller och batteri som reservkraft (länka till Smartstyra) → `solceller-och-batteri-som-reservkraft`
 
 ### Hygien och hälsa
-- [ ] Första hjälpen-kurs: var och hur
-- [ ] Jodtabletter – vad gäller i Sverige?
+- [x] Första hjälpen-kurs: var och hur → `forsta-hjalpen-kurs`
+- [x] Jodtabletter – vad gäller i Sverige? → `jodtabletter`
 
 ## Faktaord att lägga till
-- [ ] Beredskapslarm, flyglarm
-- [ ] Krisväska
-- [ ] Hemvärnet, frivilliga försvarsorganisationer
-- [ ] Civilförsvarsförbundet
-- [ ] Totalförsvarsplikt
+- [x] Beredskapslarm, flyglarm → `/fakta/beredskapslarm, /fakta/flyglarm`
+- [x] Krisväska → `/fakta/krisvaska`
+- [x] Hemvärnet, frivilliga försvarsorganisationer → `/fakta/hemvarnet`
+- [x] Civilförsvarsförbundet → `/fakta/civilforsvarsforbundet`
+- [x] Totalförsvarsplikt → `/fakta/totalforsvarsplikt`
 - [ ] T-röd / rödsprit
-- [ ] Gasol
-- [ ] mAh och Wh
-- [ ] LiFePO4
-- [ ] Kalium­jodid
-- [ ] Räddningsfilt
-- [ ] PMR-radio
-- [ ] Bäst före / sista förbrukningsdag
-- [ ] Desinformation
-- [ ] Krisinformation.se
-- [ ] Beredskapsveckan
+- [x] Gasol → `/fakta/gasol`
+- [x] mAh och Wh → `/fakta/wattimme`
+- [x] LiFePO4 → `/fakta/lifepo4`
+- [x] Kalium­jodid → `/fakta/kaliumjodid`
+- [x] Räddningsfilt → `/fakta/raddningsfilt`
+- [x] PMR-radio → `/fakta/pmr-radio`
+- [x] Bäst före / sista förbrukningsdag → `/fakta/bast-fore`
+- [x] Desinformation → `/fakta/desinformation`
+- [x] Krisinformation.se → `/fakta/krisinformation-se`
+- [x] Beredskapsveckan → `/fakta/beredskapsveckan`
+
+## Nya idéer (att skriva)
+
+### Guider
+- [ ] Ved: hur mycket behövs för en vecka och hur du förvarar den
+- [ ] Hemberedskap på budget – det viktigaste för under 1 000 kr
+- [ ] Batterier för beredskap: AA, AAA och laddbara – vad håller längst?
+- [ ] Viktiga papper och kopior: vad ska finnas i pärmen?
+- [ ] Krisplan för familjen – mötesplats, kontaktlista och roller
+- [ ] Stearinljus, värmeljus och brandsäkerhet vid strömavbrott
+- [ ] Översvämning: så skyddar du huset och vad du gör efteråt
+- [ ] Värmebölja och torka – beredskap på sommaren
+- [ ] Skogsbrand nära hemmet: förbered dig och utrym rätt
+- [ ] Stormar: förbered huset och tomten
+- [ ] Mobilen i kris: spara batteri, offline-kartor och nödnummer
+- [ ] Vad gör kommunen i en kris? Trygghetspunkter, nödvatten och information
+- [ ] Ficklampa eller lykta – vilket ljus är bäst vid strömavbrott? (affiliate)
+- [ ] Vattenrenare och kokning: hur länge ska vatten koka?
+- [ ] Bränsle hemma: vad du får förvara av bensin, fotogen och T-röd
+
+### Faktaord
+- [ ] Krigsplacering
+- [ ] Allmän tjänsteplikt
+- [ ] Faran över
+- [ ] Utrymning
+- [ ] Evakuering
+- [ ] Inverterelverk
+- [ ] Lumen
+- [ ] Komforttemperatur (sovsäck)
+- [ ] Frivilliga försvarsorganisationer
+- [ ] Sotning
 
 ## Klara
 - [x] Hemberedskap för en vecka

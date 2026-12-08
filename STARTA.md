@@ -40,8 +40,9 @@ byggs automatiskt från datan.
 1. Lägg till guiden i `GUIDES` i `src/lib/guides.ts` (slug, titel, beskrivning 100–160 tecken, ämne, datum, lästid).
 2. Skapa `src/content/guider/<slug>.tsx` – kopiera en befintlig guide. Exportera `sources` (källor) och innehållet.
    Produktkort: `<Products ids={["vevradio"]} />`, faktarutor: `<Callout>`, vanliga frågor: `<Faq>`.
-3. Registrera filen i `src/content/guider/index.ts`.
+3. Kör `node scripts/gen-content-index.mjs` så registreras filen i `src/content/guider/index.ts`.
 4. Länka gärna guiden från faktaord via `guides: [...]` i `src/lib/fakta.ts`.
+5. Kontrollera med `node scripts/check-seo.mjs` (källor, länkar, beskrivningar, produkter).
 
 ## Lägga till ett faktaord
 

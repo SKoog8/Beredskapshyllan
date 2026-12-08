@@ -4,7 +4,11 @@ Svensk sajt (beredskapshyllan.se) om hemberedskap/prepping: vatten, mat, värme,
 hygien. Next.js + Tailwind på Vercel, samma upplägg som Smartstyra. Se `STARTA.md` för uppbyggnaden.
 
 Mål: stor, SEO-optimerad faktabas + guider, intäkter via affiliate (se `docs/affiliate.md`).
-Nya ämnen till guider och faktaord står i `docs/guide-ideer.md`.
+Nya ämnen till guider och faktaord står i `docs/guide-ideer.md`. En ny guide publiceras automatiskt varje
+morgon enligt `docs/daglig-rutin.md`.
+
+Innan du committar: `node scripts/check-seo.mjs && npx tsc --noEmit && npm run build`. Efter en ny
+guidefil: `node scripts/gen-content-index.mjs`.
 
 ## Riktlinjer för innehåll
 

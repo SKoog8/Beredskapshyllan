@@ -6,7 +6,12 @@
       "name": "Vevradio med solcell och ficklampa",
       "topic": "kommunikation",
       "summary": "Fungerar utan batterier och el: veva eller ladda i solen. Ofta med ficklampa och USB-uttag för en nödladdning av mobilen.",
-      "lookFor": ["FM-mottagning (för P4)", "Vev och solcell, gärna även USB-laddning", "Inbyggd ficklampa", "Tydlig frekvensskala eller display"],
+      "lookFor": [
+        "FM-mottagning (för P4)",
+        "Vev och solcell, gärna även USB-laddning",
+        "Inbyggd ficklampa",
+        "Tydlig frekvensskala eller display"
+      ],
       "amazon": "https://www.amazon.se/s?k=vevradio+solcell"
     },
     {
@@ -14,7 +19,12 @@
       "name": "Batteriradio med FM",
       "topic": "kommunikation",
       "summary": "En enkel radio på vanliga AA-batterier räcker långt. Bättre ljud och mottagning än många vevradioapparater.",
-      "lookFor": ["Går på AA- eller AAA-batterier", "FM, gärna även DAB+", "Lång batteritid", "Teleskopantenn"],
+      "lookFor": [
+        "Går på AA- eller AAA-batterier",
+        "FM, gärna även DAB+",
+        "Lång batteritid",
+        "Teleskopantenn"
+      ],
       "amazon": "https://www.amazon.se/s?k=batteriradio+fm"
     },
     {
@@ -22,7 +32,12 @@
       "name": "Vattendunk 10–20 liter med tappkran",
       "topic": "vatten",
       "summary": "För att lagra vatten hemma och hämta nödvatten. Välj livsmedelsgodkänd plast och flera mindre dunkar hellre än en stor.",
-      "lookFor": ["Livsmedelsgodkänd", "Tappkran och bärhandtag", "Stel eller hopfällbar efter förvaringsplats", "10 liter är lättare att bära än 20"],
+      "lookFor": [
+        "Livsmedelsgodkänd",
+        "Tappkran och bärhandtag",
+        "Stel eller hopfällbar efter förvaringsplats",
+        "10 liter är lättare att bära än 20"
+      ],
       "amazon": "https://www.amazon.se/s?k=vattendunk+tappkran+livsmedel"
     },
     {
@@ -30,7 +45,12 @@
       "name": "Portabelt vattenfilter",
       "topic": "vatten",
       "summary": "Gör vatten från sjö eller bäck drickbart genom att filtrera bort bakterier och parasiter. Ett bra komplement till lagrat vatten.",
-      "lookFor": ["Filtrerar bort bakterier och parasiter (kontrollera om virus ingår)", "Kapacitet i liter innan filtret byts", "Går att backspola", "Passar på vanliga PET-flaskor"],
+      "lookFor": [
+        "Filtrerar bort bakterier och parasiter (kontrollera om virus ingår)",
+        "Kapacitet i liter innan filtret byts",
+        "Går att backspola",
+        "Passar på vanliga PET-flaskor"
+      ],
       "amazon": "https://www.amazon.se/s?k=vattenfilter+friluftsliv"
     },
     {
@@ -38,7 +58,12 @@
       "name": "Vattenreningstabletter",
       "topic": "vatten",
       "summary": "Små, billiga och lätta att lagra. Desinficerar vatten när du inte kan koka det.",
-      "lookFor": ["Klordioxid eller klor", "Tydlig dosering per liter", "Hållbarhetsdatum", "Förpackning för minst 50 liter"],
+      "lookFor": [
+        "Klordioxid eller klor",
+        "Tydlig dosering per liter",
+        "Hållbarhetsdatum",
+        "Förpackning för minst 50 liter"
+      ],
       "amazon": "https://www.amazon.se/s?k=vattenreningstabletter"
     },
     {
@@ -46,7 +71,12 @@
       "name": "Stormkök för sprit eller gas",
       "topic": "mat",
       "summary": "Koka vatten och laga mat när spisen inte fungerar. Ett klassiskt spritkök är enkelt och tåligt; gaskök är snabbare.",
-      "lookFor": ["Sprit (T-röd) eller gas – välj ett bränsle och lagra det", "Vindskydd och stabil kastrull", "Används utomhus eller med mycket god ventilation", "Köp bränsle samtidigt"],
+      "lookFor": [
+        "Sprit (T-röd) eller gas – välj ett bränsle och lagra det",
+        "Vindskydd och stabil kastrull",
+        "Används utomhus eller med mycket god ventilation",
+        "Köp bränsle samtidigt"
+      ],
       "amazon": "https://www.amazon.se/s?k=stormk%C3%B6k"
     },
     {
@@ -54,7 +84,12 @@
       "name": "Frystorkad friluftsmat",
       "topic": "mat",
       "summary": "Lätt och håller i flera år. Kräver kokande vatten, så se det som ett komplement till konserver och knäckebröd.",
-      "lookFor": ["Lång hållbarhet (ofta 3–5 år eller mer)", "Energi per påse, gärna 500 kcal eller mer", "Rätter familjen faktiskt gillar", "Vattenmängd per portion"],
+      "lookFor": [
+        "Lång hållbarhet (ofta 3–5 år eller mer)",
+        "Energi per påse, gärna 500 kcal eller mer",
+        "Rätter familjen faktiskt gillar",
+        "Vattenmängd per portion"
+      ],
       "amazon": "https://www.amazon.se/s?k=frystorkad+mat+friluftsmat"
     },
     {
@@ -62,7 +97,12 @@
       "name": "Pannlampa",
       "topic": "el-och-ljus",
       "summary": "Händerna fria när du lagar mat, går på toaletten eller letar i förrådet. En per person är lagom.",
-      "lookFor": ["Vanliga AAA-batterier eller laddningsbar via USB", "Rött ljus för att inte blända", "Minst 200 lumen", "Lång brinntid på låg nivå"],
+      "lookFor": [
+        "Vanliga AAA-batterier eller laddningsbar via USB",
+        "Rött ljus för att inte blända",
+        "Minst 200 lumen",
+        "Lång brinntid på låg nivå"
+      ],
       "amazon": "https://www.amazon.se/s?k=pannlampa"
     },
     {
@@ -70,7 +110,12 @@
       "name": "Powerbank 20 000 mAh",
       "topic": "el-och-ljus",
       "summary": "Räcker till flera mobilladdningar. Ha minst en per vuxen och ladda dem regelbundet.",
-      "lookFor": ["Kapacitet 20 000 mAh eller mer", "USB-C in och ut", "Laddningsindikator", "Ett känt märke – billiga powerbanks överdriver ofta kapaciteten"],
+      "lookFor": [
+        "Kapacitet 20 000 mAh eller mer",
+        "USB-C in och ut",
+        "Laddningsindikator",
+        "Ett känt märke – billiga powerbanks överdriver ofta kapaciteten"
+      ],
       "amazon": "https://www.amazon.se/s?k=powerbank+20000mah"
     },
     {
@@ -78,7 +123,12 @@
       "name": "Vikbar solcellsladdare",
       "topic": "el-och-ljus",
       "summary": "Fyller på powerbanken under ett långt avbrott. Fungerar bäst på våren och sommaren.",
-      "lookFor": ["Minst 20 W för mobil och powerbank", "USB-A och USB-C", "Öglor för att hänga upp", "Tålig mot fukt"],
+      "lookFor": [
+        "Minst 20 W för mobil och powerbank",
+        "USB-A och USB-C",
+        "Öglor för att hänga upp",
+        "Tålig mot fukt"
+      ],
       "amazon": "https://www.amazon.se/s?k=solcellsladdare+vikbar"
     },
     {
@@ -86,7 +136,12 @@
       "name": "Portabel kraftstation",
       "topic": "el-och-ljus",
       "summary": "Ett stort batteri med vanliga 230 V-uttag som kan användas inomhus. Driver router, lampor och laddare i flera dygn.",
-      "lookFor": ["Kapacitet i wattimmar (Wh) – 500 Wh eller mer", "LiFePO4-batteri håller fler laddcykler", "Ren sinusvåg på 230 V-uttagen", "Går att ladda med solpanel"],
+      "lookFor": [
+        "Kapacitet i wattimmar (Wh) – 500 Wh eller mer",
+        "LiFePO4-batteri håller fler laddcykler",
+        "Ren sinusvåg på 230 V-uttagen",
+        "Går att ladda med solpanel"
+      ],
       "amazon": "https://www.amazon.se/s?k=portabel+kraftstation+lifepo4"
     },
     {
@@ -94,7 +149,12 @@
       "name": "Kolmonoxidvarnare",
       "topic": "varme",
       "summary": "Varnar för den luktfria gasen från kaminer, gasolvärmare och spisar. Ett måste om du eldar eller använder gasol inomhus.",
-      "lookFor": ["CE-märkt enligt EN 50291", "Batteridriven så den fungerar vid strömavbrott", "Display med halt i ppm", "Lång batteritid"],
+      "lookFor": [
+        "CE-märkt enligt EN 50291",
+        "Batteridriven så den fungerar vid strömavbrott",
+        "Display med halt i ppm",
+        "Lång batteritid"
+      ],
       "amazon": "https://www.amazon.se/s?k=kolmonoxidvarnare"
     },
     {
@@ -102,7 +162,12 @@
       "name": "Varm sovsäck",
       "topic": "varme",
       "summary": "Det effektivaste sättet att hålla värmen när huset blir kallt. En per person, gärna med komforttemperatur under noll.",
-      "lookFor": ["Komforttemperatur – inte extremtemperatur", "Syntetfyllning tål fukt bättre än dun", "Mumieform värmer bäst", "Liggunderlag ovanpå kallt golv"],
+      "lookFor": [
+        "Komforttemperatur – inte extremtemperatur",
+        "Syntetfyllning tål fukt bättre än dun",
+        "Mumieform värmer bäst",
+        "Liggunderlag ovanpå kallt golv"
+      ],
       "amazon": "https://www.amazon.se/s?k=sovs%C3%A4ck+vinter"
     },
     {
@@ -110,7 +175,12 @@
       "name": "Toalettpåsar med absorberande pulver",
       "topic": "hygien-och-halsa",
       "summary": "Färdiga påsar som binder vätska och lukt. Enklare än soppåse och kattsand, särskilt för barnfamiljer.",
-      "lookFor": ["Passar i vanlig toalettstol eller hink", "Absorberande och luktbindande pulver", "Tillräckligt många för en vecka", "Lång hållbarhet"],
+      "lookFor": [
+        "Passar i vanlig toalettstol eller hink",
+        "Absorberande och luktbindande pulver",
+        "Tillräckligt många för en vecka",
+        "Lång hållbarhet"
+      ],
       "amazon": "https://www.amazon.se/s?k=toalettp%C3%A5sar+n%C3%B6dtoalett"
     },
     {
@@ -118,8 +188,39 @@
       "name": "Första hjälpen-kit",
       "topic": "hygien-och-halsa",
       "summary": "Färdigt kit med förband, plåster, kompresser och sax. Komplettera med egna mediciner och termometer.",
-      "lookFor": ["Tryckförband och kompresser", "Plåster i flera storlekar", "Sax, pincett och engångshandskar", "Värmefilt (räddningsfilt)"],
+      "lookFor": [
+        "Tryckförband och kompresser",
+        "Plåster i flera storlekar",
+        "Sax, pincett och engångshandskar",
+        "Värmefilt (räddningsfilt)"
+      ],
       "amazon": "https://www.amazon.se/s?k=f%C3%B6rsta+hj%C3%A4lpen+kit"
+    },
+    {
+      "id": "pmr-radio",
+      "name": "PMR446-radio (par)",
+      "topic": "kommunikation",
+      "summary": "Licensfria kommunikationsradioapparater för att hålla kontakt inom familjen eller med grannarna när mobilnätet inte fungerar.",
+      "lookFor": [
+        "PMR446 – får användas utan tillstånd",
+        "Säljs i par, gärna med laddningsbara batterier",
+        "Går även att driva med vanliga AA-batterier",
+        "Vattentålig om den ska användas ute"
+      ],
+      "amazon": "https://www.amazon.se/s?k=pmr446+radio"
+    },
+    {
+      "id": "elverk",
+      "name": "Elverk (inverterelverk)",
+      "topic": "el-och-ljus",
+      "summary": "Bensindrivet elverk som ger el till kyl, frys, pumpar och laddning vid längre strömavbrott. Ska alltid stå utomhus.",
+      "lookFor": [
+        "Inverterteknik – jämn spänning som tål känslig elektronik",
+        "Effekt som räcker för det du vill driva (räkna watt)",
+        "Låg ljudnivå om du bor tätt",
+        "Planera inkoppling med behörig elinstallatör"
+      ],
+      "amazon": "https://www.amazon.se/s?k=inverterelverk"
     }
   ]
 }

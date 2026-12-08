@@ -1,29 +1,95 @@
+// Genereras av scripts/gen-content-index.mjs – ändra inte för hand.
 import type { ComponentType } from "react";
 import type { Source } from "@/components/ArticlePage";
-import * as hemberedskap from "./hemberedskap-for-en-vecka";
-import * as vatten from "./hur-mycket-vatten-behover-man";
-import * as mat from "./krismat-for-en-vecka";
-import * as varme from "./hall-varmen-vid-stromavbrott";
-import * as kommunikation from "./kommunikation-i-kris";
-import * as kontanter from "./kontanter-hemma";
-import * as strom from "./stromavbrott-ljus-och-laddning";
-import * as toalett from "./toalett-utan-vatten";
-import * as hemapotek from "./hemapotek-och-mediciner";
+import * as g_beredskap_for_aldre_och_funktionsnedsattning from "./beredskap-for-aldre-och-funktionsnedsattning";
+import * as g_beredskap_for_husdjur from "./beredskap-for-husdjur";
+import * as g_beredskap_i_bilen_pa_vintern from "./beredskap-i-bilen-pa-vintern";
+import * as g_beredskap_i_fritidshuset from "./beredskap-i-fritidshuset";
+import * as g_braskamin_som_reservvarme from "./braskamin-som-reservvarme";
+import * as g_egen_brunn_vid_stromavbrott from "./egen-brunn-vid-stromavbrott";
+import * as g_ekonomisk_beredskap from "./ekonomisk-beredskap";
+import * as g_elverk_for_villan from "./elverk-for-villan";
+import * as g_forsta_hjalpen_kurs from "./forsta-hjalpen-kurs";
+import * as g_frystorkad_mat from "./frystorkad-mat";
+import * as g_gasolvarmare_inomhus from "./gasolvarmare-inomhus";
+import * as g_giltiga_sedlar_och_mynt from "./giltiga-sedlar-och-mynt";
+import * as g_hall_varmen_vid_stromavbrott from "./hall-varmen-vid-stromavbrott";
+import * as g_hallbarhet_bast_fore from "./hallbarhet-bast-fore";
+import * as g_hemapotek_och_mediciner from "./hemapotek-och-mediciner";
+import * as g_hemberedskap_for_barnfamiljer from "./hemberedskap-for-barnfamiljer";
+import * as g_hemberedskap_for_en_vecka from "./hemberedskap-for-en-vecka";
+import * as g_hemberedskap_i_lagenhet from "./hemberedskap-i-lagenhet";
+import * as g_hur_mycket_vatten_behover_man from "./hur-mycket-vatten-behover-man";
+import * as g_jodtabletter from "./jodtabletter";
+import * as g_kallkritik_i_kris from "./kallkritik-i-kris";
+import * as g_kommunikation_i_kris from "./kommunikation-i-kris";
+import * as g_kontanter_hemma from "./kontanter-hemma";
+import * as g_krismat_for_en_vecka from "./krismat-for-en-vecka";
+import * as g_krismat_utan_tillagning from "./krismat-utan-tillagning";
+import * as g_krismeny_for_en_vecka from "./krismeny-for-en-vecka";
+import * as g_krisvaska_packlista from "./krisvaska-packlista";
+import * as g_laga_mat_utan_el from "./laga-mat-utan-el";
+import * as g_odla_sjalv_for_beredskap from "./odla-sjalv-for-beredskap";
+import * as g_om_krisen_eller_kriget_kommer from "./om-krisen-eller-kriget-kommer";
+import * as g_pmr_och_jaktradio from "./pmr-och-jaktradio";
+import * as g_samla_regnvatten from "./samla-regnvatten";
+import * as g_skyddsrum from "./skyddsrum";
+import * as g_solceller_och_batteri_som_reservkraft from "./solceller-och-batteri-som-reservkraft";
+import * as g_stromavbrott_ljus_och_laddning from "./stromavbrott-ljus-och-laddning";
+import * as g_toalett_utan_vatten from "./toalett-utan-vatten";
+import * as g_valj_pannlampa from "./valj-pannlampa";
+import * as g_valj_portabel_kraftstation from "./valj-portabel-kraftstation";
+import * as g_valj_sovsack_for_beredskap from "./valj-sovsack-for-beredskap";
+import * as g_valj_vattendunk from "./valj-vattendunk";
+import * as g_valj_vevradio from "./valj-vevradio";
+import * as g_vattenfilter_for_kris from "./vattenfilter-for-kris";
 
 interface GuideContent {
   default: ComponentType;
   sources?: Source[];
 }
 
-// Innehållet till varje guide i src/lib/guides.ts. Ny guide: skapa filen och lägg till en rad här.
 export const CONTENT: Record<string, GuideContent> = {
-  "hemberedskap-for-en-vecka": hemberedskap,
-  "hur-mycket-vatten-behover-man": vatten,
-  "krismat-for-en-vecka": mat,
-  "hall-varmen-vid-stromavbrott": varme,
-  "kommunikation-i-kris": kommunikation,
-  "kontanter-hemma": kontanter,
-  "stromavbrott-ljus-och-laddning": strom,
-  "toalett-utan-vatten": toalett,
-  "hemapotek-och-mediciner": hemapotek,
+  "beredskap-for-aldre-och-funktionsnedsattning": g_beredskap_for_aldre_och_funktionsnedsattning,
+  "beredskap-for-husdjur": g_beredskap_for_husdjur,
+  "beredskap-i-bilen-pa-vintern": g_beredskap_i_bilen_pa_vintern,
+  "beredskap-i-fritidshuset": g_beredskap_i_fritidshuset,
+  "braskamin-som-reservvarme": g_braskamin_som_reservvarme,
+  "egen-brunn-vid-stromavbrott": g_egen_brunn_vid_stromavbrott,
+  "ekonomisk-beredskap": g_ekonomisk_beredskap,
+  "elverk-for-villan": g_elverk_for_villan,
+  "forsta-hjalpen-kurs": g_forsta_hjalpen_kurs,
+  "frystorkad-mat": g_frystorkad_mat,
+  "gasolvarmare-inomhus": g_gasolvarmare_inomhus,
+  "giltiga-sedlar-och-mynt": g_giltiga_sedlar_och_mynt,
+  "hall-varmen-vid-stromavbrott": g_hall_varmen_vid_stromavbrott,
+  "hallbarhet-bast-fore": g_hallbarhet_bast_fore,
+  "hemapotek-och-mediciner": g_hemapotek_och_mediciner,
+  "hemberedskap-for-barnfamiljer": g_hemberedskap_for_barnfamiljer,
+  "hemberedskap-for-en-vecka": g_hemberedskap_for_en_vecka,
+  "hemberedskap-i-lagenhet": g_hemberedskap_i_lagenhet,
+  "hur-mycket-vatten-behover-man": g_hur_mycket_vatten_behover_man,
+  "jodtabletter": g_jodtabletter,
+  "kallkritik-i-kris": g_kallkritik_i_kris,
+  "kommunikation-i-kris": g_kommunikation_i_kris,
+  "kontanter-hemma": g_kontanter_hemma,
+  "krismat-for-en-vecka": g_krismat_for_en_vecka,
+  "krismat-utan-tillagning": g_krismat_utan_tillagning,
+  "krismeny-for-en-vecka": g_krismeny_for_en_vecka,
+  "krisvaska-packlista": g_krisvaska_packlista,
+  "laga-mat-utan-el": g_laga_mat_utan_el,
+  "odla-sjalv-for-beredskap": g_odla_sjalv_for_beredskap,
+  "om-krisen-eller-kriget-kommer": g_om_krisen_eller_kriget_kommer,
+  "pmr-och-jaktradio": g_pmr_och_jaktradio,
+  "samla-regnvatten": g_samla_regnvatten,
+  "skyddsrum": g_skyddsrum,
+  "solceller-och-batteri-som-reservkraft": g_solceller_och_batteri_som_reservkraft,
+  "stromavbrott-ljus-och-laddning": g_stromavbrott_ljus_och_laddning,
+  "toalett-utan-vatten": g_toalett_utan_vatten,
+  "valj-pannlampa": g_valj_pannlampa,
+  "valj-portabel-kraftstation": g_valj_portabel_kraftstation,
+  "valj-sovsack-for-beredskap": g_valj_sovsack_for_beredskap,
+  "valj-vattendunk": g_valj_vattendunk,
+  "valj-vevradio": g_valj_vevradio,
+  "vattenfilter-for-kris": g_vattenfilter_for_kris,
 };
