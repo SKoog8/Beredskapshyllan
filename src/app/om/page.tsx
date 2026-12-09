@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ArticlePage from "@/components/ArticlePage";
+import KvittraLogo from "@/components/KvittraLogo";
 import { COMPANY_NAME, COMPANY_URL, CONTACT_EMAIL, CONTACT_URL, OWNER_NAME } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -34,9 +35,19 @@ export default function AboutPage() {
       </p>
       <p>Som Amazon-partner tjänar Beredskapshyllan pengar på kvalificerande köp.</p>
       <h2 id="om-oss">Vem står bakom?</h2>
+      <a
+        href={COMPANY_URL}
+        className="not-prose my-6 flex flex-col gap-3 rounded-3xl bg-[#16120f] p-6 no-underline sm:flex-row sm:items-center sm:gap-6 sm:p-7"
+        aria-label={`${COMPANY_NAME} – till kvittramedia.se`}
+      >
+        <KvittraLogo className="h-10 w-auto" />
+        <span className="text-[0.95rem] leading-relaxed text-white/70 sm:border-l sm:border-white/15 sm:pl-6">
+          Ett litet, oberoende svenskt mediehus bakom konsument- och guidesajter.{" "}
+          <span className="font-semibold text-[#E08A5A]">kvittramedia.se →</span>
+        </span>
+      </a>
       <p>
-        Beredskapshyllan ges ut av <a href={COMPANY_URL}>{COMPANY_NAME}</a>, ett litet, oberoende svenskt mediehus som
-        driver guide- och konsumentsajter{OWNER_NAME ? <>, och drivs av {OWNER_NAME}</> : null}. Sajten finansieras genom
+        Beredskapshyllan ges ut av <a href={COMPANY_URL}>{COMPANY_NAME}</a>{OWNER_NAME ? <>, och drivs av {OWNER_NAME}</> : null}. Sajten finansieras genom
         provision från märkta annonslänkar – aldrig genom att du som läser betalar.
       </p>
       <h2 id="kontakt">Kontakt</h2>
