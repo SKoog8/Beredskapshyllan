@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ORGANIZATION } from "@/components/ArticlePage";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import GuideCard from "@/components/GuideCard";
@@ -140,7 +141,7 @@ export default function Home() {
           "@context": "https://schema.org",
           "@graph": [
             { "@type": "WebSite", "@id": `${SITE_URL}/#website`, name: SITE_NAME, url: SITE_URL, inLanguage: "sv-SE" },
-            { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL, logo: `${SITE_URL}/icon-512.png` },
+            ORGANIZATION,
           ],
         }}
       />

@@ -3,7 +3,7 @@ import Header from "./Header";
 import Footer from "./Footer";
 import JsonLd from "./JsonLd";
 import GuideCard from "./GuideCard";
-import { SITE_NAME, SITE_URL, formatDate } from "@/lib/site";
+import { SITE_NAME, SITE_URL, formatDate, COMPANY_ID, COMPANY_NAME, COMPANY_URL, CONTACT_EMAIL } from "@/lib/site";
 import { relatedGuides, type GuideMeta } from "@/lib/guides";
 import { topic as findTopic } from "@/lib/topics";
 import { termsForGuide } from "@/lib/fakta";
@@ -29,6 +29,8 @@ export const ORGANIZATION = {
   name: SITE_NAME,
   url: SITE_URL,
   logo: `${SITE_URL}/icon-512.png`,
+  email: CONTACT_EMAIL,
+  parentOrganization: { "@type": "Organization", "@id": COMPANY_ID, name: COMPANY_NAME, url: COMPANY_URL },
 };
 
 // Gemensam ram för guider och informationssidor.

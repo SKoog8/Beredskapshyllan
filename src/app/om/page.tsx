@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ArticlePage from "@/components/ArticlePage";
-import { OWNER_NAME } from "@/lib/site";
+import { COMPANY_NAME, COMPANY_URL, CONTACT_EMAIL, CONTACT_URL, OWNER_NAME } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Om Beredskapshyllan",
@@ -33,12 +33,25 @@ export default function AboutPage() {
         eller saker du redan har som räcker.
       </p>
       <p>Som Amazon-partner tjänar Beredskapshyllan pengar på kvalificerande köp.</p>
-      {OWNER_NAME && (
-        <>
-          <h2>Vem står bakom?</h2>
-          <p>Beredskapshyllan drivs av {OWNER_NAME}.</p>
-        </>
-      )}
+      <h2 id="om-oss">Vem står bakom?</h2>
+      <p>
+        Beredskapshyllan ges ut av <a href={COMPANY_URL}>{COMPANY_NAME}</a>, ett litet, oberoende svenskt mediehus som
+        driver guide- och konsumentsajter{OWNER_NAME ? <>, och drivs av {OWNER_NAME}</> : null}. Sajten finansieras genom
+        provision från märkta annonslänkar – aldrig genom att du som läser betalar.
+      </p>
+      <h2 id="kontakt">Kontakt</h2>
+      <p>
+        Har du hittat ett fel, en uppgift som har ändrats eller vill du föreslå ett samarbete? Hör av dig
+        {CONTACT_EMAIL ? (
+          <>
+            {" "}på <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> eller via{" "}
+          </>
+        ) : (
+          " via "
+        )}
+        <a href={CONTACT_URL}>kontaktformuläret hos {COMPANY_NAME}</a>. Vi kan inte svara på frågor om enskilda
+        nödsituationer – ring 112 vid fara för liv och 113 13 för information om allvarliga händelser.
+      </p>
     </ArticlePage>
   );
 }

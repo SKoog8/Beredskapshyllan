@@ -2,6 +2,7 @@ import Link from "next/link";
 import Logo from "./Logo";
 import { TOPICS } from "@/lib/topics";
 import { amazonTag } from "@/lib/products";
+import { COMPANY_NAME, COMPANY_URL, CONTACT_EMAIL } from "@/lib/site";
 
 const READ: [string, string][] = [
   ["/guider", "Alla guider"],
@@ -15,6 +16,7 @@ const READ: [string, string][] = [
 const ABOUT: [string, string][] = [
   ["/om", "Om Beredskapshyllan"],
   ["/om#finansiering", "Så finansieras sajten"],
+  ["/om#kontakt", "Kontakt"],
   ["/integritet", "Integritet och kakor"],
 ];
 
@@ -70,6 +72,18 @@ export default function Footer() {
           <Link href="/om#finansiering" className="underline hover:text-white">
             Så finansieras sajten
           </Link>
+          . Beredskapshyllan ges ut av{" "}
+          <a href={COMPANY_URL} className="underline hover:text-white">
+            {COMPANY_NAME}
+          </a>
+          {CONTACT_EMAIL && (
+            <>
+              {" "}·{" "}
+              <a href={`mailto:${CONTACT_EMAIL}`} className="underline hover:text-white">
+                {CONTACT_EMAIL}
+              </a>
+            </>
+          )}
           .
         </div>
       </div>
