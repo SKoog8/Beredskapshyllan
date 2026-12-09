@@ -32,6 +32,7 @@ export default function AboutPage() {
         sponsrade. Vi rekommenderar bara sådant vi själva skulle ha hemma, och vi skriver alltid om det är vanlig mat
         eller saker du redan har som räcker.
       </p>
+      <p>Som Amazon-partner tjänar Beredskapshyllan pengar på kvalificerande köp.</p>
       {OWNER_NAME && (
         <>
           <h2>Vem står bakom?</h2>
