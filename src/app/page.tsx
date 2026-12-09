@@ -37,8 +37,8 @@ export default function Home() {
                 <Link href="/guider/hemberedskap-for-en-vecka" className="btn-olive">
                   Börja här
                 </Link>
-                <Link href="/kalkylator" className="btn-ghost">
-                  Räkna ut vad ni behöver
+                <Link href="/min-beredskap" className="btn-ghost">
+                  Testa er beredskap
                 </Link>
               </div>
             </div>
@@ -79,6 +79,16 @@ export default function Home() {
         </section>
 
         <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-20">
+          <Link href="/min-beredskap" className="group mb-4 block rounded-3xl bg-ink p-7 text-white sm:p-9 transition-transform hover:-translate-y-1">
+            <p className="text-sm font-bold uppercase tracking-[0.16em] text-amber">Min beredskap</p>
+            <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold">Hur väl förberedda är ni – och vad saknas?</h2>
+            <p className="mt-3 max-w-2xl text-white/75 leading-relaxed">
+              Fyll i vad ni har hemma och få en lista över vad ni ska komplettera med, det viktigaste först.
+            </p>
+            <span className="mt-5 inline-block font-semibold text-amber">
+              Testa ert hushåll <span className="inline-block transition-transform group-hover:translate-x-1">→</span>
+            </span>
+          </Link>
           <div className="grid gap-4 lg:grid-cols-2">
             <Link href="/checklista" className="group rounded-3xl bg-moss p-7 sm:p-9 transition-transform hover:-translate-y-1">
               <p className="eyebrow">Checklista</p>

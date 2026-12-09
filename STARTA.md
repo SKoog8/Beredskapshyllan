@@ -31,6 +31,7 @@ npm run dev
 | Prylar (affiliate) | `data/products.json` | `/prylar` + produktkort i guider och ämnen |
 | Checklista | `src/lib/checklista.ts` | `/checklista` |
 | Kalkylator | `src/components/Kalkylator.tsx` | `/kalkylator` |
+| Min beredskap | `src/lib/min-beredskap.ts` (regler och prioriteringar) + `src/components/MinBeredskap.tsx` | `/min-beredskap` |
 
 Sitemap, `llms.txt`, delningsbilder och strukturerad data (Article, FAQPage, DefinedTerm, BreadcrumbList)
 byggs automatiskt från datan.

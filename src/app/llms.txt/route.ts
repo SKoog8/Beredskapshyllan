@@ -17,6 +17,7 @@ export function GET() {
     "",
     "## Verktyg",
     "",
+    `- [Min beredskap](${SITE_URL}/min-beredskap): fyll i vad hushållet har och få en prioriterad lista över vad som saknas.`,
     `- [Checklista för hemberedskap](${SITE_URL}/checklista): interaktiv checklista i sju ämnen.`,
     `- [Beredskapskalkylator](${SITE_URL}/kalkylator): räknar ut vatten, mat, kontanter och utrustning för hushållet.`,
     "",

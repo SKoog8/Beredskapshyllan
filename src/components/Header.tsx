@@ -5,8 +5,9 @@ const NAV = [
   ["/guider", "Guider"],
   ["/amnen", "Ämnen"],
   ["/fakta", "Faktabas A–Ö"],
+  ["/min-beredskap", "Min beredskap"],
   ["/checklista", "Checklista"],
-  ["/kalkylator", "Beredskapskalkylator"],
+  ["/kalkylator", "Kalkylator"],
   ["/prylar", "Prylar"],
 ];
 

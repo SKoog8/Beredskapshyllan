@@ -6,6 +6,7 @@ import { amazonTag } from "@/lib/products";
 const READ: [string, string][] = [
   ["/guider", "Alla guider"],
   ["/fakta", "Faktabas A–Ö"],
+  ["/min-beredskap", "Min beredskap – testa hushållet"],
   ["/checklista", "Checklista för hemberedskap"],
   ["/kalkylator", "Beredskapskalkylator"],
   ["/prylar", "Prylar för hemberedskap"],
