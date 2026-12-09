@@ -28,7 +28,7 @@ export const ORGANIZATION = {
   "@id": `${SITE_URL}/#organization`,
   name: SITE_NAME,
   url: SITE_URL,
-  logo: `${SITE_URL}/icon.svg`,
+  logo: `${SITE_URL}/icon-512.png`,
 };
 
 // Gemensam ram för guider och informationssidor.

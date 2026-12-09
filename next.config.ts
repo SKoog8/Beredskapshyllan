@@ -1,10 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Webbläsare frågar alltid efter /favicon.ico – skicka dem till sajtens ikon.
-  async redirects() {
-    return [{ source: "/favicon.ico", destination: "/icon.svg", permanent: true }];
-  },
+  // Ikonerna ligger i src/app (favicon.ico, icon.svg, icon.png, apple-icon.tsx) och länkas automatiskt av Next.
 };
 
 export default nextConfig;

@@ -19,7 +19,7 @@ export default function Logo({ dark = false }: { dark?: boolean }) {
     <span className="flex items-center gap-2.5">
       <LogoMark />
       <span className={`font-display text-[1.35rem] font-extrabold tracking-[-0.02em] ${dark ? "text-white" : "text-ink"}`}>
-        beredskaps<span className={dark ? "text-amber" : "text-olive"}>hyllan</span>
+        beredskapshyllan
       </span>
     </span>
   );
