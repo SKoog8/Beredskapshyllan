@@ -484,6 +484,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-08",
     minutes: 4,
   },
+  {
+    slug: "ved-for-en-vecka",
+    title: "Ved för en vecka – hur mycket behövs och hur förvarar du den?",
+    seoTitle: "Ved för en vecka: mängd och förvaring",
+    description:
+      "Så räknar du ut hur mycket ved hushållet behöver för en vecka utan el, hur torr den ska vara och hur du förvarar och eldar säkert.",
+    topic: "varme",
+    published: "2026-12-10",
+    updated: "2026-12-10",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

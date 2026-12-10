@@ -161,7 +161,7 @@ export const TERMS: Term[] = [
       "Använd aldrig grill, elverk eller kök som är gjorda för utomhusbruk inomhus. En kolmonoxidvarnare är billig och varnar innan halterna blir farliga. Symtom är huvudvärk, yrsel, illamående och trötthet.",
     ],
     topic: "varme",
-    guides: ["hall-varmen-vid-stromavbrott", "gasolvarmare-inomhus", "braskamin-som-reservvarme"],
+    guides: ["hall-varmen-vid-stromavbrott", "gasolvarmare-inomhus", "braskamin-som-reservvarme", "ved-for-en-vecka"],
     related: ["stormkok", "elverk"],
   },
   {
@@ -568,6 +568,19 @@ export const TERMS: Term[] = [
     topic: "grunderna",
     guides: ["hemberedskap-for-en-vecka"],
     related: ["hemberedskap", "myndigheten-for-civilt-forsvar"],
+  },
+  {
+    slug: "sotning",
+    term: "Sotning",
+    short: "Rengöring av eldstäder och rökkanaler för att minska risken för brand, som kommunen ansvarar för.",
+    body: [
+      "Enligt lagen om skydd mot olyckor ansvarar kommunen för att fasta eldstäder och tillhörande rökkanaler rengörs (sotas) och brandskyddskontrolleras. Kommunen får i vissa fall låta fastighetsägaren sota själv, om det kan ske på ett brandsäkert sätt.",
+      "Sot och tjära i skorstenen kan börja brinna – så kallad soteld. Hur ofta din eldstad ska sotas beror på typ av eldstad och hur mycket du eldar; kontakta kommunens sotare om du är osäker. Har du en kamin som reservvärme är det klokt att se till att den är sotad och kontrollerad innan du behöver den.",
+    ],
+    topic: "varme",
+    guides: ["braskamin-som-reservvarme", "ved-for-en-vecka"],
+    related: ["kolmonoxid"],
+    source: { name: "Lag (2003:778) om skydd mot olyckor", url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2003778-om-skydd-mot-olyckor_sfs-2003-778/" },
   },
 ];
 

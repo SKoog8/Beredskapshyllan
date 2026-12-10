@@ -75,7 +75,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 ## Nya idéer (att skriva)
 
 ### Guider
-- [ ] Ved: hur mycket behövs för en vecka och hur du förvarar den
+- [x] Ved: hur mycket behövs för en vecka och hur du förvarar den → `ved-for-en-vecka`
 - [ ] Hemberedskap på budget – det viktigaste för under 1 000 kr
 - [ ] Batterier för beredskap: AA, AAA och laddbara – vad håller längst?
 - [ ] Viktiga papper och kopior: vad ska finnas i pärmen?
@@ -101,7 +101,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [ ] Lumen
 - [ ] Komforttemperatur (sovsäck)
 - [ ] Frivilliga försvarsorganisationer
-- [ ] Sotning
+- [x] Sotning → `/fakta/sotning`
 
 ## Klara
 - [x] Hemberedskap för en vecka
