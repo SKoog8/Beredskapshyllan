@@ -28,7 +28,7 @@ export const TERMS: Term[] = [
       "Myndigheten för civilt försvar rekommenderar att alla har hemberedskap. Ju fler som klarar sig själva, desto mer kan samhällets resurser läggas på dem som behöver hjälp mest.",
     ],
     topic: "grunderna",
-    guides: ["hemberedskap-for-en-vecka"],
+    guides: ["hemberedskap-for-en-vecka", "hemberedskap-pa-budget"],
     related: ["rullande-lager", "myndigheten-for-civilt-forsvar", "totalforsvar"],
     source: { name: "Myndigheten för civilt försvar", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/" },
   },
@@ -53,7 +53,7 @@ export const TERMS: Term[] = [
       "Fördelen är att maten alltid är färsk, att du bara köper sådant familjen faktiskt äter och att förrådet inte kostar mer än vanlig mat.",
     ],
     topic: "mat",
-    guides: ["krismat-for-en-vecka"],
+    guides: ["krismat-for-en-vecka", "hemberedskap-pa-budget"],
     related: ["krismat", "hemberedskap"],
   },
   {
@@ -414,6 +414,19 @@ export const TERMS: Term[] = [
     topic: "kommunikation",
     guides: ["skyddsrum", "om-krisen-eller-kriget-kommer"],
     related: ["hesa-fredrik", "beredskapslarm", "skyddsrum"],
+  },
+  {
+    slug: "faran-over",
+    term: "Faran över",
+    short: "Signal i utomhusvarningssystemet – en lång obruten ton i 30 sekunder – som betyder att faran har upphört.",
+    body: [
+      "Faran över ljuder i utomhusvarningssystemet (Hesa Fredrik) efter ett viktigt meddelande till allmänheten eller ett flyglarm, när hotet i området har upphört. Signalen är en lång obruten ton i 30 sekunder.",
+      "Du hör den också vid de vanliga testerna: utomhusvarningen testas klockan 15.00 den första helgfria måndagen i mars, juni, september och december, och klockan 15.05 kommer signalen faran över. Följ myndigheternas information i radio, till exempel Sveriges Radio P4, om vad som gäller efteråt.",
+    ],
+    topic: "kommunikation",
+    guides: ["om-krisen-eller-kriget-kommer"],
+    related: ["hesa-fredrik", "vma", "flyglarm"],
+    source: { name: "Myndigheten för civilt försvar: Utomhusvarning – Hesa Fredrik", url: "https://www.mcf.se/sv/rad-till-privatpersoner/skyddsrum-utrymning-och-varningssystem/viktigt-meddelande-till-allmanheten-vma-och-andra-varningar/utomhusvarning--hesa-fredrik/" },
   },
   {
     slug: "hemvarnet",

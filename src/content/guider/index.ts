@@ -19,6 +19,7 @@ import * as g_hemapotek_och_mediciner from "./hemapotek-och-mediciner";
 import * as g_hemberedskap_for_barnfamiljer from "./hemberedskap-for-barnfamiljer";
 import * as g_hemberedskap_for_en_vecka from "./hemberedskap-for-en-vecka";
 import * as g_hemberedskap_i_lagenhet from "./hemberedskap-i-lagenhet";
+import * as g_hemberedskap_pa_budget from "./hemberedskap-pa-budget";
 import * as g_hur_mycket_vatten_behover_man from "./hur-mycket-vatten-behover-man";
 import * as g_jodtabletter from "./jodtabletter";
 import * as g_kallkritik_i_kris from "./kallkritik-i-kris";
@@ -69,6 +70,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "hemberedskap-for-barnfamiljer": g_hemberedskap_for_barnfamiljer,
   "hemberedskap-for-en-vecka": g_hemberedskap_for_en_vecka,
   "hemberedskap-i-lagenhet": g_hemberedskap_i_lagenhet,
+  "hemberedskap-pa-budget": g_hemberedskap_pa_budget,
   "hur-mycket-vatten-behover-man": g_hur_mycket_vatten_behover_man,
   "jodtabletter": g_jodtabletter,
   "kallkritik-i-kris": g_kallkritik_i_kris,

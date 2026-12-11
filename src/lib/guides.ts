@@ -495,6 +495,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-10",
     minutes: 5,
   },
+  {
+    slug: "hemberedskap-pa-budget",
+    title: "Hemberedskap på budget – så kommer du igång utan att köpa dyrt",
+    seoTitle: "Hemberedskap på budget",
+    description:
+      "Så bygger du hemberedskap med liten budget: börja med det du har, fyll PET-flaskor, handla lite extra mat och köp i rätt ordning.",
+    topic: "grunderna",
+    published: "2026-12-11",
+    updated: "2026-12-11",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);
