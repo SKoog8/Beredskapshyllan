@@ -262,7 +262,7 @@ export const TERMS: Term[] = [
       "Ladda powerbanken regelbundet – de flesta tappar laddning sakta när de ligger oanvända. Kombinera gärna med en solcellsladdare för längre avbrott.",
     ],
     topic: "el-och-ljus",
-    guides: ["stromavbrott-ljus-och-laddning"],
+    guides: ["stromavbrott-ljus-och-laddning", "batterier-for-beredskap"],
     related: ["solcellsladdare", "vevradio"],
   },
   {

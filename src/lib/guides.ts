@@ -506,6 +506,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-11",
     minutes: 5,
   },
+  {
+    slug: "batterier-for-beredskap",
+    title: "Batterier för beredskap – alkaliska, litium eller laddbara?",
+    seoTitle: "Batterier för beredskap: vilka håller längst?",
+    description:
+      "Vilka batterier passar i krisförrådet? Så väljer du mellan alkaliska, litium och laddbara, räknar ut hur många du behöver och förvarar dem säkert.",
+    topic: "el-och-ljus",
+    published: "2026-12-12",
+    updated: "2026-12-12",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

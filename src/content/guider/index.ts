@@ -1,6 +1,7 @@
 // Genereras av scripts/gen-content-index.mjs – ändra inte för hand.
 import type { ComponentType } from "react";
 import type { Source } from "@/components/ArticlePage";
+import * as g_batterier_for_beredskap from "./batterier-for-beredskap";
 import * as g_beredskap_for_aldre_och_funktionsnedsattning from "./beredskap-for-aldre-och-funktionsnedsattning";
 import * as g_beredskap_for_husdjur from "./beredskap-for-husdjur";
 import * as g_beredskap_i_bilen_pa_vintern from "./beredskap-i-bilen-pa-vintern";
@@ -52,6 +53,7 @@ interface GuideContent {
 }
 
 export const CONTENT: Record<string, GuideContent> = {
+  "batterier-for-beredskap": g_batterier_for_beredskap,
   "beredskap-for-aldre-och-funktionsnedsattning": g_beredskap_for_aldre_och_funktionsnedsattning,
   "beredskap-for-husdjur": g_beredskap_for_husdjur,
   "beredskap-i-bilen-pa-vintern": g_beredskap_i_bilen_pa_vintern,
