@@ -528,6 +528,83 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-14",
     minutes: 4,
   },
+  {
+    slug: "krisplan-for-familjen",
+    title: "Krisplan för familjen – mötesplats, kontaktlista och mall",
+    seoTitle: "Krisplan för familjen: mall och mötesplats",
+    description:
+      "Gör en krisplan för familjen på en kväll: mötesplats, kontaktlista på papper, vem som hämtar barnen och vart ni tar vägen. Med färdig mall att fylla i.",
+    topic: "grunderna",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    minutes: 5,
+  },
+  {
+    slug: "oversvamning-skydda-huset",
+    title: "Översvämning: så skyddar du huset före, under och efter",
+    seoTitle: "Översvämning – så skyddar du huset",
+    description:
+      "Så skyddar du huset mot översvämning och skyfall: golvbrunn, källare och avlopp, vad du gör när vattnet stiger och hur du tar hand om skadorna efteråt.",
+    topic: "grunderna",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    minutes: 5,
+  },
+  {
+    slug: "forbered-huset-for-storm",
+    title: "Storm på väg? Så förbereder du huset, tomten och familjen",
+    seoTitle: "Förbered dig för storm – checklista",
+    description:
+      "Checklista inför storm: det här gör du med huset och tomten, vad gul, orange och röd varning betyder och hur du håller dig säker när det blåser.",
+    topic: "grunderna",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    minutes: 5,
+  },
+  {
+    slug: "koka-vatten",
+    title: "Hur länge ska man koka vatten för att det ska bli drickbart?",
+    seoTitle: "Hur länge ska man koka vatten?",
+    description:
+      "Koka vattnet tills det bubblar kraftigt. Här är råden steg för steg, vad du får använda okokt vatten till och vad kokning inte tar bort.",
+    topic: "vatten",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    minutes: 4,
+  },
+  {
+    slug: "se-alert",
+    title: "SE-Alert: så får du varningslarm (VMA) direkt i mobilen",
+    seoTitle: "SE-Alert – så får du VMA i mobilen",
+    description:
+      "SE-Alert skickar VMA direkt till mobilen utan app. Se vilka mobiler som fungerar, hur du kontrollerar inställningarna och vad du gör när larmet går.",
+    topic: "kommunikation",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    minutes: 4,
+  },
+  {
+    slug: "stearinljus-vid-stromavbrott",
+    title: "Stearinljus och värmeljus vid strömavbrott – så undviker du brand",
+    seoTitle: "Stearinljus säkert vid strömavbrott",
+    description:
+      "Så använder du stearinljus och värmeljus säkert när strömmen går: placering, avstånd, hur många du behöver och varför värmeljus inte ska stå tätt.",
+    topic: "el-och-ljus",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    minutes: 4,
+  },
+  {
+    slug: "forvara-bensin-hemma",
+    title: "Förvara bensin, diesel och T-röd hemma – så mycket får du ha",
+    seoTitle: "Hur mycket bensin får man förvara hemma?",
+    description:
+      "Så mycket bensin, diesel och T-röd får du förvara hemma utan tillstånd i villa och lägenhet, och så gör du det säkert. Regler och gränser i tabell.",
+    topic: "el-och-ljus",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);
@@ -537,15 +614,19 @@ export const guidesIn = (topicSlug: string) => GUIDES.filter((g) => g.topic === 
 export const newestFirst = (list: GuideMeta[]) =>
   [...list].sort((a, b) => b.published.localeCompare(a.published) || 0);
 
-/** Fler guider att läsa: först samma ämne, sedan övriga i ämnesordning. */
+/**
+ * Fler guider att läsa: de som kommer närmast efter i samma ämne (och börjar om från början), sedan övriga
+ * ämnen. Turordningen gör att alla guider i ett ämne får länkar, inte bara de tre första.
+ */
 export function relatedGuides(slug: string, count = 3): GuideMeta[] {
   const current = guide(slug);
   if (!current) return [];
+  const same = guidesIn(current.topic);
+  const at = same.findIndex((g) => g.slug === slug);
+  const rotated = [...same.slice(at + 1), ...same.slice(0, at)];
   const order = TOPICS.map((t) => t.slug);
-  const others = GUIDES.filter((g) => g.slug !== slug).sort(
-    (a, b) =>
-      Number(b.topic === current.topic) - Number(a.topic === current.topic) ||
-      order.indexOf(a.topic) - order.indexOf(b.topic)
+  const others = GUIDES.filter((g) => g.topic !== current.topic).sort(
+    (a, b) => order.indexOf(a.topic) - order.indexOf(b.topic)
   );
-  return others.slice(0, count);
+  return [...rotated, ...others].slice(0, count);
 }

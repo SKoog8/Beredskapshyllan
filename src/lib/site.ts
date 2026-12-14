@@ -1,6 +1,7 @@
-// Sätt NEXT_PUBLIC_SITE_URL till https://beredskapshyllan.se i Vercel innan sajten publiceras –
-// den används i canonical-länkar, sitemap och strukturerad data.
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+// Sajtens riktiga adress, med www – beredskapshyllan.se skickas vidare hit. Används i canonical-länkar,
+// sitemap och strukturerad data. Ligger fast i koden så att en saknad miljövariabel aldrig kan göra att
+// Google får localhost-adresser.
+export const SITE_URL = "https://www.beredskapshyllan.se";
 export const SITE_NAME = "Beredskapshyllan";
 export const OWNER_NAME = process.env.NEXT_PUBLIC_OWNER_NAME ?? "";
 

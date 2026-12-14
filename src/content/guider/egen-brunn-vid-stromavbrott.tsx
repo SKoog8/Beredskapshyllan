@@ -52,7 +52,7 @@ export default function Content() {
 
       <h2>Vattenkvaliteten</h2>
       <p>
-        Brunnsvatten kan påverkas av översvämningar, och efter ett långt avbrott kan det stå stilla i ledningarna.
+        Brunnsvatten kan påverkas av <Link href="/guider/oversvamning-skydda-huset">översvämningar</Link>, och efter ett långt avbrott kan det stå stilla i ledningarna.
         Låt vattnet rinna en stund när pumpen startar igen. Har brunnen översvämmats eller luktar vattnet konstigt, koka
         det innan du dricker och låt analysera det. Det är bra att analysera brunnsvattnet regelbundet även i vanliga
         fall.

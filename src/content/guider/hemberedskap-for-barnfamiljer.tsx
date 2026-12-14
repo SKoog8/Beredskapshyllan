@@ -55,8 +55,8 @@ export default function Content() {
         <li>Vilka grannar eller vänner kan ta hand om barnen i en nödsituation?</li>
       </ul>
       <p>
-        Fråga också förskolan eller skolan vilken krisplan de har. Läs mer om att göra en plan i guiden om{" "}
-        <Link href="/guider/hemberedskap-for-en-vecka">hemberedskap för en vecka</Link>, och se vår{" "}
+        Fråga också förskolan eller skolan vilken krisplan de har. Fyll i vår mall för en{" "}
+        <Link href="/guider/krisplan-for-familjen">krisplan för familjen</Link>, och se vår{" "}
         <Link href="/guider/krisvaska-packlista">packlista för krisväskan</Link>.
       </p>
 

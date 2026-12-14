@@ -13,7 +13,8 @@ export default function Content() {
       <p>
         Ett strömavbrott på några timmar är mest ett irritationsmoment. Ett avbrott på flera dygn – som efter stormarna
         Gudrun och Per eller Alfrida – påverkar allt: ljus, värme, vatten, matlagning och möjligheten att få information.
-        Med rätt saker hemma blir det mycket lättare att klara.
+        Med rätt saker hemma blir det mycket lättare att klara. Har SMHI varnat för oväder? Börja med{" "}
+        <Link href="/guider/forbered-huset-for-storm">checklistan inför storm</Link>.
       </p>
 
       <h2>Ljus: pannlampor först</h2>
@@ -24,7 +25,8 @@ export default function Content() {
       <ul>
         <li>Välj lampor som går på samma batterityp, till exempel AAA, så räcker förrådet till alla.</li>
         <li>En lykta eller ett par batteridrivna LED-ljus ger stämningsljus i rummet ni samlas i.</li>
-        <li>Levande ljus är mysigt men en brandrisk – aldrig utan uppsikt, och aldrig nära gardiner eller filtar.</li>
+        <li>Levande ljus är mysigt men en brandrisk – aldrig utan uppsikt, och aldrig nära gardiner eller filtar. Så
+          använder du <Link href="/guider/stearinljus-vid-stromavbrott">stearinljus och värmeljus säkert</Link>.</li>
         <li>Kontrollera att brandvarnarna har batterier som fungerar.</li>
       </ul>
       <Products ids={["pannlampa"]} />

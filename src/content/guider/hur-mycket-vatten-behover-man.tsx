@@ -86,7 +86,8 @@ export default function Content() {
       <ul>
         <li>
           <strong>Koka.</strong> Det säkraste sättet att döda bakterier, virus och parasiter. Låt vattnet koka upp
-          ordentligt. Kräver bränsle, till exempel ett stormkök.
+          ordentligt. Kräver bränsle, till exempel ett stormkök. Läs mer om{" "}
+          <Link href="/guider/koka-vatten">hur länge vatten ska koka</Link>.
         </li>
         <li>
           <strong>Reningstabletter.</strong> Desinficerar vattnet kemiskt. Billiga och lätta att lagra, men tar inte bort

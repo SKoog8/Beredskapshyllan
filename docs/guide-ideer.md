@@ -60,7 +60,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Hemvärnet, frivilliga försvarsorganisationer → `/fakta/hemvarnet`
 - [x] Civilförsvarsförbundet → `/fakta/civilforsvarsforbundet`
 - [x] Totalförsvarsplikt → `/fakta/totalforsvarsplikt`
-- [ ] T-röd / rödsprit
+- [x] T-röd / rödsprit → `/fakta/t-rod`
 - [x] Gasol → `/fakta/gasol`
 - [x] mAh och Wh → `/fakta/wattimme`
 - [x] LiFePO4 → `/fakta/lifepo4`
@@ -79,23 +79,33 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Hemberedskap på budget – det viktigaste för under 1 000 kr → `hemberedskap-pa-budget` (skriven utan prisgränser)
 - [x] Batterier för beredskap: AA, AAA och laddbara – vad håller längst? → `batterier-for-beredskap`
 - [x] Viktiga papper och kopior: vad ska finnas i pärmen? → `viktiga-papper-i-kris`
-- [ ] Krisplan för familjen – mötesplats, kontaktlista och roller
-- [ ] Stearinljus, värmeljus och brandsäkerhet vid strömavbrott
-- [ ] Översvämning: så skyddar du huset och vad du gör efteråt
+- [x] Krisplan för familjen – mötesplats, kontaktlista och roller → `krisplan-for-familjen`
+- [x] Stearinljus, värmeljus och brandsäkerhet vid strömavbrott → `stearinljus-vid-stromavbrott`
+- [x] Översvämning: så skyddar du huset och vad du gör efteråt → `oversvamning-skydda-huset`
 - [ ] Värmebölja och torka – beredskap på sommaren
 - [ ] Skogsbrand nära hemmet: förbered dig och utrym rätt
-- [ ] Stormar: förbered huset och tomten
+- [x] Stormar: förbered huset och tomten → `forbered-huset-for-storm`
 - [ ] Mobilen i kris: spara batteri, offline-kartor och nödnummer
 - [ ] Vad gör kommunen i en kris? Trygghetspunkter, nödvatten och information
 - [ ] Ficklampa eller lykta – vilket ljus är bäst vid strömavbrott? (affiliate)
-- [ ] Vattenrenare och kokning: hur länge ska vatten koka?
-- [ ] Bränsle hemma: vad du får förvara av bensin, fotogen och T-röd
+- [x] Vattenrenare och kokning: hur länge ska vatten koka? → `koka-vatten`
+- [x] Bränsle hemma: vad du får förvara av bensin, fotogen och T-röd → `forvara-bensin-hemma`
+- [x] SE-Alert: VMA direkt i mobilen → `se-alert`
+- [ ] Beredskap i bostadsrättsföreningen: gemensamt förråd, plan och ansvar
+- [ ] Frysen vid strömavbrott: hur länge håller maten och vad ska slängas?
+- [ ] Brandsläckare och brandfilt hemma: vilken storlek och var? (affiliate)
+- [ ] Brandvarnare och kolmonoxidvarnare: placering och skötsel (affiliate)
+- [ ] Vinteroväder och snökaos: klara dig hemma när vägarna är stängda
+- [ ] Vad är civilplikt och krigsplacering – och hur vet du om du har en uppgift?
 
 ### Faktaord
 - [ ] Krigsplacering
 - [ ] Allmän tjänsteplikt
 - [x] Faran över → `/fakta/faran-over`
-- [ ] Utrymning
+- [x] Utrymning → `/fakta/utrymning`
+- [x] SE-Alert → `/fakta/se-alert`
+- [x] Skyfall → `/fakta/skyfall`
+- [x] Flampunkt → `/fakta/flampunkt`
 - [ ] Evakuering
 - [ ] Inverterelverk
 - [ ] Lumen

@@ -56,8 +56,8 @@ export default function Content() {
           ventiler – avgaserna innehåller <Link href="/fakta/kolmonoxid">kolmonoxid</Link>.</li>
         <li>Aldrig i garage, förråd eller källare, inte ens med öppen dörr.</li>
         <li>Tanka aldrig när motorn är varm.</li>
-        <li>Brandfarliga vätskor som bensin har regler för hur mycket du får förvara hemma – kontrollera hos Myndigheten
-          för civilt försvar.</li>
+        <li>Brandfarliga vätskor som bensin har regler för hur mycket du får ha hemma. Se{" "}
+          <Link href="/guider/forvara-bensin-hemma">så mycket bensin får du förvara hemma</Link>.</li>
         <li>Bensin åldras. Använd alkylatbensin eller tillsats för förvaring och provkör elverket några gånger om året.</li>
       </ul>
       <Products ids={["elverk", "kolmonoxidvarnare"]} />

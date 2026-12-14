@@ -30,7 +30,8 @@ export default function Content() {
       <ul>
         <li><strong>En lista på papper.</strong> Skriv upp de viktigaste telefonnumren – familj, grannar, vårdcentral,
           kommun, elbolag – och sätt upp listan där du hittar den. Mobilen kan vara urladdad.</li>
-        <li><strong>En mötesplats.</strong> Bestäm var familjen ses om ni inte kan nå varandra.</li>
+        <li><strong>En mötesplats.</strong> Bestäm var familjen ses om ni inte kan nå varandra, och skriv en enkel{" "}
+          <Link href="/guider/krisplan-for-familjen">krisplan</Link>.</li>
         <li><strong>Lär känna grannarna.</strong> MCF råder att gå ihop med grannar om saker som är lite dyrare och som
           går att dela på.</li>
         <li><strong>Inventera.</strong> Leta fram ficklampor, radio, filtar, sovsäckar, liggunderlag, ljus och tändstickor.

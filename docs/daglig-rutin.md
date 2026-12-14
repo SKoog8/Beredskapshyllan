@@ -110,7 +110,7 @@ Om pushen misslyckas för att main har ändrats: `git pull --rebase origin main`
 
 Avsluta med en kort sammanfattning på svenska till Martin:
 
-- guidens titel och adress (`https://beredskapshyllan.se/guider/<slug>`)
+- guidens titel och adress (`https://www.beredskapshyllan.se/guider/<slug>`)
 - de viktigaste källorna
 - uppgifter du valde bort eller formulerade försiktigt, och varför
 

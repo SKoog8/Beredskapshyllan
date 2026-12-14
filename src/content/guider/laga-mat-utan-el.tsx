@@ -77,7 +77,8 @@ export default function Content() {
       </p>
       <p>
         Tänk på reglerna för förvaring. I en lägenhet i ett flerbostadshus med flera våningar får du inne i lägenheten
-        bara ha behållare som rymmer högst 5 liter brandfarlig gas och högst 5 liter brandfarlig vätska.
+        bara ha behållare som rymmer högst 5 liter brandfarlig gas och högst 5 liter brandfarlig vätska. Alla gränser finns i
+        guiden om att <Link href="/guider/forvara-bensin-hemma">förvara bränsle hemma</Link>.
       </p>
 
       <h2>Spara bränsle</h2>

@@ -15,11 +15,11 @@ npm run dev
 ## Publicera på Vercel med beredskapshyllan.se
 
 1. Skapa ett nytt projekt på vercel.com och importera GitHub-repot.
-2. Lägg in `NEXT_PUBLIC_SITE_URL=https://beredskapshyllan.se` under Settings → Environment Variables.
+2. Sajtens adress står i `src/lib/site.ts` (`https://www.beredskapshyllan.se`) – ingen miljövariabel behövs.
 3. Under Settings → Domains: lägg till `beredskapshyllan.se` och `www.beredskapshyllan.se` och lägg in DNS-posterna
    som Vercel visar hos domänregistraren.
 4. Slå på Analytics om du vill ha besöksstatistik (utan kakor).
-5. Lägg in sajten i Google Search Console och skicka in `https://beredskapshyllan.se/sitemap.xml`.
+5. Lägg in sajten i Google Search Console och skicka in `https://www.beredskapshyllan.se/sitemap.xml`.
 
 ## Så är sajten uppbyggd
 

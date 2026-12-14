@@ -60,7 +60,8 @@ export default function Content() {
       <h2>VMA och Hesa Fredrik</h2>
       <p>
         <Link href="/fakta/vma">Viktigt meddelande till allmänheten (VMA)</Link> används när det finns fara för liv,
-        hälsa, egendom eller miljö. Meddelandet sänds i radio och tv och skickas till mobiler i området. I många tätorter
+        hälsa, egendom eller miljö. Meddelandet sänds i radio och tv och skickas till mobiler i området, sedan
+        sommaren 2026 även med larmet <Link href="/guider/se-alert">SE-Alert</Link>. I många tätorter
         finns dessutom utomhussignalen <Link href="/fakta/hesa-fredrik">Hesa Fredrik</Link>.
       </p>
       <div className="table-wrap">

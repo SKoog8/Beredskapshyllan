@@ -76,7 +76,8 @@ export default function Content() {
       <h2>Gör en enkel krisplan</h2>
       <p>
         Sakerna på hyllan är bara halva beredskapen. Den andra halvan är att veta vad ni ska göra. Sätt er en kväll och
-        bestäm några saker tillsammans – och skriv ner dem på papper, eftersom mobilen kan vara urladdad.
+        bestäm några saker tillsammans – och skriv ner dem på papper, eftersom mobilen kan vara urladdad. En färdig mall
+        finns i guiden <Link href="/guider/krisplan-for-familjen">krisplan för familjen</Link>.
       </p>
       <ul>
         <li>Var samlas ni om ni inte kan nå varandra? Bestäm en plats hemma och en reservplats.</li>

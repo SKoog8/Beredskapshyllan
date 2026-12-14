@@ -34,7 +34,7 @@ export default function Content() {
       <p>
         Inte utan rening. Regnvatten från tak kan innehålla fågelspillning, löv, partiklar och ämnen från takmaterialet.
         Använd det i första hand till toalett, hygien och disk. I en nödsituation kan regnvatten göras drickbart genom
-        att filtrera bort partiklar och sedan koka det – men vatten från tak med koppar, tjärpapp eller gamla material kan
+        att filtrera bort partiklar och sedan <Link href="/guider/koka-vatten">koka det</Link> – men vatten från tak med koppar, tjärpapp eller gamla material kan
         innehålla ämnen som inte försvinner. Läs mer om{" "}
         <Link href="/guider/vattenfilter-for-kris">vattenfilter och rening</Link>.
       </p>
