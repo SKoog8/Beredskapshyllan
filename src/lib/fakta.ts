@@ -246,7 +246,7 @@ export const TERMS: Term[] = [
       "Riksbanken uppmanar också till att använda kontanter regelbundet i vardagen, så att kontanthanteringen hålls i gång och fungerar i en kris.",
     ],
     topic: "pengar",
-    guides: ["kontanter-hemma", "giltiga-sedlar-och-mynt", "ekonomisk-beredskap"],
+    guides: ["kontanter-hemma", "giltiga-sedlar-och-mynt", "ekonomisk-beredskap", "viktiga-papper-i-kris"],
     related: ["hemberedskap"],
     source: {
       name: "Riksbanken",

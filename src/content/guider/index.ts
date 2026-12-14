@@ -46,6 +46,7 @@ import * as g_valj_vattendunk from "./valj-vattendunk";
 import * as g_valj_vevradio from "./valj-vevradio";
 import * as g_vattenfilter_for_kris from "./vattenfilter-for-kris";
 import * as g_ved_for_en_vecka from "./ved-for-en-vecka";
+import * as g_viktiga_papper_i_kris from "./viktiga-papper-i-kris";
 
 interface GuideContent {
   default: ComponentType;
@@ -98,4 +99,5 @@ export const CONTENT: Record<string, GuideContent> = {
   "valj-vevradio": g_valj_vevradio,
   "vattenfilter-for-kris": g_vattenfilter_for_kris,
   "ved-for-en-vecka": g_ved_for_en_vecka,
+  "viktiga-papper-i-kris": g_viktiga_papper_i_kris,
 };

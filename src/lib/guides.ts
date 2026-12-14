@@ -517,6 +517,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-12",
     minutes: 5,
   },
+  {
+    slug: "viktiga-papper-i-kris",
+    title: "Viktiga papper i kris – vad ska finnas i beredskapspärmen?",
+    seoTitle: "Viktiga papper i kris – beredskapspärmen",
+    description:
+      "Telefonlista, bankuppgifter, försäkringsbrev och läkemedelslista på papper: så samlar du viktiga papper inför en kris när mobil och BankID inte fungerar.",
+    topic: "grunderna",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    minutes: 4,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

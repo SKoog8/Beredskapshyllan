@@ -78,7 +78,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Ved: hur mycket behövs för en vecka och hur du förvarar den → `ved-for-en-vecka`
 - [x] Hemberedskap på budget – det viktigaste för under 1 000 kr → `hemberedskap-pa-budget` (skriven utan prisgränser)
 - [x] Batterier för beredskap: AA, AAA och laddbara – vad håller längst? → `batterier-for-beredskap`
-- [ ] Viktiga papper och kopior: vad ska finnas i pärmen?
+- [x] Viktiga papper och kopior: vad ska finnas i pärmen? → `viktiga-papper-i-kris`
 - [ ] Krisplan för familjen – mötesplats, kontaktlista och roller
 - [ ] Stearinljus, värmeljus och brandsäkerhet vid strömavbrott
 - [ ] Översvämning: så skyddar du huset och vad du gör efteråt
