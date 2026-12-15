@@ -4,17 +4,37 @@ import Faq from "@/components/Faq";
 import { Products } from "@/components/ProductCard";
 
 export const sources = [
-  { name: "PTS: Radiotillstånd och undantag från tillståndsplikt", url: "https://pts.se/radio/radiotillstand/" },
+  { name: "PTS: Radiotillstånd", url: "https://pts.se/radio/radiotillstand/" },
+  { name: "PTSFS 2025:1 – Post- och telestyrelsens föreskrifter om undantag från tillståndsplikt för användning av vissa radiosändare", url: "https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf" },
 ];
 
 export default function Content() {
   return (
     <>
       <p>
-        <strong>Kommunikationsradio – som PMR446, jaktradio och 27 MHz-radio – låter dig prata med familj och grannar
-        utan mobilnät.</strong> När mobilmasterna slutar fungera kan en enkel walkie-talkie göra stor skillnad för att
+        <strong>PMR446 är walkie-talkies som får användas utan tillstånd på frekvenserna 446,0–446,2 MHz, och som
+        låter dig prata med familj och grannar utan mobilnät.</strong> Jaktradio och 27 MHz-radio fungerar på samma sätt
+        men har längre räckvidd. När mobilmasterna slutar fungera kan en enkel walkie-talkie göra stor skillnad för att
         hålla kontakt inom kvarteret eller byn. Här är skillnaderna och reglerna.
       </p>
+
+      <h2>Vad är PMR446?</h2>
+      <p>
+        PMR står för Private Mobile Radio, och 446 för frekvensen i megahertz. Enligt Post- och telestyrelsens (PTS)
+        föreskrifter gäller detta för att använda PMR446 utan tillstånd:
+      </p>
+      <ul>
+        <li>Frekvens 446,0–446,2 MHz.</li>
+        <li>Högsta effekt 500 mW e.r.p.</li>
+        <li>Radion ska vara handhållen och ha inbyggd antenn.</li>
+        <li>Radiorna pratar direkt med varandra. Basstationer och repeatrar är inte tillåtna.</li>
+      </ul>
+      <p>
+        Det gör PMR-radio billig och enkel, men räckvidden blir kort. Köp radio som är gjord för PMR446 och såld för den
+        europeiska marknaden. Radio som är byggd för andra länders regler kan sända på frekvenser som inte är tillåtna i
+        Sverige.
+      </p>
+      <Products ids={["pmr-radio"]} />
 
       <h2>Tre typer som inte kräver tillstånd</h2>
       <p>
@@ -39,7 +59,7 @@ export default function Content() {
             <tr>
               <td>Jaktradio</td>
               <td>155,400–155,525 MHz</td>
-              <td>Längre räckvidd på landsbygden. Används av många jägare.</td>
+              <td>Upp till 5 W. Undantaget gäller radio för jord- och skogsbruk samt jakt.</td>
             </tr>
             <tr>
               <td>Privatradio (27 MHz)</td>
@@ -49,6 +69,12 @@ export default function Content() {
           </tbody>
         </table>
       </div>
+
+      <p>
+        Jaktradio får alltså inte användas till vad som helst utan tillstånd. Fyra av jaktradiofrekvenserna får inte
+        heller användas till sjöss inom svenskt vatten. För vanlig kommunikation mellan grannar är PMR446 eller 27 MHz
+        rätt val.
+      </p>
 
       <h2>Räckvidd i verkligheten</h2>
       <p>
@@ -70,19 +96,22 @@ export default function Content() {
           <Link href="/guider/valj-vevradio">en vanlig radio</Link> och Sveriges Radio P4.
         </p>
       </Callout>
-      <Products ids={["pmr-radio"]} />
-
       <h2>Vill du lära dig mer?</h2>
       <p>
         Sändaramatörer har tillstånd att använda betydligt fler frekvenser och har ofta en viktig roll i samhällets
-        beredskap. Det kräver ett certifikat. Frivilliga organisationer erbjuder kurser i radiokommunikation.
+        beredskap. Det kräver ett certifikat. Frivilliga organisationer erbjuder kurser i radiokommunikation. Fler sätt att hålla kontakten finns i guiden
+        om <Link href="/guider/kommunikation-i-kris">kommunikation i kris</Link>.
       </p>
 
       <Faq
         items={[
           {
+            q: "Vad är PMR446?",
+            a: "PMR446 är walkie-talkies som får användas utan tillstånd på 446,0–446,2 MHz. De ska vara handhållna med inbyggd antenn, sända med högst 500 mW e.r.p. och prata direkt med varandra utan repeater.",
+          },
+          {
             q: "Behöver man tillstånd för walkie-talkie?",
-            a: "Nej, inte för PMR446, jaktradio i bandet 155,400–155,525 MHz eller privatradio på 27 MHz, enligt PTS. Utrustningen ska vara godkänd för användning i Sverige.",
+            a: "Inte för PMR446 eller privatradio på 27 MHz. Jaktradio på 155,400–155,525 MHz är undantagen från tillstånd när den används för jord- och skogsbruk eller jakt. Radion ska vara godkänd för användning i Sverige.",
           },
           {
             q: "Hur långt når en PMR-radio?",

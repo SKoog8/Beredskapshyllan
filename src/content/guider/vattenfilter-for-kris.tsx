@@ -5,15 +5,33 @@ import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Tillgång till vatten i kris", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/vatten/tillgang-till-vatten-i-kris/" },
+  { name: "Livsmedelsverket: När dricksvattnet måste kokas (faktablad)", url: "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/faktablad/faktablad-kokning-av-dricksvatten.pdf" },
 ];
 
 export default function Content() {
   return (
     <>
       <p>
-        <strong>Ett vattenfilter gör vatten från en sjö, en bäck eller en brunn säkrare att dricka genom att filtrera
-        bort bakterier och parasiter.</strong> Det är ett bra komplement till lagrat vatten om du bor nära vatten. Men
-        filter är inte magiska: de flesta tar inte bort virus eller kemikalier. Här är skillnaderna.
+        <strong>Ett vattenfilter gör sjövatten säkrare att dricka genom att filtrera bort bakterier och parasiter, men de
+        flesta filter tar inte bort virus eller kemikalier.</strong> Säkrast är därför att filtrera och sedan koka
+        vattnet eller använda reningstabletter. Ett filter eller en vattenrenare är ett bra komplement till lagrat vatten
+        om du bor nära en sjö eller en bäck.
+      </p>
+
+      <h2>Så renar du sjövatten steg för steg</h2>
+      <ol>
+        <li>Ta vattnet där det rinner, eller en bit ut från stranden. Myndigheten för civilt försvar (MCF) ger det rådet.
+          Undvik stillastående vatten, vatten med algblomning och vatten nära vägar, åkrar, båthamnar och industrier.</li>
+        <li>Låt grumligt vatten stå så att partiklar sjunker, och häll av det klara.</li>
+        <li>Filtrera vattnet genom ditt vattenfilter. Har du inget filter: häll det genom en ren duk eller ett kaffefilter
+          för att få bort det grövsta.</li>
+        <li>Koka upp vattnet tills det bubblar kraftigt, eller använd reningstabletter enligt förpackningen. MCF råder att
+          alltid koka vatten som du har hämtat ute.</li>
+        <li>Häll upp i ett rent kärl och förvara det svalt.</li>
+      </ol>
+      <p>
+        Hur kokningen går till och vad du får använda okokt vatten till står i guiden{" "}
+        <Link href="/guider/koka-vatten">koka vatten</Link>.
       </p>
 
       <h2>Tre sätt att rena vatten</h2>
@@ -50,7 +68,11 @@ export default function Content() {
         därefter. Följ alltid tillverkarens anvisningar.
       </p>
 
-      <h2>Typer av filter</h2>
+      <h2>Typer av filter och vattenrenare</h2>
+      <p>
+        Vattenrenare är ett samlingsnamn för produkter som gör vatten drickbart. Det kan vara mekaniska filter, men också
+        apparater som renar med UV-ljus eller kemikalier. Läs alltid vad just din modell tar bort.
+      </p>
       <ul>
         <li><strong>Sugrör:</strong> du dricker direkt genom filtret. Billigt och lätt, men opraktiskt för en familj.</li>
         <li><strong>Klämflaska eller påse:</strong> fyll påsen och pressa vattnet genom filtret. Bra till en eller två
@@ -91,6 +113,14 @@ export default function Content() {
           {
             q: "Kan man dricka sjövatten om man filtrerar det?",
             a: "Ett filter gör sjövatten säkrare genom att ta bort bakterier och parasiter. Kombinera gärna med kokning eller reningstabletter, och ta inte vatten som kan vara förorenat av kemikalier.",
+          },
+          {
+            q: "Vilken vattenrenare är bäst för sjövatten?",
+            a: "Välj en som tar bort bakterier och parasiter, och gärna virus – det står på förpackningen. För en familj är ett gravitationsfilter praktiskt. Ingen vattenrenare för hemmabruk gör kemiskt förorenat vatten säkert.",
+          },
+          {
+            q: "Måste man koka sjövatten?",
+            a: "Myndigheten för civilt försvar råder att alltid koka vatten som du har hämtat ute. Koka upp tills det bubblar kraftigt. Har du ett filter, filtrera först så att vattnet blir klart.",
           },
         ]}
       />

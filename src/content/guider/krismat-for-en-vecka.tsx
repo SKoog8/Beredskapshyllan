@@ -11,8 +11,9 @@ export default function Content() {
   return (
     <>
       <p>
-        Krismat är inte specialmat. Det är vanlig mat som håller i rumstemperatur, ger mycket energi och går att äta kall
-        eller laga med lite vatten. Har du rätt saker i skafferiet klarar familjen en vecka utan att handla – och utan
+        <strong>Krismat är vanlig mat som håller i rumstemperatur, ger mycket energi och går att äta kall eller laga med
+        lite vatten</strong> – till exempel knäckebröd, konserver, nötter, müsli och havregryn. Det är alltså inte
+        specialmat. Har du rätt saker i skafferiet klarar familjen en vecka utan att handla – och utan
         att äta något ni inte tycker om.
       </p>
 
@@ -64,6 +65,12 @@ export default function Content() {
           engångstallrikar och bestick, så sparar du vatten på disken.
         </p>
       </Callout>
+
+      <p>
+        Vill du ha färdiga förslag? Se <Link href="/guider/krismat-utan-tillagning">30 sorters krismat som inte behöver
+        tillagas</Link> och en <Link href="/guider/krismeny-for-en-vecka">krismeny för en vecka med inköpslista</Link>.
+        I <Link href="/kalkylator">kalkylatorn</Link> räknar du ut hur mycket ditt hushåll behöver.
+      </p>
 
       <h2>Bygg ett rullande lager</h2>
       <p>

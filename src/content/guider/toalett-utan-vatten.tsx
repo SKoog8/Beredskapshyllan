@@ -11,9 +11,10 @@ export default function Content() {
   return (
     <>
       <p>
-        Det är lätt att glömma bort, men när vattnet slutar komma ur kranen går det inte heller att spola. Att hälla
-        dricksvatten i toaletten är slöseri, och i ett avloppsnät som inte fungerar kan det till och med svämma över. En
-        enkel nödtoalett löser problemet – och god hygien förhindrar att magsjuka sprids.
+        <strong>När vattnet är borta gör du en nödtoalett: lägg en kraftig påse i toalettstolen eller i en hink, strö
+        kattsand, kompostströ eller sågspån över efter varje besök och knyt ihop påsen.</strong> Fortsätter du att
+        använda toaletten som vanligt kan det snabbt bli stopp i avloppet, särskilt i flerbostadshus. Att hälla
+        dricksvatten i toaletten är dessutom slöseri med det vatten ni behöver att dricka.
       </p>
 
       <h2>Så gör du en nödtoalett</h2>
@@ -36,10 +37,23 @@ export default function Content() {
       </ol>
       <Products ids={["torrdass-pasar"]} />
 
+      <h2>Kiss och bajs var för sig</h2>
+      <p>
+        Myndigheten för civilt försvar (MCF) föreslår att du kissar i toaletten som vanligt men lägger pappret i en hink
+        eller papperskorg med tätt lock bredvid. Till bajs används påsen i toalettstolen, gärna en biologiskt nedbrytbar
+        påse. Det gör att påsarna inte blir lika tunga och fylls långsammare.
+      </p>
+      <p>
+        Bor du med egen tomt och utan grannar nära kan det vara enklast att gå ut. Gräv en grop långt från vattendrag och
+        stigar, och täck över ordentligt efteråt. Ett utedass eller en husvagn med toalett är också användbart.
+      </p>
+
       <h2>Vad gör man med påsarna?</h2>
       <p>
         Förvara de ihopknutna påsarna i en tät behållare, till exempel en soptunna med lock, svalt och avskilt från
-        bostaden. Kommunen informerar om hur avfallet ska tas om hand om ett avbrott blir långvarigt. Har du trädgård
+        bostaden. Kommunen ansvarar för avfallet och informerar om hur det ska tas om hand om ett avbrott blir
+        långvarigt. Det kan till exempel vara containrar där påsarna kan slängas, utställda bajamajor eller hämtning av
+        latrintunnor. Har du trädgård
         och möjlighet kan kommunen ge råd om att gräva ner avfallet – men gör det inte nära brunnar eller vattendrag.
       </p>
 
@@ -57,8 +71,9 @@ export default function Content() {
           magsjuka.
         </li>
         <li>
-          <strong>Tvätta kroppen i etapper.</strong> En tvättlapp och en liten skål vatten räcker långt. Våtservetter är
-          ett bra komplement.
+          <strong>Fempunktstvätt.</strong> En tvättlapp och lite vatten i handfatet räcker. Tvätta ansikte, händer,
+          armhålor, underliv och fötter, i den ordningen. Våtservetter eller tvättkräm utan sköljning fungerar när
+          vattnet är helt slut.
         </li>
         <li>
           <strong>Tänder.</strong> Borsta med en mugg vatten.
@@ -73,7 +88,9 @@ export default function Content() {
       </ul>
       <p>
         Mer om att lagra vatten finns i guiden{" "}
-        <Link href="/guider/hur-mycket-vatten-behover-man">hur mycket vatten behöver man i en kris</Link>.
+        <Link href="/guider/hur-mycket-vatten-behover-man">hur mycket vatten behöver man i en kris</Link>. Läkemedel
+        och första hjälpen finns i guiden om <Link href="/guider/hemapotek-och-mediciner">hemapotek</Link>, och
+        resten av förrådet på <Link href="/checklista">checklistan</Link>.
       </p>
 
       <Faq
@@ -81,6 +98,10 @@ export default function Content() {
           {
             q: "Hur gör man om toaletten inte går att spola?",
             a: "Gör en nödtoalett: lägg en kraftig soppåse i en hink eller under toalettsitsen, strö i kattsand, torvströ eller sågspån och strö på mer efter varje besök. Knyt ihop påsen när den är halvfull och förvara den avskilt.",
+          },
+          {
+            q: "Vad kan man strö i en nödtoalett?",
+            a: "Kattsand, kompostströ, torvströ eller sågspån. Strö på ett nytt lager efter varje besök så att vätska och lukt binds.",
           },
           {
             q: "Kan man spola toaletten med en hink vatten?",

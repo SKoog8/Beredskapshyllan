@@ -527,12 +527,13 @@ export const TERMS: Term[] = [
     term: "PMR-radio (PMR446)",
     short: "Licensfri kommunikationsradio för korta avstånd, som fungerar utan mobilnät.",
     body: [
-      "PMR446 är ett frekvensband runt 446 MHz som får användas utan tillstånd i Europa, med en låg sändareffekt. Räckvidden är i praktiken ofta några hundra meter till ett par kilometer, beroende på terräng och bebyggelse.",
+      "PMR446 är frekvensbandet 446,0–446,2 MHz, som i Sverige får användas utan tillstånd av handhållna radioapparater med inbyggd antenn och en effekt på högst 500 mW e.r.p. Räckvidden är i praktiken ofta några hundra meter till ett par kilometer, beroende på terräng och bebyggelse.",
       "I en kris kan PMR-radio hålla ihop familjen eller grannskapet när mobilnätet ligger nere. Kom överens i förväg om kanal och tider.",
     ],
     topic: "kommunikation",
     guides: ["pmr-och-jaktradio"],
     related: ["vevradio"],
+    source: { name: "PTSFS 2025:1 – föreskrifter om undantag från tillståndsplikt", url: "https://pts.se/contentassets/b05c8a7d01a64783aafc6a19e1b78590/ptsfs-2025-1-foreskrifter-om-undantag-fran-tillstandsplikt-for-anvandning-av-vissa-radiosandare.pdf" },
   },
   {
     slug: "bast-fore",

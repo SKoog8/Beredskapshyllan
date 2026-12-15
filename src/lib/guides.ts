@@ -45,13 +45,13 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "krismat-for-en-vecka",
-    title: "Krismat för en vecka – lista, mängder och ett förråd som inte blir gammalt",
-    seoTitle: "Krismat för en vecka – lista och mängder",
+    title: "Krismat – lista för en vecka, mängder och ett förråd som inte blir gammalt",
+    seoTitle: "Krismat: lista för en vecka och mängder",
     description:
-      "Vilken mat ska man ha hemma i en kris? En färdig lista med krismat som håller utan kyl, hur mycket som behövs och hur du roterar förrådet.",
+      "Krismat är vanlig mat som håller utan kyl. Här är listan på vad ni ska ha hemma, hur mycket som behövs per person och hur förrådet hålls färskt.",
     topic: "mat",
     published: "2026-12-08",
-    updated: "2026-12-08",
+    updated: "2026-12-15",
     minutes: 8,
     featured: true,
   },
@@ -102,13 +102,13 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "toalett-utan-vatten",
-    title: "Toalett utan vatten: så gör du en nödtoalett hemma",
-    seoTitle: "Toalett utan vatten – gör en nödtoalett",
+    title: "Toalett utan vatten: så gör du en nödtoalett när du inte kan spola",
+    seoTitle: "Toalett utan vatten – så gör du en nödtoalett",
     description:
-      "När vattnet är borta går det inte att spola. Så gör du en enkel nödtoalett med hink och soppåsar, och så sköter du hygienen utan rinnande vatten.",
+      "Kan du inte spola? Så gör du en nödtoalett med hink, påse och kattsand eller sågspån, vad du gör med avfallet och hur du håller hygienen utan vatten.",
     topic: "hygien-och-halsa",
     published: "2026-12-08",
-    updated: "2026-12-08",
+    updated: "2026-12-15",
     minutes: 5,
   },
   {
@@ -232,13 +232,13 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "vattenfilter-for-kris",
-    title: "Vattenfilter för kris – så renar du vatten från sjö och bäck",
-    seoTitle: "Vattenfilter för kris – rena sjövatten",
+    title: "Vattenfilter och vattenrenare för sjövatten – så gör du vattnet drickbart",
+    seoTitle: "Vattenfilter för sjövatten – så renar du det",
     description:
-      "Vad tar ett vattenfilter bort, och vad tar det inte bort? Jämför filter, kokning och reningstabletter och välj rätt för hemberedskapen.",
+      "Kan man dricka sjövatten med vattenfilter? Så renar du vatten från sjö och bäck steg för steg, och vad filter, vattenrenare, kokning och tabletter tar bort.",
     topic: "vatten",
     published: "2026-12-08",
-    updated: "2026-12-08",
+    updated: "2026-12-15",
     minutes: 5,
   },
   {
@@ -375,13 +375,13 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "pmr-och-jaktradio",
-    title: "PMR, jaktradio och 27 MHz – prata utan mobilnät",
-    seoTitle: "PMR och jaktradio – prata utan mobilnät",
+    title: "PMR446, jaktradio och 27 MHz – walkie-talkie utan mobilnät",
+    seoTitle: "PMR446 och jaktradio – radio utan tillstånd",
     description:
-      "Kommunikationsradio utan tillstånd: skillnaden mellan PMR446, jaktradio och 27 MHz, verklig räckvidd och hur ni använder radion i en kris.",
+      "Vad är PMR446? Så fungerar PMR-radio, jaktradio och 27 MHz utan tillstånd: frekvenser, effekt, verklig räckvidd och hur ni använder radion i en kris.",
     topic: "kommunikation",
     published: "2026-12-08",
-    updated: "2026-12-08",
+    updated: "2026-12-15",
     minutes: 5,
   },
   {
@@ -397,13 +397,13 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "giltiga-sedlar-och-mynt",
-    title: "Giltiga sedlar och mynt – är dina krispengar giltiga?",
-    seoTitle: "Giltiga sedlar och mynt i Sverige",
+    title: "Giltiga sedlar och mynt – och vad du gör med gamla pengar",
+    seoTitle: "Giltiga sedlar och mynt – och gamla pengar",
     description:
-      "Vilka sedlar och mynt gäller i Sverige? Kontrollera att kontanterna i hemberedskapen är giltiga, och hur du löser in gamla sedlar.",
+      "Är din 500-lapp giltig? Se vilka sedlar och mynt som gäller, hur du löser in gamla sedlar före 30 juni 2027 och vad du gör med gamla mynt.",
     topic: "pengar",
     published: "2026-12-08",
-    updated: "2026-12-08",
+    updated: "2026-12-15",
     minutes: 3,
   },
   {
