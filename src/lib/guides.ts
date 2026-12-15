@@ -605,6 +605,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-14",
     minutes: 5,
   },
+  {
+    slug: "varmebolja-och-torka",
+    title: "Värmebölja och torka: så förbereder du dig och hemmet på sommaren",
+    seoTitle: "Värmebölja och torka – så förbereder du dig",
+    description:
+      "Så klarar du värmebölja och torka: när SMHI varnar, hur du håller hemmet svalt, vilka som är i riskgrupp, hur du sparar vatten och vad eldningsförbud innebär.",
+    topic: "grunderna",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);
