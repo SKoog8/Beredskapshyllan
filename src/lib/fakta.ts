@@ -644,7 +644,7 @@ export const TERMS: Term[] = [
       "Fundera i förväg på vad du tar med och vart du kan åka. Stäng av gas, vatten och el, stäng fönstren och lås när du går, och följ myndigheternas anvisningar.",
     ],
     topic: "grunderna",
-    guides: ["krisplan-for-familjen", "krisvaska-packlista", "oversvamning-skydda-huset"],
+    guides: ["krisplan-for-familjen", "krisvaska-packlista", "oversvamning-skydda-huset", "skogsbrand-nara-hemmet"],
     related: ["krisvaska", "vma"],
     source: { name: "Myndigheten för civilt försvar", url: "https://www.mcf.se/sv/rad-till-privatpersoner/skyddsrum-utrymning-och-varningssystem/om-du-behover-utrymma-eller-evakuera/" },
   },

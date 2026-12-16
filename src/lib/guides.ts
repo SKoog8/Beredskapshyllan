@@ -616,6 +616,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-15",
     minutes: 5,
   },
+  {
+    slug: "skogsbrand-nara-hemmet",
+    title: "Skogsbrand nära hemmet: så förbereder du dig och utrymmer rätt",
+    seoTitle: "Skogsbrand nära hemmet – så förbereder du dig",
+    description:
+      "Så skyddar du huset mot gräs- och skogsbrand, vad du gör när branden närmar sig, hur du utrymmer rätt och hur du skyddar dig mot röken.",
+    topic: "grunderna",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

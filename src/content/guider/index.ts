@@ -41,6 +41,7 @@ import * as g_oversvamning_skydda_huset from "./oversvamning-skydda-huset";
 import * as g_pmr_och_jaktradio from "./pmr-och-jaktradio";
 import * as g_samla_regnvatten from "./samla-regnvatten";
 import * as g_se_alert from "./se-alert";
+import * as g_skogsbrand_nara_hemmet from "./skogsbrand-nara-hemmet";
 import * as g_skyddsrum from "./skyddsrum";
 import * as g_solceller_och_batteri_som_reservkraft from "./solceller-och-batteri-som-reservkraft";
 import * as g_stearinljus_vid_stromavbrott from "./stearinljus-vid-stromavbrott";
@@ -102,6 +103,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "pmr-och-jaktradio": g_pmr_och_jaktradio,
   "samla-regnvatten": g_samla_regnvatten,
   "se-alert": g_se_alert,
+  "skogsbrand-nara-hemmet": g_skogsbrand_nara_hemmet,
   "skyddsrum": g_skyddsrum,
   "solceller-och-batteri-som-reservkraft": g_solceller_och_batteri_som_reservkraft,
   "stearinljus-vid-stromavbrott": g_stearinljus_vid_stromavbrott,

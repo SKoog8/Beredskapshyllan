@@ -83,7 +83,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Stearinljus, värmeljus och brandsäkerhet vid strömavbrott → `stearinljus-vid-stromavbrott`
 - [x] Översvämning: så skyddar du huset och vad du gör efteråt → `oversvamning-skydda-huset`
 - [x] Värmebölja och torka – beredskap på sommaren → `varmebolja-och-torka`
-- [ ] Skogsbrand nära hemmet: förbered dig och utrym rätt
+- [x] Skogsbrand nära hemmet: förbered dig och utrym rätt → `skogsbrand-nara-hemmet`
 - [x] Stormar: förbered huset och tomten → `forbered-huset-for-storm`
 - [ ] Mobilen i kris: spara batteri, offline-kartor och nödnummer
 - [ ] Vad gör kommunen i en kris? Trygghetspunkter, nödvatten och information
