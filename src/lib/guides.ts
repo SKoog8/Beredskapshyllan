@@ -627,6 +627,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-16",
     minutes: 5,
   },
+  {
+    slug: "mobilen-i-kris",
+    title: "Mobilen i kris: spara batteri, offlinekartor och nödnummer",
+    seoTitle: "Mobilen i kris – batteri, kartor och 112",
+    description:
+      "Så förbereder du mobilen för en kris: spara batteri vid strömavbrott, ladda ner offlinekartor, skriv upp nödnummer och vad du gör om du inte når 112.",
+    topic: "kommunikation",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

@@ -35,6 +35,7 @@ import * as g_krismeny_for_en_vecka from "./krismeny-for-en-vecka";
 import * as g_krisplan_for_familjen from "./krisplan-for-familjen";
 import * as g_krisvaska_packlista from "./krisvaska-packlista";
 import * as g_laga_mat_utan_el from "./laga-mat-utan-el";
+import * as g_mobilen_i_kris from "./mobilen-i-kris";
 import * as g_odla_sjalv_for_beredskap from "./odla-sjalv-for-beredskap";
 import * as g_om_krisen_eller_kriget_kommer from "./om-krisen-eller-kriget-kommer";
 import * as g_oversvamning_skydda_huset from "./oversvamning-skydda-huset";
@@ -97,6 +98,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "krisplan-for-familjen": g_krisplan_for_familjen,
   "krisvaska-packlista": g_krisvaska_packlista,
   "laga-mat-utan-el": g_laga_mat_utan_el,
+  "mobilen-i-kris": g_mobilen_i_kris,
   "odla-sjalv-for-beredskap": g_odla_sjalv_for_beredskap,
   "om-krisen-eller-kriget-kommer": g_om_krisen_eller_kriget_kommer,
   "oversvamning-skydda-huset": g_oversvamning_skydda_huset,

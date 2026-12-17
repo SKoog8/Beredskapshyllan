@@ -222,7 +222,7 @@ export const TERMS: Term[] = [
       "Spara numret i telefonen och skriv upp det på papper i krisplanen, eftersom mobilen kan vara urladdad.",
     ],
     topic: "kommunikation",
-    guides: ["kommunikation-i-kris"],
+    guides: ["kommunikation-i-kris", "mobilen-i-kris"],
     related: ["vma", "trygghetspunkt"],
   },
   {
@@ -262,7 +262,7 @@ export const TERMS: Term[] = [
       "Ladda powerbanken regelbundet – de flesta tappar laddning sakta när de ligger oanvända. Kombinera gärna med en solcellsladdare för längre avbrott.",
     ],
     topic: "el-och-ljus",
-    guides: ["stromavbrott-ljus-och-laddning", "batterier-for-beredskap"],
+    guides: ["stromavbrott-ljus-och-laddning", "batterier-for-beredskap", "mobilen-i-kris"],
     related: ["solcellsladdare", "vevradio"],
   },
   {

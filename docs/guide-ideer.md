@@ -85,7 +85,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Värmebölja och torka – beredskap på sommaren → `varmebolja-och-torka`
 - [x] Skogsbrand nära hemmet: förbered dig och utrym rätt → `skogsbrand-nara-hemmet`
 - [x] Stormar: förbered huset och tomten → `forbered-huset-for-storm`
-- [ ] Mobilen i kris: spara batteri, offline-kartor och nödnummer
+- [x] Mobilen i kris: spara batteri, offline-kartor och nödnummer → `mobilen-i-kris`
 - [ ] Vad gör kommunen i en kris? Trygghetspunkter, nödvatten och information
 - [ ] Ficklampa eller lykta – vilket ljus är bäst vid strömavbrott? (affiliate)
 - [x] Vattenrenare och kokning: hur länge ska vatten koka? → `koka-vatten`
