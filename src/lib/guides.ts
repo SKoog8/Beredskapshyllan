@@ -638,6 +638,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-17",
     minutes: 5,
   },
+  {
+    slug: "kommunen-i-kris",
+    title: "Vad gör kommunen i en kris? Trygghetspunkter, nödvatten och information",
+    seoTitle: "Vad gör kommunen i en kris?",
+    description:
+      "Kommunens ansvar i en kris: trygghetspunkter, nödvatten, information och krisstöd – och vad du själv behöver ordna innan något händer.",
+    topic: "grunderna",
+    published: "2026-12-18",
+    updated: "2026-12-18",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

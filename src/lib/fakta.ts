@@ -101,7 +101,7 @@ export const TERMS: Term[] = [
       "Var tänker din kommun ställa ut nödvatten? Information ges via kommunens webbplats, lokalradion och krisinformation.se.",
     ],
     topic: "vatten",
-    guides: ["hur-mycket-vatten-behover-man"],
+    guides: ["hur-mycket-vatten-behover-man", "kommunen-i-kris"],
     related: ["vattendunk", "kokningsrekommendation", "trygghetspunkt"],
   },
   {
@@ -234,7 +234,7 @@ export const TERMS: Term[] = [
       "Ta reda på var de närmaste trygghetspunkterna finns innan något händer – informationen finns på din kommuns webbplats.",
     ],
     topic: "kommunikation",
-    guides: ["kommunikation-i-kris", "hemberedskap-for-en-vecka"],
+    guides: ["kommunikation-i-kris", "hemberedskap-for-en-vecka", "kommunen-i-kris"],
     related: ["113-13", "nodvatten"],
   },
   {
