@@ -649,6 +649,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-18",
     minutes: 5,
   },
+  {
+    slug: "ficklampa-eller-lykta",
+    title: "Ficklampa eller lykta – vilket ljus är bäst vid strömavbrott?",
+    seoTitle: "Ficklampa eller lykta vid strömavbrott?",
+    description:
+      "Ficklampa, pannlampa, LED-lykta eller fotogenlampa? Så väljer du ljus till hemberedskapen och använder öppen låga säkert vid strömavbrott.",
+    topic: "el-och-ljus",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

@@ -10,6 +10,7 @@ import * as g_braskamin_som_reservvarme from "./braskamin-som-reservvarme";
 import * as g_egen_brunn_vid_stromavbrott from "./egen-brunn-vid-stromavbrott";
 import * as g_ekonomisk_beredskap from "./ekonomisk-beredskap";
 import * as g_elverk_for_villan from "./elverk-for-villan";
+import * as g_ficklampa_eller_lykta from "./ficklampa-eller-lykta";
 import * as g_forbered_huset_for_storm from "./forbered-huset-for-storm";
 import * as g_forsta_hjalpen_kurs from "./forsta-hjalpen-kurs";
 import * as g_forvara_bensin_hemma from "./forvara-bensin-hemma";
@@ -74,6 +75,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "egen-brunn-vid-stromavbrott": g_egen_brunn_vid_stromavbrott,
   "ekonomisk-beredskap": g_ekonomisk_beredskap,
   "elverk-for-villan": g_elverk_for_villan,
+  "ficklampa-eller-lykta": g_ficklampa_eller_lykta,
   "forbered-huset-for-storm": g_forbered_huset_for_storm,
   "forsta-hjalpen-kurs": g_forsta_hjalpen_kurs,
   "forvara-bensin-hemma": g_forvara_bensin_hemma,
