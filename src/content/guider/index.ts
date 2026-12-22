@@ -5,6 +5,7 @@ import * as g_batterier_for_beredskap from "./batterier-for-beredskap";
 import * as g_beredskap_for_aldre_och_funktionsnedsattning from "./beredskap-for-aldre-och-funktionsnedsattning";
 import * as g_beredskap_for_husdjur from "./beredskap-for-husdjur";
 import * as g_beredskap_i_bilen_pa_vintern from "./beredskap-i-bilen-pa-vintern";
+import * as g_beredskap_i_bostadsrattsforeningen from "./beredskap-i-bostadsrattsforeningen";
 import * as g_beredskap_i_fritidshuset from "./beredskap-i-fritidshuset";
 import * as g_braskamin_som_reservvarme from "./braskamin-som-reservvarme";
 import * as g_egen_brunn_vid_stromavbrott from "./egen-brunn-vid-stromavbrott";
@@ -70,6 +71,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "beredskap-for-aldre-och-funktionsnedsattning": g_beredskap_for_aldre_och_funktionsnedsattning,
   "beredskap-for-husdjur": g_beredskap_for_husdjur,
   "beredskap-i-bilen-pa-vintern": g_beredskap_i_bilen_pa_vintern,
+  "beredskap-i-bostadsrattsforeningen": g_beredskap_i_bostadsrattsforeningen,
   "beredskap-i-fritidshuset": g_beredskap_i_fritidshuset,
   "braskamin-som-reservvarme": g_braskamin_som_reservvarme,
   "egen-brunn-vid-stromavbrott": g_egen_brunn_vid_stromavbrott,

@@ -660,6 +660,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-21",
     minutes: 5,
   },
+  {
+    slug: "beredskap-i-bostadsrattsforeningen",
+    title: "Beredskap i bostadsrättsföreningen: gemensamt förråd, plan och ansvar",
+    seoTitle: "Beredskap i bostadsrättsföreningen",
+    description:
+      "Vad ansvarar bostadsrättsföreningen för i en kris? Så gör ni en plan för huset, sköter skyddsrummet och väljer vad som är värt att dela på.",
+    topic: "grunderna",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

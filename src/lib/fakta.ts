@@ -376,7 +376,7 @@ export const TERMS: Term[] = [
       "Du har rätt att gå till närmaste skyddsrum, oavsett var du bor. Myndigheten för civilt försvar har en karta där du kan se var skyddsrummen finns.",
     ],
     topic: "grunderna",
-    guides: ["skyddsrum"],
+    guides: ["skyddsrum", "beredskap-i-bostadsrattsforeningen"],
     related: ["om-krisen-eller-kriget-kommer", "hesa-fredrik"],
   },
   {
@@ -660,6 +660,19 @@ export const TERMS: Term[] = [
     guides: ["oversvamning-skydda-huset", "forbered-huset-for-storm"],
     related: ["utrymning"],
     source: { name: "Myndigheten för civilt försvar", url: "https://www.mcf.se/siteassets/dokument/amnesomraden/skydd-mot-olyckor-och-farliga-amnen/naturolyckor-och-klimat/oversvamning/faktablad-oversvamning.pdf" },
+  },
+  {
+    slug: "krigsplacering",
+    term: "Krigsplacering",
+    short: "Att du har en bestämd uppgift om Sverige hamnar i krig eller höjd beredskap.",
+    body: [
+      "Du kan vara krigsplacerad som värnpliktig, civilpliktig eller genom din anställning. Du kan bara ha en krigsplacering åt gången, och Plikt- och prövningsverket för register över vilka som är krigsplacerade.",
+      "Den som är krigsplacerad som värnpliktig i ett krigsförband får en krigsplaceringsorder, där det bland annat står var du ska inställa dig. Är du osäker på om du är krigsplacerad genom jobbet kan du fråga din arbetsgivare.",
+    ],
+    topic: "grunderna",
+    guides: ["om-krisen-eller-kriget-kommer"],
+    related: ["totalforsvarsplikt", "hojd-beredskap", "beredskapslarm"],
+    source: { name: "Plikt- och prövningsverket", url: "https://pliktverket.se/totalforsvarsplikt-och-krigsplaceringar/krigsplaceringar/militara-krigsplaceringar" },
   },
 ];
 

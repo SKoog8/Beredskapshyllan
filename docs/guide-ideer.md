@@ -91,7 +91,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Vattenrenare och kokning: hur länge ska vatten koka? → `koka-vatten`
 - [x] Bränsle hemma: vad du får förvara av bensin, fotogen och T-röd → `forvara-bensin-hemma`
 - [x] SE-Alert: VMA direkt i mobilen → `se-alert`
-- [ ] Beredskap i bostadsrättsföreningen: gemensamt förråd, plan och ansvar
+- [x] Beredskap i bostadsrättsföreningen: gemensamt förråd, plan och ansvar → `beredskap-i-bostadsrattsforeningen`
 - [ ] Frysen vid strömavbrott: hur länge håller maten och vad ska slängas?
 - [ ] Brandsläckare och brandfilt hemma: vilken storlek och var? (affiliate)
 - [ ] Brandvarnare och kolmonoxidvarnare: placering och skötsel (affiliate)
@@ -99,7 +99,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [ ] Vad är civilplikt och krigsplacering – och hur vet du om du har en uppgift?
 
 ### Faktaord
-- [ ] Krigsplacering
+- [x] Krigsplacering → `/fakta/krigsplacering`
 - [ ] Allmän tjänsteplikt
 - [x] Faran över → `/fakta/faran-over`
 - [x] Utrymning → `/fakta/utrymning`
