@@ -671,6 +671,116 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-22",
     minutes: 5,
   },
+  {
+    slug: "frysen-vid-stromavbrott",
+    title: "Frysen vid strömavbrott: hur länge håller maten och vad ska slängas?",
+    seoTitle: "Frysen vid strömavbrott – hur länge håller maten?",
+    description:
+      "Hur länge håller frysen vid strömavbrott? Livsmedelsverkets råd om halvtinad mat, vad som kan frysas om och hur du räddar maten i kylen.",
+    topic: "mat",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 3,
+  },
+  {
+    slug: "brandvarnare",
+    title: "Brandvarnare: var ska den sitta och hur ofta ska du testa den?",
+    seoTitle: "Brandvarnare – placering, test och batteri",
+    description:
+      "Var ska brandvarnaren sitta, hur ofta ska den testas och varför piper den? MCF:s råd om placering, batteri, rengöring och sms-påminnelse.",
+    topic: "grunderna",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 3,
+  },
+  {
+    slug: "brandslackare-och-brandfilt",
+    title: "Brandsläckare och brandfilt hemma: vilken storlek och var?",
+    seoTitle: "Brandsläckare och brandfilt – storlek och placering",
+    description:
+      "Vilken brandsläckare ska du ha hemma och hur stor ska brandfilten vara? MCF:s råd om 6 kg pulversläckare, brandfilt, placering och hur du släcker.",
+    topic: "grunderna",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 4,
+  },
+  {
+    slug: "snooveder-hemma",
+    title: "Snöoväder: så klarar du dig hemma när vägarna är stängda",
+    seoTitle: "Snöoväder – klara dig hemma när vägarna stängs",
+    description:
+      "Vad betyder SMHI:s varningar för snöfall, och hur klarar du dig hemma vid snöoväder? Om elavbrott, värme, frusna rör och när du ska stanna inne.",
+    topic: "varme",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 3,
+  },
+  {
+    slug: "civilplikt-och-krigsplacering",
+    title: "Civilplikt och krigsplacering – hur vet du om du har en uppgift?",
+    seoTitle: "Civilplikt och krigsplacering – har du en uppgift?",
+    description:
+      "Vad är civilplikt, och hur vet du om du är krigsplacerad? Om totalförsvarsplikt, krigsplaceringsorder, arbetsgivaren och allmän tjänsteplikt.",
+    topic: "grunderna",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 3,
+  },
+  {
+    slug: "frivilliga-forsvarsorganisationer",
+    title: "Frivilliga försvarsorganisationer: alla 18 och hur du engagerar dig",
+    seoTitle: "Frivilliga försvarsorganisationer – alla 18 listade",
+    description:
+      "Vilka är de 18 frivilliga försvarsorganisationerna och hur går du med? Om FFO, Frivilliga resursgruppen i kommunen och andra sätt att hjälpa till.",
+    topic: "grunderna",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 3,
+  },
+  {
+    slug: "utrymning-och-evakuering",
+    title: "Utrymning och evakuering: vem bestämmer och vad tar du med?",
+    seoTitle: "Utrymning och evakuering – vem bestämmer?",
+    description:
+      "Vad händer vid en utrymning eller evakuering? Vem som bestämmer, skillnaden mellan kort och lång utrymning och MCF:s checklista för vad du tar med.",
+    topic: "grunderna",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 3,
+  },
+  {
+    slug: "oro-i-kris",
+    title: "Oro i kris: så hanterar du oron och pratar med barnen",
+    seoTitle: "Oro i kris – hantera oron och prata med barn",
+    description:
+      "Känner du oro för kris och krig? Råd från 1177 och Krisinformation om nyheter, rutiner och samtal med barn, och stödlinjer att ringa.",
+    topic: "hygien-och-halsa",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 3,
+  },
+  {
+    slug: "viktiga-telefonnummer",
+    title: "Viktiga telefonnummer i kris: 112, 113 13, 114 14 och 1177",
+    seoTitle: "Viktiga telefonnummer i kris – 112, 113 13 och 1177",
+    description:
+      "När ringer du 112, 113 13, 114 14 eller 1177? Så väljer du rätt nummer i en kris, vad det kostar och vilka nummer du ska ha på papper hemma.",
+    topic: "kommunikation",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 3,
+  },
+  {
+    slug: "prepping-for-nyborjare",
+    title: "Prepping för nybörjare: så börjar du preppa på rätt sätt",
+    seoTitle: "Prepping för nybörjare – så börjar du preppa",
+    description:
+      "Vad är prepping och hur börjar man? En enkel start enligt MCF:s råd om att preppa för en vecka: vatten, mat, värme, ljus och vanliga misstag.",
+    topic: "grunderna",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 4,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

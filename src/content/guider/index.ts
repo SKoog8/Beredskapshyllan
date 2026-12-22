@@ -7,7 +7,10 @@ import * as g_beredskap_for_husdjur from "./beredskap-for-husdjur";
 import * as g_beredskap_i_bilen_pa_vintern from "./beredskap-i-bilen-pa-vintern";
 import * as g_beredskap_i_bostadsrattsforeningen from "./beredskap-i-bostadsrattsforeningen";
 import * as g_beredskap_i_fritidshuset from "./beredskap-i-fritidshuset";
+import * as g_brandslackare_och_brandfilt from "./brandslackare-och-brandfilt";
+import * as g_brandvarnare from "./brandvarnare";
 import * as g_braskamin_som_reservvarme from "./braskamin-som-reservvarme";
+import * as g_civilplikt_och_krigsplacering from "./civilplikt-och-krigsplacering";
 import * as g_egen_brunn_vid_stromavbrott from "./egen-brunn-vid-stromavbrott";
 import * as g_ekonomisk_beredskap from "./ekonomisk-beredskap";
 import * as g_elverk_for_villan from "./elverk-for-villan";
@@ -15,6 +18,8 @@ import * as g_ficklampa_eller_lykta from "./ficklampa-eller-lykta";
 import * as g_forbered_huset_for_storm from "./forbered-huset-for-storm";
 import * as g_forsta_hjalpen_kurs from "./forsta-hjalpen-kurs";
 import * as g_forvara_bensin_hemma from "./forvara-bensin-hemma";
+import * as g_frivilliga_forsvarsorganisationer from "./frivilliga-forsvarsorganisationer";
+import * as g_frysen_vid_stromavbrott from "./frysen-vid-stromavbrott";
 import * as g_frystorkad_mat from "./frystorkad-mat";
 import * as g_gasolvarmare_inomhus from "./gasolvarmare-inomhus";
 import * as g_giltiga_sedlar_och_mynt from "./giltiga-sedlar-och-mynt";
@@ -41,16 +46,20 @@ import * as g_laga_mat_utan_el from "./laga-mat-utan-el";
 import * as g_mobilen_i_kris from "./mobilen-i-kris";
 import * as g_odla_sjalv_for_beredskap from "./odla-sjalv-for-beredskap";
 import * as g_om_krisen_eller_kriget_kommer from "./om-krisen-eller-kriget-kommer";
+import * as g_oro_i_kris from "./oro-i-kris";
 import * as g_oversvamning_skydda_huset from "./oversvamning-skydda-huset";
 import * as g_pmr_och_jaktradio from "./pmr-och-jaktradio";
+import * as g_prepping_for_nyborjare from "./prepping-for-nyborjare";
 import * as g_samla_regnvatten from "./samla-regnvatten";
 import * as g_se_alert from "./se-alert";
 import * as g_skogsbrand_nara_hemmet from "./skogsbrand-nara-hemmet";
 import * as g_skyddsrum from "./skyddsrum";
+import * as g_snooveder_hemma from "./snooveder-hemma";
 import * as g_solceller_och_batteri_som_reservkraft from "./solceller-och-batteri-som-reservkraft";
 import * as g_stearinljus_vid_stromavbrott from "./stearinljus-vid-stromavbrott";
 import * as g_stromavbrott_ljus_och_laddning from "./stromavbrott-ljus-och-laddning";
 import * as g_toalett_utan_vatten from "./toalett-utan-vatten";
+import * as g_utrymning_och_evakuering from "./utrymning-och-evakuering";
 import * as g_valj_pannlampa from "./valj-pannlampa";
 import * as g_valj_portabel_kraftstation from "./valj-portabel-kraftstation";
 import * as g_valj_sovsack_for_beredskap from "./valj-sovsack-for-beredskap";
@@ -60,6 +69,7 @@ import * as g_varmebolja_och_torka from "./varmebolja-och-torka";
 import * as g_vattenfilter_for_kris from "./vattenfilter-for-kris";
 import * as g_ved_for_en_vecka from "./ved-for-en-vecka";
 import * as g_viktiga_papper_i_kris from "./viktiga-papper-i-kris";
+import * as g_viktiga_telefonnummer from "./viktiga-telefonnummer";
 
 interface GuideContent {
   default: ComponentType;
@@ -73,7 +83,10 @@ export const CONTENT: Record<string, GuideContent> = {
   "beredskap-i-bilen-pa-vintern": g_beredskap_i_bilen_pa_vintern,
   "beredskap-i-bostadsrattsforeningen": g_beredskap_i_bostadsrattsforeningen,
   "beredskap-i-fritidshuset": g_beredskap_i_fritidshuset,
+  "brandslackare-och-brandfilt": g_brandslackare_och_brandfilt,
+  "brandvarnare": g_brandvarnare,
   "braskamin-som-reservvarme": g_braskamin_som_reservvarme,
+  "civilplikt-och-krigsplacering": g_civilplikt_och_krigsplacering,
   "egen-brunn-vid-stromavbrott": g_egen_brunn_vid_stromavbrott,
   "ekonomisk-beredskap": g_ekonomisk_beredskap,
   "elverk-for-villan": g_elverk_for_villan,
@@ -81,6 +94,8 @@ export const CONTENT: Record<string, GuideContent> = {
   "forbered-huset-for-storm": g_forbered_huset_for_storm,
   "forsta-hjalpen-kurs": g_forsta_hjalpen_kurs,
   "forvara-bensin-hemma": g_forvara_bensin_hemma,
+  "frivilliga-forsvarsorganisationer": g_frivilliga_forsvarsorganisationer,
+  "frysen-vid-stromavbrott": g_frysen_vid_stromavbrott,
   "frystorkad-mat": g_frystorkad_mat,
   "gasolvarmare-inomhus": g_gasolvarmare_inomhus,
   "giltiga-sedlar-och-mynt": g_giltiga_sedlar_och_mynt,
@@ -107,16 +122,20 @@ export const CONTENT: Record<string, GuideContent> = {
   "mobilen-i-kris": g_mobilen_i_kris,
   "odla-sjalv-for-beredskap": g_odla_sjalv_for_beredskap,
   "om-krisen-eller-kriget-kommer": g_om_krisen_eller_kriget_kommer,
+  "oro-i-kris": g_oro_i_kris,
   "oversvamning-skydda-huset": g_oversvamning_skydda_huset,
   "pmr-och-jaktradio": g_pmr_och_jaktradio,
+  "prepping-for-nyborjare": g_prepping_for_nyborjare,
   "samla-regnvatten": g_samla_regnvatten,
   "se-alert": g_se_alert,
   "skogsbrand-nara-hemmet": g_skogsbrand_nara_hemmet,
   "skyddsrum": g_skyddsrum,
+  "snooveder-hemma": g_snooveder_hemma,
   "solceller-och-batteri-som-reservkraft": g_solceller_och_batteri_som_reservkraft,
   "stearinljus-vid-stromavbrott": g_stearinljus_vid_stromavbrott,
   "stromavbrott-ljus-och-laddning": g_stromavbrott_ljus_och_laddning,
   "toalett-utan-vatten": g_toalett_utan_vatten,
+  "utrymning-och-evakuering": g_utrymning_och_evakuering,
   "valj-pannlampa": g_valj_pannlampa,
   "valj-portabel-kraftstation": g_valj_portabel_kraftstation,
   "valj-sovsack-for-beredskap": g_valj_sovsack_for_beredskap,
@@ -126,4 +145,5 @@ export const CONTENT: Record<string, GuideContent> = {
   "vattenfilter-for-kris": g_vattenfilter_for_kris,
   "ved-for-en-vecka": g_ved_for_en_vecka,
   "viktiga-papper-i-kris": g_viktiga_papper_i_kris,
+  "viktiga-telefonnummer": g_viktiga_telefonnummer,
 };

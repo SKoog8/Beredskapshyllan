@@ -92,11 +92,21 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Bränsle hemma: vad du får förvara av bensin, fotogen och T-röd → `forvara-bensin-hemma`
 - [x] SE-Alert: VMA direkt i mobilen → `se-alert`
 - [x] Beredskap i bostadsrättsföreningen: gemensamt förråd, plan och ansvar → `beredskap-i-bostadsrattsforeningen`
-- [ ] Frysen vid strömavbrott: hur länge håller maten och vad ska slängas?
-- [ ] Brandsläckare och brandfilt hemma: vilken storlek och var? (affiliate)
-- [ ] Brandvarnare och kolmonoxidvarnare: placering och skötsel (affiliate)
-- [ ] Vinteroväder och snökaos: klara dig hemma när vägarna är stängda
-- [ ] Vad är civilplikt och krigsplacering – och hur vet du om du har en uppgift?
+- [x] Frysen vid strömavbrott: hur länge håller maten och vad ska slängas? → `frysen-vid-stromavbrott`
+- [x] Brandsläckare och brandfilt hemma: vilken storlek och var? (affiliate) → `brandslackare-och-brandfilt`
+- [x] Brandvarnare och kolmonoxidvarnare: placering och skötsel (affiliate) → `brandvarnare`
+- [x] Vinteroväder och snökaos: klara dig hemma när vägarna är stängda → `snooveder-hemma`
+- [x] Vad är civilplikt och krigsplacering – och hur vet du om du har en uppgift? → `civilplikt-och-krigsplacering`
+- [x] Frivilliga försvarsorganisationer: alla 18 och hur du engagerar dig → `frivilliga-forsvarsorganisationer`
+- [x] Utrymning och evakuering: vem bestämmer och vad tar du med? → `utrymning-och-evakuering`
+- [x] Oro i kris: hantera oron och prata med barnen → `oro-i-kris`
+- [x] Viktiga telefonnummer i kris: 112, 113 13, 114 14 och 1177 → `viktiga-telefonnummer`
+- [x] Prepping för nybörjare → `prepping-for-nyborjare`
+- [ ] Grannsamarbete i kris: lär känna grannarna och planera tillsammans (MCF: engagera-dig/grannsamarbete-i-kris)
+- [ ] Kolmonoxidvarnare: när behövs den och var ska den sitta? (affiliate – hitta myndighetskälla först)
+- [ ] Spisvakt och brandskydd för äldre (MCF: brandskydd för särskilt riskutsatta)
+- [ ] Elavbrott på vintern: så länge håller huset värmen (Energimyndigheten)
+- [ ] Mönstring och mönstringsunderlaget: vad händer när du fyller 18? (Plikt- och prövningsverket)
 
 ### Faktaord
 - [x] Krigsplacering → `/fakta/krigsplacering`

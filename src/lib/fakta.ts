@@ -28,7 +28,7 @@ export const TERMS: Term[] = [
       "Myndigheten för civilt försvar rekommenderar att alla har hemberedskap. Ju fler som klarar sig själva, desto mer kan samhällets resurser läggas på dem som behöver hjälp mest.",
     ],
     topic: "grunderna",
-    guides: ["krisplan-for-familjen", "hemberedskap-for-en-vecka", "hemberedskap-pa-budget"],
+    guides: ["krisplan-for-familjen", "hemberedskap-for-en-vecka", "hemberedskap-pa-budget", "prepping-for-nyborjare"],
     related: ["rullande-lager", "myndigheten-for-civilt-forsvar", "totalforsvar"],
     source: { name: "Myndigheten för civilt försvar", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/" },
   },
@@ -41,7 +41,7 @@ export const TERMS: Term[] = [
       "Myndigheten för civilt försvar använder själv uttrycket \"preppa för en vecka\" för att beskriva den grundnivå som alla hushåll bör ha.",
     ],
     topic: "grunderna",
-    guides: ["hemberedskap-for-en-vecka"],
+    guides: ["hemberedskap-for-en-vecka", "prepping-for-nyborjare"],
     related: ["hemberedskap", "rullande-lager"],
   },
   {
@@ -161,7 +161,7 @@ export const TERMS: Term[] = [
       "Använd aldrig grill, elverk eller kök som är gjorda för utomhusbruk inomhus. En kolmonoxidvarnare är billig och varnar innan halterna blir farliga. Symtom är huvudvärk, yrsel, illamående och trötthet.",
     ],
     topic: "varme",
-    guides: ["hall-varmen-vid-stromavbrott", "gasolvarmare-inomhus", "braskamin-som-reservvarme", "ved-for-en-vecka"],
+    guides: ["hall-varmen-vid-stromavbrott", "gasolvarmare-inomhus", "braskamin-som-reservvarme", "ved-for-en-vecka", "brandvarnare"],
     related: ["stormkok", "elverk"],
   },
   {
@@ -222,7 +222,7 @@ export const TERMS: Term[] = [
       "Spara numret i telefonen och skriv upp det på papper i krisplanen, eftersom mobilen kan vara urladdad.",
     ],
     topic: "kommunikation",
-    guides: ["kommunikation-i-kris", "mobilen-i-kris"],
+    guides: ["kommunikation-i-kris", "mobilen-i-kris", "viktiga-telefonnummer"],
     related: ["vma", "trygghetspunkt"],
   },
   {
@@ -437,6 +437,7 @@ export const TERMS: Term[] = [
       "Den som vill bidra till totalförsvaret kan söka till Hemvärnet via Försvarsmakten.",
     ],
     topic: "grunderna",
+    guides: ["frivilliga-forsvarsorganisationer"],
     related: ["totalforsvar", "civilforsvarsforbundet"],
   },
   {
@@ -448,7 +449,7 @@ export const TERMS: Term[] = [
       "Att engagera sig i en frivillig försvarsorganisation är ett sätt att både lära sig mer och göra nytta för andra i en kris.",
     ],
     topic: "grunderna",
-    guides: ["hemberedskap-for-en-vecka"],
+    guides: ["hemberedskap-for-en-vecka", "frivilliga-forsvarsorganisationer"],
     related: ["hemberedskap", "civilt-forsvar", "hemvarnet"],
   },
   {
@@ -456,11 +457,11 @@ export const TERMS: Term[] = [
     term: "Totalförsvarsplikt",
     short: "Plikten för alla som bor i Sverige och är 16–70 år att bidra till totalförsvaret.",
     body: [
-      "Totalförsvarsplikten gäller vid höjd beredskap och kan fullgöras som värnplikt, civilplikt eller allmän tjänsteplikt. Allmän tjänsteplikt innebär att du fortsätter arbeta och bidrar så gott du kan där du befinner dig.",
+      "Totalförsvarsplikten kan fullgöras som värnplikt, civilplikt eller allmän tjänsteplikt. Allmän tjänsteplikt aktiveras av regeringen och kan innebära att du fortsätter i ditt nuvarande arbete eller att Arbetsförmedlingen anvisar dig till annat arbete som är viktigt för totalförsvaret.",
       "Den som har fått en krigsplacering ska känna till den – det kan gälla både militär och civil verksamhet, till exempel genom arbetsgivaren.",
     ],
     topic: "grunderna",
-    guides: ["om-krisen-eller-kriget-kommer"],
+    guides: ["om-krisen-eller-kriget-kommer", "civilplikt-och-krigsplacering"],
     related: ["totalforsvar", "hojd-beredskap", "beredskapslarm"],
   },
   {
@@ -568,7 +569,7 @@ export const TERMS: Term[] = [
       "Tillsammans med Sveriges Radio P4 är det en av de viktigaste källorna att följa i en kris.",
     ],
     topic: "kommunikation",
-    guides: ["kommunikation-i-kris", "kallkritik-i-kris"],
+    guides: ["kommunikation-i-kris", "kallkritik-i-kris", "snooveder-hemma"],
     related: ["p4-beredskapskanal", "vma", "desinformation", "113-13"],
   },
   {
@@ -644,7 +645,7 @@ export const TERMS: Term[] = [
       "Fundera i förväg på vad du tar med och vart du kan åka. Stäng av gas, vatten och el, stäng fönstren och lås när du går, och följ myndigheternas anvisningar.",
     ],
     topic: "grunderna",
-    guides: ["krisplan-for-familjen", "krisvaska-packlista", "oversvamning-skydda-huset", "skogsbrand-nara-hemmet"],
+    guides: ["krisplan-for-familjen", "krisvaska-packlista", "oversvamning-skydda-huset", "skogsbrand-nara-hemmet", "utrymning-och-evakuering"],
     related: ["krisvaska", "vma"],
     source: { name: "Myndigheten för civilt försvar", url: "https://www.mcf.se/sv/rad-till-privatpersoner/skyddsrum-utrymning-och-varningssystem/om-du-behover-utrymma-eller-evakuera/" },
   },
@@ -670,7 +671,7 @@ export const TERMS: Term[] = [
       "Den som är krigsplacerad som värnpliktig i ett krigsförband får en krigsplaceringsorder, där det bland annat står var du ska inställa dig. Är du osäker på om du är krigsplacerad genom jobbet kan du fråga din arbetsgivare.",
     ],
     topic: "grunderna",
-    guides: ["om-krisen-eller-kriget-kommer"],
+    guides: ["om-krisen-eller-kriget-kommer", "civilplikt-och-krigsplacering"],
     related: ["totalforsvarsplikt", "hojd-beredskap", "beredskapslarm"],
     source: { name: "Plikt- och prövningsverket", url: "https://pliktverket.se/totalforsvarsplikt-och-krigsplaceringar/krigsplaceringar/militara-krigsplaceringar" },
   },
