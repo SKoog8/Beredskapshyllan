@@ -461,7 +461,7 @@ export const TERMS: Term[] = [
       "Den som har fått en krigsplacering ska känna till den – det kan gälla både militär och civil verksamhet, till exempel genom arbetsgivaren.",
     ],
     topic: "grunderna",
-    guides: ["om-krisen-eller-kriget-kommer", "civilplikt-och-krigsplacering"],
+    guides: ["om-krisen-eller-kriget-kommer", "civilplikt-och-krigsplacering", "civilplikt-for-elektriker", "civilplikt-for-sjukskoterskor"],
     related: ["totalforsvar", "hojd-beredskap", "beredskapslarm"],
   },
   {
@@ -671,7 +671,7 @@ export const TERMS: Term[] = [
       "Den som är krigsplacerad som värnpliktig i ett krigsförband får en krigsplaceringsorder, där det bland annat står var du ska inställa dig. Är du osäker på om du är krigsplacerad genom jobbet kan du fråga din arbetsgivare.",
     ],
     topic: "grunderna",
-    guides: ["om-krisen-eller-kriget-kommer", "civilplikt-och-krigsplacering"],
+    guides: ["om-krisen-eller-kriget-kommer", "civilplikt-och-krigsplacering", "civilplikt-for-elektriker", "civilplikt-for-sjukskoterskor"],
     related: ["totalforsvarsplikt", "hojd-beredskap", "beredskapslarm"],
     source: { name: "Plikt- och prövningsverket", url: "https://pliktverket.se/totalforsvarsplikt-och-krigsplaceringar/krigsplaceringar/militara-krigsplaceringar" },
   },

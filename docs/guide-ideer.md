@@ -97,6 +97,8 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Brandvarnare och kolmonoxidvarnare: placering och skötsel (affiliate) → `brandvarnare`
 - [x] Vinteroväder och snökaos: klara dig hemma när vägarna är stängda → `snooveder-hemma`
 - [x] Vad är civilplikt och krigsplacering – och hur vet du om du har en uppgift? → `civilplikt-och-krigsplacering`
+- [x] Civilplikt för elektriker → `civilplikt-for-elektriker`
+- [x] Civilplikt för sjuksköterskor och läkare (uppdatera när Socialstyrelsen slutredovisar 2027-01-31) → `civilplikt-for-sjukskoterskor`
 - [x] Frivilliga försvarsorganisationer: alla 18 och hur du engagerar dig → `frivilliga-forsvarsorganisationer`
 - [x] Utrymning och evakuering: vem bestämmer och vad tar du med? → `utrymning-och-evakuering`
 - [x] Oro i kris: hantera oron och prata med barnen → `oro-i-kris`

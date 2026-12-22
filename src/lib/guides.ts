@@ -781,6 +781,28 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-22",
     minutes: 4,
   },
+  {
+    slug: "civilplikt-for-elektriker",
+    title: "Civilplikt för elektriker: kan du bli inkallad till utbildning?",
+    seoTitle: "Civilplikt för elektriker – kan du bli inkallad?",
+    description:
+      "Kan elektriker kallas in till civilplikt? Svenska kraftnäts regler: vem som berörs, breven, 25 dagars utbildning, ersättning och vad som händer om du uteblir.",
+    topic: "grunderna",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 4,
+  },
+  {
+    slug: "civilplikt-for-sjukskoterskor",
+    title: "Civilplikt för sjuksköterskor och läkare: vad gäller och när?",
+    seoTitle: "Civilplikt för sjuksköterskor – vad gäller och när?",
+    description:
+      "Kan sjuksköterskor, läkare och undersköterskor kallas in med civilplikt? Socialstyrelsens plan och tidsplan från 2028, och vad som gäller om du jobbar i vården.",
+    topic: "hygien-och-halsa",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 3,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

@@ -115,7 +115,13 @@ export default function Content() {
         <Link href="/guider/frivilliga-forsvarsorganisationer">de frivilliga försvarsorganisationerna</Link>, och
         broschyren <Link href="/guider/om-krisen-eller-kriget-kommer">Om krisen eller kriget kommer</Link> förklarar
         resten av totalförsvaret.
+      
       </p>
+      <p>
+        Har du yrkesutbildning kan civilplikten gälla dig särskilt: läs om{" "}
+        <Link href="/guider/civilplikt-for-elektriker">civilplikt för elektriker</Link> och{" "}
+        <Link href="/guider/civilplikt-for-sjukskoterskor">civilplikt för sjuksköterskor och läkare</Link>.
+</p>
 
       <Faq
         items={[

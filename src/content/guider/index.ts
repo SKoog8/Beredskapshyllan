@@ -10,6 +10,8 @@ import * as g_beredskap_i_fritidshuset from "./beredskap-i-fritidshuset";
 import * as g_brandslackare_och_brandfilt from "./brandslackare-och-brandfilt";
 import * as g_brandvarnare from "./brandvarnare";
 import * as g_braskamin_som_reservvarme from "./braskamin-som-reservvarme";
+import * as g_civilplikt_for_elektriker from "./civilplikt-for-elektriker";
+import * as g_civilplikt_for_sjukskoterskor from "./civilplikt-for-sjukskoterskor";
 import * as g_civilplikt_och_krigsplacering from "./civilplikt-och-krigsplacering";
 import * as g_egen_brunn_vid_stromavbrott from "./egen-brunn-vid-stromavbrott";
 import * as g_ekonomisk_beredskap from "./ekonomisk-beredskap";
@@ -86,6 +88,8 @@ export const CONTENT: Record<string, GuideContent> = {
   "brandslackare-och-brandfilt": g_brandslackare_och_brandfilt,
   "brandvarnare": g_brandvarnare,
   "braskamin-som-reservvarme": g_braskamin_som_reservvarme,
+  "civilplikt-for-elektriker": g_civilplikt_for_elektriker,
+  "civilplikt-for-sjukskoterskor": g_civilplikt_for_sjukskoterskor,
   "civilplikt-och-krigsplacering": g_civilplikt_och_krigsplacering,
   "egen-brunn-vid-stromavbrott": g_egen_brunn_vid_stromavbrott,
   "ekonomisk-beredskap": g_ekonomisk_beredskap,
