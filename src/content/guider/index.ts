@@ -25,6 +25,7 @@ import * as g_frysen_vid_stromavbrott from "./frysen-vid-stromavbrott";
 import * as g_frystorkad_mat from "./frystorkad-mat";
 import * as g_gasolvarmare_inomhus from "./gasolvarmare-inomhus";
 import * as g_giltiga_sedlar_och_mynt from "./giltiga-sedlar-och-mynt";
+import * as g_grannsamarbete_i_kris from "./grannsamarbete-i-kris";
 import * as g_hall_varmen_vid_stromavbrott from "./hall-varmen-vid-stromavbrott";
 import * as g_hallbarhet_bast_fore from "./hallbarhet-bast-fore";
 import * as g_hemapotek_och_mediciner from "./hemapotek-och-mediciner";
@@ -103,6 +104,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "frystorkad-mat": g_frystorkad_mat,
   "gasolvarmare-inomhus": g_gasolvarmare_inomhus,
   "giltiga-sedlar-och-mynt": g_giltiga_sedlar_och_mynt,
+  "grannsamarbete-i-kris": g_grannsamarbete_i_kris,
   "hall-varmen-vid-stromavbrott": g_hall_varmen_vid_stromavbrott,
   "hallbarhet-bast-fore": g_hallbarhet_bast_fore,
   "hemapotek-och-mediciner": g_hemapotek_och_mediciner,

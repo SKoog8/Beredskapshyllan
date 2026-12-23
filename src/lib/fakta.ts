@@ -28,7 +28,7 @@ export const TERMS: Term[] = [
       "Myndigheten för civilt försvar rekommenderar att alla har hemberedskap. Ju fler som klarar sig själva, desto mer kan samhällets resurser läggas på dem som behöver hjälp mest.",
     ],
     topic: "grunderna",
-    guides: ["krisplan-for-familjen", "hemberedskap-for-en-vecka", "hemberedskap-pa-budget", "prepping-for-nyborjare"],
+    guides: ["krisplan-for-familjen", "hemberedskap-for-en-vecka", "hemberedskap-pa-budget", "prepping-for-nyborjare", "grannsamarbete-i-kris"],
     related: ["rullande-lager", "myndigheten-for-civilt-forsvar", "totalforsvar"],
     source: { name: "Myndigheten för civilt försvar", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/" },
   },
@@ -674,6 +674,19 @@ export const TERMS: Term[] = [
     guides: ["om-krisen-eller-kriget-kommer", "civilplikt-och-krigsplacering", "civilplikt-for-elektriker", "civilplikt-for-sjukskoterskor"],
     related: ["totalforsvarsplikt", "hojd-beredskap", "beredskapslarm"],
     source: { name: "Plikt- och prövningsverket", url: "https://pliktverket.se/totalforsvarsplikt-och-krigsplaceringar/krigsplaceringar/militara-krigsplaceringar" },
+  },
+  {
+    slug: "allman-tjansteplikt",
+    term: "Allmän tjänsteplikt",
+    short: "Den del av totalförsvarsplikten som innebär att du kan bli skyldig att arbeta med något som är viktigt för totalförsvaret.",
+    body: [
+      "Allmän tjänsteplikt gäller bara om regeringen aktiverar den vid höjd beredskap. Arbetsförmedlingen kan då besluta att du ska fortsätta i ditt nuvarande jobb eller anvisa dig till ett annat arbete. Beslutet går inte att överklaga.",
+      "Enligt Plikt- och prövningsverket ska uppgifterna helst likna det du normalt arbetar med. Det kan till exempel vara att köra vattentransporter, ta hand om barn eller laga mat. Du kan inte utan ditt samtycke anvisas till arbete som innebär att bruka vapen mot någon annan.",
+    ],
+    topic: "grunderna",
+    guides: ["civilplikt-och-krigsplacering", "om-krisen-eller-kriget-kommer"],
+    related: ["totalforsvarsplikt", "krigsplacering", "hojd-beredskap"],
+    source: { name: "Arbetsförmedlingen", url: "https://arbetsformedlingen.se/vid-hojd-beredskap-och-krig" },
   },
 ];
 

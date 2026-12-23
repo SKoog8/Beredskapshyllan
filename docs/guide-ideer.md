@@ -104,7 +104,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Oro i kris: hantera oron och prata med barnen → `oro-i-kris`
 - [x] Viktiga telefonnummer i kris: 112, 113 13, 114 14 och 1177 → `viktiga-telefonnummer`
 - [x] Prepping för nybörjare → `prepping-for-nyborjare`
-- [ ] Grannsamarbete i kris: lär känna grannarna och planera tillsammans (MCF: engagera-dig/grannsamarbete-i-kris)
+- [x] Grannsamarbete i kris: lär känna grannarna och planera tillsammans → `grannsamarbete-i-kris`
 - [ ] Kolmonoxidvarnare: när behövs den och var ska den sitta? (affiliate – hitta myndighetskälla först)
 - [ ] Spisvakt och brandskydd för äldre (MCF: brandskydd för särskilt riskutsatta)
 - [ ] Elavbrott på vintern: så länge håller huset värmen (Energimyndigheten)
@@ -112,7 +112,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 
 ### Faktaord
 - [x] Krigsplacering → `/fakta/krigsplacering`
-- [ ] Allmän tjänsteplikt
+- [x] Allmän tjänsteplikt → `/fakta/allman-tjansteplikt`
 - [x] Faran över → `/fakta/faran-over`
 - [x] Utrymning → `/fakta/utrymning`
 - [x] SE-Alert → `/fakta/se-alert`

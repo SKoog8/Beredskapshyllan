@@ -803,6 +803,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-22",
     minutes: 3,
   },
+  {
+    slug: "grannsamarbete-i-kris",
+    title: "Grannsamarbete i kris: lär känna grannarna och planera tillsammans",
+    seoTitle: "Grannsamarbete i kris – så planerar ni ihop",
+    description:
+      "Så kommer du i gång med grannsamarbete i kris: kontaktlista på papper, vem som kan vad, plan B utan el och vatten, och vad ni kan ha i ett gemensamt förråd.",
+    topic: "grunderna",
+    published: "2026-12-23",
+    updated: "2026-12-23",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);
