@@ -814,6 +814,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-23",
     minutes: 5,
   },
+  {
+    slug: "kolmonoxidvarnare",
+    title: "Kolmonoxidvarnare: när behövs den och var ska den sitta?",
+    seoTitle: "Kolmonoxidvarnare – var ska den sitta?",
+    description:
+      "När du behöver en kolmonoxidvarnare, var den ska sitta i rum med eldstad och i sovrum, hur ofta du testar den och vad du gör om den larmar.",
+    topic: "varme",
+    published: "2026-12-24",
+    updated: "2026-12-24",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

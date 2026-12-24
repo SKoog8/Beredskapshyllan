@@ -94,6 +94,7 @@ export default function Content() {
         En brandvarnare reagerar på rök, inte på <Link href="/fakta/kolmonoxid">kolmonoxid</Link> – en luktfri gas som
         kan bildas från kaminer, gasolvärmare och stormkök. Använder du sådana i en kris behöver du en särskild
         kolmonoxidvarnare. Följ tillverkarens anvisningar om var den ska sitta. Läs mer i guiderna om{" "}
+        <Link href="/guider/kolmonoxidvarnare">kolmonoxidvarnare</Link>,{" "}
         <Link href="/guider/braskamin-som-reservvarme">braskamin som reservvärme</Link> och{" "}
         <Link href="/guider/stearinljus-vid-stromavbrott">stearinljus vid strömavbrott</Link>.
       </p>

@@ -37,6 +37,7 @@ import * as g_hur_mycket_vatten_behover_man from "./hur-mycket-vatten-behover-ma
 import * as g_jodtabletter from "./jodtabletter";
 import * as g_kallkritik_i_kris from "./kallkritik-i-kris";
 import * as g_koka_vatten from "./koka-vatten";
+import * as g_kolmonoxidvarnare from "./kolmonoxidvarnare";
 import * as g_kommunen_i_kris from "./kommunen-i-kris";
 import * as g_kommunikation_i_kris from "./kommunikation-i-kris";
 import * as g_kontanter_hemma from "./kontanter-hemma";
@@ -116,6 +117,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "jodtabletter": g_jodtabletter,
   "kallkritik-i-kris": g_kallkritik_i_kris,
   "koka-vatten": g_koka_vatten,
+  "kolmonoxidvarnare": g_kolmonoxidvarnare,
   "kommunen-i-kris": g_kommunen_i_kris,
   "kommunikation-i-kris": g_kommunikation_i_kris,
   "kontanter-hemma": g_kontanter_hemma,

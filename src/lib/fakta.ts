@@ -161,7 +161,7 @@ export const TERMS: Term[] = [
       "Använd aldrig grill, elverk eller kök som är gjorda för utomhusbruk inomhus. En kolmonoxidvarnare är billig och varnar innan halterna blir farliga. Symtom är huvudvärk, yrsel, illamående och trötthet.",
     ],
     topic: "varme",
-    guides: ["hall-varmen-vid-stromavbrott", "gasolvarmare-inomhus", "braskamin-som-reservvarme", "ved-for-en-vecka", "brandvarnare"],
+    guides: ["hall-varmen-vid-stromavbrott", "gasolvarmare-inomhus", "braskamin-som-reservvarme", "ved-for-en-vecka", "brandvarnare", "kolmonoxidvarnare"],
     related: ["stormkok", "elverk"],
   },
   {
@@ -687,6 +687,19 @@ export const TERMS: Term[] = [
     guides: ["civilplikt-och-krigsplacering", "om-krisen-eller-kriget-kommer"],
     related: ["totalforsvarsplikt", "krigsplacering", "hojd-beredskap"],
     source: { name: "Arbetsförmedlingen", url: "https://arbetsformedlingen.se/vid-hojd-beredskap-och-krig" },
+  },
+  {
+    slug: "lumen",
+    term: "Lumen (lm)",
+    short: "Måttet på hur mycket ljus en lampa ger.",
+    body: [
+      "Lumen, förkortat lm, anger ljusflödet: ju fler lumen, desto mer ljus. Watt visar i stället hur mycket effekt lampan drar. Energimyndigheten råder dig att i första hand titta på lumen när du väljer lampa.",
+      "Som jämförelse gav en gammal glödlampa på 40 watt ungefär 400 lumen och en på 60 watt ungefär 800 lumen, enligt Energimyndigheten. När du väljer pannlampa eller lykta till hemberedskapen är det också viktigt hur länge den lyser på låg nivå.",
+    ],
+    topic: "el-och-ljus",
+    guides: ["valj-pannlampa", "ficklampa-eller-lykta"],
+    related: ["wattimme"],
+    source: { name: "Energimyndigheten", url: "https://www.energimyndigheten.se/effektiv-energianvandning/hushall/nar-du-ska-kopa-nya-produkter/belysning/fran-watt-till-lumen/" },
   },
 ];
 

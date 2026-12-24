@@ -105,7 +105,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Viktiga telefonnummer i kris: 112, 113 13, 114 14 och 1177 → `viktiga-telefonnummer`
 - [x] Prepping för nybörjare → `prepping-for-nyborjare`
 - [x] Grannsamarbete i kris: lär känna grannarna och planera tillsammans → `grannsamarbete-i-kris`
-- [ ] Kolmonoxidvarnare: när behövs den och var ska den sitta? (affiliate – hitta myndighetskälla först)
+- [x] Kolmonoxidvarnare: när behövs den och var ska den sitta? (affiliate) → `kolmonoxidvarnare`
 - [ ] Spisvakt och brandskydd för äldre (MCF: brandskydd för särskilt riskutsatta)
 - [ ] Elavbrott på vintern: så länge håller huset värmen (Energimyndigheten)
 - [ ] Mönstring och mönstringsunderlaget: vad händer när du fyller 18? (Plikt- och prövningsverket)
@@ -120,7 +120,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Flampunkt → `/fakta/flampunkt`
 - [ ] Evakuering
 - [ ] Inverterelverk
-- [ ] Lumen
+- [x] Lumen → `/fakta/lumen`
 - [ ] Komforttemperatur (sovsäck)
 - [ ] Frivilliga försvarsorganisationer
 - [x] Sotning → `/fakta/sotning`
