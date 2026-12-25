@@ -101,6 +101,13 @@ export default function Content() {
         avbrott, läs om <Link href="/guider/elverk-for-villan">elverk för villan</Link>.
       </p>
 
+      <h2>Ersättning för förstörd mat</h2>
+      <p>
+        Har maten förstörts på grund av ett elavbrott kan du ha rätt till skadestånd från elnätsföretaget, och efter
+        minst 12 timmar utan el har du dessutom rätt till avbrottsersättning. Läs mer i guiden om{" "}
+        <Link href="/guider/avbrottsersattning-vid-stromavbrott">avbrottsersättning vid strömavbrott</Link>.
+      </p>
+
       <Faq
         items={[
           {

@@ -78,6 +78,7 @@ export default function Content() {
       <p>
         Om huset blir riktigt kallt kan vattenledningar frysa och spricka. Vid ett långvarigt avbrott på vintern kan det
         vara klokt att stänga av huvudkranen och tömma ledningarna. Ta reda på var huvudkranen sitter redan i dag.
+        Mer om detta i guiden om <Link href="/guider/frusna-vattenror">frusna vattenrör och vattenmätare</Link>.
       </p>
 
       <h2>Om det inte går att hålla värmen</h2>

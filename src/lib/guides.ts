@@ -62,7 +62,7 @@ export const GUIDES: GuideMeta[] = [
       "Så håller du huset och familjen varma när strömmen går en kall vinterdag: välj ett rum, täta, klä dig rätt och undvik kolmonoxid och brand.",
     topic: "varme",
     published: "2026-12-08",
-    updated: "2026-12-08",
+    updated: "2026-12-25",
     minutes: 7,
     featured: true,
   },
@@ -679,7 +679,7 @@ export const GUIDES: GuideMeta[] = [
       "Hur länge håller frysen vid strömavbrott? Livsmedelsverkets råd om halvtinad mat, vad som kan frysas om och hur du räddar maten i kylen.",
     topic: "mat",
     published: "2026-12-22",
-    updated: "2026-12-22",
+    updated: "2026-12-25",
     minutes: 3,
   },
   {
@@ -875,6 +875,50 @@ export const GUIDES: GuideMeta[] = [
     seoTitle: "Influensa hemma – när söka vård och hur du minskar smittan",
     description:
       "Influensa och vinterkräksjuka sprids nu. 1177:s råd om vad du gör själv, när du ska söka vård, hur du minskar smittan hemma och vad du ska ha i hemapoteket.",
+    topic: "hygien-och-halsa",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 3,
+  },
+  {
+    slug: "avbrottsersattning-vid-stromavbrott",
+    title: "Avbrottsersättning vid strömavbrott: så mycket får du och så kräver du den",
+    seoTitle: "Avbrottsersättning vid strömavbrott – belopp 2026",
+    description:
+      "Var elen borta minst 12 timmar har du rätt till avbrottsersättning, minst 1 200 kr 2026. Så räknas beloppet, när det betalas ut och när du kan få skadestånd.",
+    topic: "pengar",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 4,
+  },
+  {
+    slug: "isvett-sakert-pa-isen",
+    title: "Isvett: hur tjock ska isen vara och vad gör du om den brister?",
+    seoTitle: "Isvett – hur tjock ska isen vara för att hålla?",
+    description:
+      "Kärnis ska vara minst 10 cm. Issäkerhetsrådets råd om isvett, utrustning, var isen är svag och vad du gör om du eller någon annan går igenom isen.",
+    topic: "grunderna",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 4,
+  },
+  {
+    slug: "frusna-vattenror",
+    title: "Frusna vattenrör och vattenmätare: förebygg, tina och gör rätt vid läcka",
+    seoTitle: "Frusna vattenrör och vattenmätare – så gör du",
+    description:
+      "Så förhindrar du att vattenrör och vattenmätare fryser sönder i kyla och vid strömavbrott, hur du tinar dem säkert och vad du gör om röret har spruckit.",
+    topic: "vatten",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 3,
+  },
+  {
+    slug: "nedkylning-hypotermi",
+    title: "Nedkylning (hypotermi): tecken, första hjälpen och hur du förebygger",
+    seoTitle: "Nedkylning (hypotermi) – tecken och första hjälpen",
+    description:
+      "Nedkylning betyder att kroppen är kallare än 35 grader. Så känner du igen lindrig, måttlig och svår hypotermi, vad du gör och när du ska ringa 112.",
     topic: "hygien-och-halsa",
     published: "2026-12-25",
     updated: "2026-12-25",

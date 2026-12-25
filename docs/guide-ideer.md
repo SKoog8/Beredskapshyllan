@@ -138,3 +138,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Strömavbrott: ljus och laddning
 - [x] Toalett utan vatten
 - [x] Hemapotek och mediciner
+- [x] Avbrottsersättning vid strömavbrott (Ei, Energimarknadsbyrån) – uppdatera minimibeloppet när 2027 års prisbasbelopp gäller
+- [x] Isvett: säkert på isen (Issäkerhetsrådet)
+- [x] Frusna vattenrör och vattenmätare (NSVA, MCF)
+- [x] Nedkylning (hypotermi) (Issäkerhetsrådet, HLR-rådet)

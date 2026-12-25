@@ -1,6 +1,7 @@
 // Genereras av scripts/gen-content-index.mjs – ändra inte för hand.
 import type { ComponentType } from "react";
 import type { Source } from "@/components/ArticlePage";
+import * as g_avbrottsersattning_vid_stromavbrott from "./avbrottsersattning-vid-stromavbrott";
 import * as g_batterier_for_beredskap from "./batterier-for-beredskap";
 import * as g_beredskap_for_aldre_och_funktionsnedsattning from "./beredskap-for-aldre-och-funktionsnedsattning";
 import * as g_beredskap_for_husdjur from "./beredskap-for-husdjur";
@@ -22,6 +23,7 @@ import * as g_forbered_huset_for_storm from "./forbered-huset-for-storm";
 import * as g_forsta_hjalpen_kurs from "./forsta-hjalpen-kurs";
 import * as g_forvara_bensin_hemma from "./forvara-bensin-hemma";
 import * as g_frivilliga_forsvarsorganisationer from "./frivilliga-forsvarsorganisationer";
+import * as g_frusna_vattenror from "./frusna-vattenror";
 import * as g_frysen_vid_stromavbrott from "./frysen-vid-stromavbrott";
 import * as g_frystorkad_mat from "./frystorkad-mat";
 import * as g_fyrverkerier_pa_nyar from "./fyrverkerier-pa-nyar";
@@ -36,6 +38,7 @@ import * as g_hemberedskap_for_en_vecka from "./hemberedskap-for-en-vecka";
 import * as g_hemberedskap_i_lagenhet from "./hemberedskap-i-lagenhet";
 import * as g_hemberedskap_pa_budget from "./hemberedskap-pa-budget";
 import * as g_hur_mycket_vatten_behover_man from "./hur-mycket-vatten-behover-man";
+import * as g_isvett_sakert_pa_isen from "./isvett-sakert-pa-isen";
 import * as g_jodtabletter from "./jodtabletter";
 import * as g_kallkritik_i_kris from "./kallkritik-i-kris";
 import * as g_koka_vatten from "./koka-vatten";
@@ -51,6 +54,7 @@ import * as g_krisvaska_packlista from "./krisvaska-packlista";
 import * as g_laga_mat_utan_el from "./laga-mat-utan-el";
 import * as g_mobilen_i_kris from "./mobilen-i-kris";
 import * as g_monstring_och_monstringsunderlaget from "./monstring-och-monstringsunderlaget";
+import * as g_nedkylning_hypotermi from "./nedkylning-hypotermi";
 import * as g_odla_sjalv_for_beredskap from "./odla-sjalv-for-beredskap";
 import * as g_om_krisen_eller_kriget_kommer from "./om-krisen-eller-kriget-kommer";
 import * as g_oro_i_kris from "./oro-i-kris";
@@ -86,6 +90,7 @@ interface GuideContent {
 }
 
 export const CONTENT: Record<string, GuideContent> = {
+  "avbrottsersattning-vid-stromavbrott": g_avbrottsersattning_vid_stromavbrott,
   "batterier-for-beredskap": g_batterier_for_beredskap,
   "beredskap-for-aldre-och-funktionsnedsattning": g_beredskap_for_aldre_och_funktionsnedsattning,
   "beredskap-for-husdjur": g_beredskap_for_husdjur,
@@ -107,6 +112,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "forsta-hjalpen-kurs": g_forsta_hjalpen_kurs,
   "forvara-bensin-hemma": g_forvara_bensin_hemma,
   "frivilliga-forsvarsorganisationer": g_frivilliga_forsvarsorganisationer,
+  "frusna-vattenror": g_frusna_vattenror,
   "frysen-vid-stromavbrott": g_frysen_vid_stromavbrott,
   "frystorkad-mat": g_frystorkad_mat,
   "fyrverkerier-pa-nyar": g_fyrverkerier_pa_nyar,
@@ -121,6 +127,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "hemberedskap-i-lagenhet": g_hemberedskap_i_lagenhet,
   "hemberedskap-pa-budget": g_hemberedskap_pa_budget,
   "hur-mycket-vatten-behover-man": g_hur_mycket_vatten_behover_man,
+  "isvett-sakert-pa-isen": g_isvett_sakert_pa_isen,
   "jodtabletter": g_jodtabletter,
   "kallkritik-i-kris": g_kallkritik_i_kris,
   "koka-vatten": g_koka_vatten,
@@ -136,6 +143,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "laga-mat-utan-el": g_laga_mat_utan_el,
   "mobilen-i-kris": g_mobilen_i_kris,
   "monstring-och-monstringsunderlaget": g_monstring_och_monstringsunderlaget,
+  "nedkylning-hypotermi": g_nedkylning_hypotermi,
   "odla-sjalv-for-beredskap": g_odla_sjalv_for_beredskap,
   "om-krisen-eller-kriget-kommer": g_om_krisen_eller_kriget_kommer,
   "oro-i-kris": g_oro_i_kris,
