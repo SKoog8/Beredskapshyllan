@@ -836,6 +836,50 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-25",
     minutes: 5,
   },
+  {
+    slug: "monstring-och-monstringsunderlaget",
+    title: "Mönstringsunderlaget och mönstringen: vad händer när du fyller 18?",
+    seoTitle: "Mönstringsunderlaget – vad händer när du fyller 18?",
+    description:
+      "Mönstringsunderlaget kommer i januari–februari till alla som fyller 18. Så svarar du, vem som slipper, hur mönstringen går till och vad du ska ha med dig.",
+    topic: "grunderna",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 3,
+  },
+  {
+    slug: "fyrverkerier-pa-nyar",
+    title: "Fyrverkerier på nyår: regler och råd för att skjuta säkert",
+    seoTitle: "Fyrverkerier på nyår – regler och säkerhetsråd",
+    description:
+      "Vilka regler gäller för fyrverkerier på nyår? MCF:s tio råd, åldersgränser, tillstånd för smällare och pinnraketer och vad du gör om pjäsen inte går av.",
+    topic: "grunderna",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 3,
+  },
+  {
+    slug: "elstodet-och-hoga-elpriser",
+    title: "Elstödet 2026: vem får det, hur mycket och hur du sparar el",
+    seoTitle: "Elstödet 2026 – vem får det och när betalas det ut?",
+    description:
+      "Elstödet betalas ut när elpriset överstiger 1,50 kr/kWh. Vem som får det, belopp för oktober och november, när det betalas ut och hur du sparar el i vinter.",
+    topic: "pengar",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 3,
+  },
+  {
+    slug: "vinterns-smittor-hemma",
+    title: "Influensa och vinterkräksjuka hemma: vård, smitta och vad du ska ha hemma",
+    seoTitle: "Influensa hemma – när söka vård och hur du minskar smittan",
+    description:
+      "Influensa och vinterkräksjuka sprids nu. 1177:s råd om vad du gör själv, när du ska söka vård, hur du minskar smittan hemma och vad du ska ha i hemapoteket.",
+    topic: "hygien-och-halsa",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 3,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

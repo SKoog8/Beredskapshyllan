@@ -461,7 +461,7 @@ export const TERMS: Term[] = [
       "Den som har fått en krigsplacering ska känna till den – det kan gälla både militär och civil verksamhet, till exempel genom arbetsgivaren.",
     ],
     topic: "grunderna",
-    guides: ["om-krisen-eller-kriget-kommer", "civilplikt-och-krigsplacering", "civilplikt-for-elektriker", "civilplikt-for-sjukskoterskor"],
+    guides: ["om-krisen-eller-kriget-kommer", "civilplikt-och-krigsplacering", "civilplikt-for-elektriker", "civilplikt-for-sjukskoterskor", "monstring-och-monstringsunderlaget"],
     related: ["totalforsvar", "hojd-beredskap", "beredskapslarm"],
   },
   {

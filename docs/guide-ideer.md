@@ -108,7 +108,10 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Kolmonoxidvarnare: när behövs den och var ska den sitta? (affiliate) → `kolmonoxidvarnare`
 - [x] Spisvakt och brandskydd för äldre (MCF: brandskydd för särskilt riskutsatta) → `spisvakt`
 - [ ] Elavbrott på vintern: så länge håller huset värmen (Energimyndigheten)
-- [ ] Mönstring och mönstringsunderlaget: vad händer när du fyller 18? (Plikt- och prövningsverket)
+- [x] Mönstring och mönstringsunderlaget: vad händer när du fyller 18? (Plikt- och prövningsverket) → `monstring-och-monstringsunderlaget`
+- [x] Fyrverkerier på nyår: regler och råd → `fyrverkerier-pa-nyar`
+- [x] Elstödet och höga elpriser (uppdatera när december-stödet är klart och vid utbetalning våren 2027) → `elstodet-och-hoga-elpriser`
+- [x] Influensa och vintersmittor hemma → `vinterns-smittor-hemma`
 
 ### Faktaord
 - [x] Krigsplacering → `/fakta/krigsplacering`

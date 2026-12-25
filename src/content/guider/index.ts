@@ -15,6 +15,7 @@ import * as g_civilplikt_for_sjukskoterskor from "./civilplikt-for-sjukskotersko
 import * as g_civilplikt_och_krigsplacering from "./civilplikt-och-krigsplacering";
 import * as g_egen_brunn_vid_stromavbrott from "./egen-brunn-vid-stromavbrott";
 import * as g_ekonomisk_beredskap from "./ekonomisk-beredskap";
+import * as g_elstodet_och_hoga_elpriser from "./elstodet-och-hoga-elpriser";
 import * as g_elverk_for_villan from "./elverk-for-villan";
 import * as g_ficklampa_eller_lykta from "./ficklampa-eller-lykta";
 import * as g_forbered_huset_for_storm from "./forbered-huset-for-storm";
@@ -23,6 +24,7 @@ import * as g_forvara_bensin_hemma from "./forvara-bensin-hemma";
 import * as g_frivilliga_forsvarsorganisationer from "./frivilliga-forsvarsorganisationer";
 import * as g_frysen_vid_stromavbrott from "./frysen-vid-stromavbrott";
 import * as g_frystorkad_mat from "./frystorkad-mat";
+import * as g_fyrverkerier_pa_nyar from "./fyrverkerier-pa-nyar";
 import * as g_gasolvarmare_inomhus from "./gasolvarmare-inomhus";
 import * as g_giltiga_sedlar_och_mynt from "./giltiga-sedlar-och-mynt";
 import * as g_grannsamarbete_i_kris from "./grannsamarbete-i-kris";
@@ -48,6 +50,7 @@ import * as g_krisplan_for_familjen from "./krisplan-for-familjen";
 import * as g_krisvaska_packlista from "./krisvaska-packlista";
 import * as g_laga_mat_utan_el from "./laga-mat-utan-el";
 import * as g_mobilen_i_kris from "./mobilen-i-kris";
+import * as g_monstring_och_monstringsunderlaget from "./monstring-och-monstringsunderlaget";
 import * as g_odla_sjalv_for_beredskap from "./odla-sjalv-for-beredskap";
 import * as g_om_krisen_eller_kriget_kommer from "./om-krisen-eller-kriget-kommer";
 import * as g_oro_i_kris from "./oro-i-kris";
@@ -75,6 +78,7 @@ import * as g_vattenfilter_for_kris from "./vattenfilter-for-kris";
 import * as g_ved_for_en_vecka from "./ved-for-en-vecka";
 import * as g_viktiga_papper_i_kris from "./viktiga-papper-i-kris";
 import * as g_viktiga_telefonnummer from "./viktiga-telefonnummer";
+import * as g_vinterns_smittor_hemma from "./vinterns-smittor-hemma";
 
 interface GuideContent {
   default: ComponentType;
@@ -96,6 +100,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "civilplikt-och-krigsplacering": g_civilplikt_och_krigsplacering,
   "egen-brunn-vid-stromavbrott": g_egen_brunn_vid_stromavbrott,
   "ekonomisk-beredskap": g_ekonomisk_beredskap,
+  "elstodet-och-hoga-elpriser": g_elstodet_och_hoga_elpriser,
   "elverk-for-villan": g_elverk_for_villan,
   "ficklampa-eller-lykta": g_ficklampa_eller_lykta,
   "forbered-huset-for-storm": g_forbered_huset_for_storm,
@@ -104,6 +109,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "frivilliga-forsvarsorganisationer": g_frivilliga_forsvarsorganisationer,
   "frysen-vid-stromavbrott": g_frysen_vid_stromavbrott,
   "frystorkad-mat": g_frystorkad_mat,
+  "fyrverkerier-pa-nyar": g_fyrverkerier_pa_nyar,
   "gasolvarmare-inomhus": g_gasolvarmare_inomhus,
   "giltiga-sedlar-och-mynt": g_giltiga_sedlar_och_mynt,
   "grannsamarbete-i-kris": g_grannsamarbete_i_kris,
@@ -129,6 +135,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "krisvaska-packlista": g_krisvaska_packlista,
   "laga-mat-utan-el": g_laga_mat_utan_el,
   "mobilen-i-kris": g_mobilen_i_kris,
+  "monstring-och-monstringsunderlaget": g_monstring_och_monstringsunderlaget,
   "odla-sjalv-for-beredskap": g_odla_sjalv_for_beredskap,
   "om-krisen-eller-kriget-kommer": g_om_krisen_eller_kriget_kommer,
   "oro-i-kris": g_oro_i_kris,
@@ -156,4 +163,5 @@ export const CONTENT: Record<string, GuideContent> = {
   "ved-for-en-vecka": g_ved_for_en_vecka,
   "viktiga-papper-i-kris": g_viktiga_papper_i_kris,
   "viktiga-telefonnummer": g_viktiga_telefonnummer,
+  "vinterns-smittor-hemma": g_vinterns_smittor_hemma,
 };
