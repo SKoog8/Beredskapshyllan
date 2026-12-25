@@ -1,20 +1,17 @@
-import { GUIDES } from "@/lib/guides";
 import { TERMS, alphabetical } from "@/lib/fakta";
 import { SITE_URL } from "@/lib/site";
+import { LLMS_INTRO, guideLine, guidesByTopic } from "@/lib/llms";
 
-// Sammanfattning av sajten för AI-tjänster. Byggs från datan, så nya guider och faktaord kommer med automatiskt.
+// Sammanfattning av sajten för AI-tjänster (llmstxt.org). Byggs från datan, så nya guider och faktaord kommer med
+// automatiskt. Hela texten i guiderna finns i /llms-full.txt.
 export const dynamic = "force-static";
 
 export function GET() {
   const lines = [
-    "# Beredskapshyllan",
+    ...LLMS_INTRO,
+    `Hela texten i alla guider: ${SITE_URL}/llms-full.txt`,
     "",
-    "> Svenska guider om hemberedskap: vatten, mat, värme, kommunikation, pengar, ström och hygien – så att ett hushåll klarar minst en vecka utan samhällets hjälp. Bygger på råd från Myndigheten för civilt försvar och Riksbanken.",
-    "",
-    "## Guider",
-    "",
-    ...GUIDES.map((g) => `- [${g.title}](${SITE_URL}/guider/${g.slug}): ${g.description}`),
-    "",
+    ...guidesByTopic().flatMap(({ topic, guides }) => [`## ${topic.name}`, "", ...guides.map(guideLine), ""]),
     "## Verktyg",
     "",
     `- [Min beredskap](${SITE_URL}/min-beredskap): fyll i vad hushållet har och få en prioriterad lista över vad som saknas.`,

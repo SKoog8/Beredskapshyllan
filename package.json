@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node scripts/gen-llms-full.mjs",
     "start": "next start",
     "lint": "next lint"
   },

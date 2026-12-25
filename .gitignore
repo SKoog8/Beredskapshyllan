@@ -7,3 +7,4 @@ next-env.d.ts
 .env.local
 
 .claude/settings.local.json
+public/llms-full.txt

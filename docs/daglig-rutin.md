@@ -44,7 +44,11 @@ automatiskt av `ArticlePage`.
   skräckscenarier, inga utropstecken, inga floskler.
 - Första stycket inleds med en definition eller ett direkt svar i fetstil – "**X är …**" – så att
   sökmotorer kan citera den.
-- Mellanrubriker (`<h2>`) som matchar det folk söker på.
+- Mellanrubriker (`<h2>`) som matchar det folk söker på, gärna formulerade som frågor ("Hur tjock ska isen
+  vara?"). Första meningen under rubriken ska besvara frågan direkt, så att AI-tjänster och Googles
+  utdrag kan lyfta den som svar (AEO/GEO).
+- Skriv ut myndighetens namn vid fakta och siffror ("enligt Energimarknadsinspektionen …"), och ange
+  årtal för belopp och regler. Det gör texten lätt att citera och kontrollera.
 - En checklista, tabell (`<div className="table-wrap"><table>`) eller `<Callout>` där det passar.
 - `<Faq items={[...]} />` sist, med tre vanliga frågor och korta svar.
 - Minst två länkar till befintliga guider (`<Link href="/guider/...">`) och gärna till faktaord
@@ -105,6 +109,10 @@ git push origin main
 ```
 
 Om pushen misslyckas för att main har ändrats: `git pull --rebase origin main`, bygg igen och pusha.
+
+Efter pushen skickar GitHub-flödet `.github/workflows/indexnow.yml` automatiskt de ändrade sidorna till
+Bing med flera via IndexNow, när Vercel har publicerat. Du behöver inte göra något. Manuellt:
+`node scripts/indexnow.mjs --changed <från-commit> <till-commit>`.
 
 ## 8. Sammanfatta
 
