@@ -825,6 +825,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-24",
     minutes: 5,
   },
+  {
+    slug: "spisvakt",
+    title: "Spisvakt och brandskydd för äldre: så fungerar det",
+    seoTitle: "Spisvakt och brandskydd för äldre",
+    description:
+      "Så fungerar en spisvakt, när du kan söka bostadsanpassningsbidrag och vad du ska tänka på vid köp. Med checklista för brandskydd hos äldre.",
+    topic: "grunderna",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

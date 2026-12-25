@@ -106,7 +106,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Prepping för nybörjare → `prepping-for-nyborjare`
 - [x] Grannsamarbete i kris: lär känna grannarna och planera tillsammans → `grannsamarbete-i-kris`
 - [x] Kolmonoxidvarnare: när behövs den och var ska den sitta? (affiliate) → `kolmonoxidvarnare`
-- [ ] Spisvakt och brandskydd för äldre (MCF: brandskydd för särskilt riskutsatta)
+- [x] Spisvakt och brandskydd för äldre (MCF: brandskydd för särskilt riskutsatta) → `spisvakt`
 - [ ] Elavbrott på vintern: så länge håller huset värmen (Energimyndigheten)
 - [ ] Mönstring och mönstringsunderlaget: vad händer när du fyller 18? (Plikt- och prövningsverket)
 
@@ -122,7 +122,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [ ] Inverterelverk
 - [x] Lumen → `/fakta/lumen`
 - [ ] Komforttemperatur (sovsäck)
-- [ ] Frivilliga försvarsorganisationer
+- [x] Frivilliga försvarsorganisationer → `/fakta/frivilliga-forsvarsorganisationer`
 - [x] Sotning → `/fakta/sotning`
 
 ## Klara

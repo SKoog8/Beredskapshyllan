@@ -99,7 +99,8 @@ export default function Content() {
         Räddningstjänsten larmas till cirka 6 000 bränder i bostäder varje år, och drygt 1 500 av dem börjar i köket,
         enligt MCF. En spisvakt känner av rök, värme eller rörelse och kan larma, bryta strömmen till spisen eller släcka.
         Har du eller en anhörig behov av en kan du söka bostadsanpassningsbidrag hos kommunen. Bor du i hyresrätt behöver
-        du hyresvärdens tillstånd för att installera den.
+        du hyresvärdens tillstånd för att installera den. Läs mer i guiden om{" "}
+        <Link href="/guider/spisvakt">spisvakt och brandskydd för äldre</Link>.
       </p>
 
       <h2>Extra viktigt i en kris</h2>

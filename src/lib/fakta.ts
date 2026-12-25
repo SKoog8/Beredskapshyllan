@@ -701,6 +701,19 @@ export const TERMS: Term[] = [
     related: ["wattimme"],
     source: { name: "Energimyndigheten", url: "https://www.energimyndigheten.se/effektiv-energianvandning/hushall/nar-du-ska-kopa-nya-produkter/belysning/fran-watt-till-lumen/" },
   },
+  {
+    slug: "frivilliga-forsvarsorganisationer",
+    term: "Frivilliga försvarsorganisationer (FFO)",
+    short: "Ideella organisationer med en utpekad roll i totalförsvaret, som utbildar och övar sina medlemmar för kris och krig.",
+    body: [
+      "Medlemmarna kan förstärka myndigheter och kommuner vid kriser, höjd beredskap och krig, till exempel med logistik, samband eller ledning. Utbildningen kan leda till ett avtal med en myndighet eller kommun.",
+      "I många kommuner finns också Frivilliga Resursgruppen (FRG), där medlemmar från flera av organisationerna gör lokala insatser tillsammans.",
+    ],
+    topic: "grunderna",
+    guides: ["frivilliga-forsvarsorganisationer"],
+    related: ["hemvarnet", "civilforsvarsforbundet", "totalforsvarsplikt"],
+    source: { name: "Myndigheten för civilt försvar", url: "https://www.mcf.se/sv/rad-till-privatpersoner/engagera-dig/engagera-dig-i-en-frivillig-forsvarsorganisation---du-behovs/" },
+  },
 ];
 
 export const term = (slug: string) => TERMS.find((t) => t.slug === slug);
