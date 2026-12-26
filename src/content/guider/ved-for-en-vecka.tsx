@@ -106,9 +106,9 @@ export default function Content() {
 
       <h2>Sotning före vintern</h2>
       <p>
-        Kommunen ansvarar enligt lagen om skydd mot olyckor för att eldstäder och skorstenar sotas och
-        brandskyddskontrolleras. Använder du kaminen sällan är det extra viktigt att den är kontrollerad innan du
-        behöver den i en kris. Se <Link href="/fakta/sotning">sotning</Link> och kontakta kommunens sotare om du är osäker
+        Kommunen ansvarar enligt lagen om skydd mot olyckor för att eldstäder och skorstenar sotas och{" "}
+        <Link href="/guider/brandskyddskontroll">brandskyddskontrolleras</Link>. Använder du kaminen sällan är det
+        extra viktigt att den är kontrollerad innan du behöver den i en kris. Se <Link href="/fakta/sotning">sotning</Link> och kontakta kommunens sotare om du är osäker
         på när det gjordes senast.
       </p>
 

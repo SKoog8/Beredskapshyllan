@@ -48,7 +48,10 @@ export default function ArticlePage({ title, subtitle, path, guide, sources, chi
             <Link href={`/amnen/${t.slug}`} className="hover:text-ink">{t.name}</Link>
           </nav>
         )}
-        <h1 className="text-4xl sm:text-5xl font-extrabold leading-[1.08] text-ink">{title}</h1>
+        <h1 className="text-4xl sm:text-5xl font-extrabold leading-[1.08] text-ink">
+          {/* Mjukt bindestreck: ordet är för brett för smala mobiler */}
+          {title.replace(/brandskyddskontroll/i, (w) => `${w.slice(0, 11)}\u00AD${w.slice(11)}`)}
+        </h1>
         <p className="mt-5 text-lg sm:text-xl text-ink/70 leading-relaxed">{subtitle}</p>
         {guide && (
           <p className="mt-6 text-sm text-ink/60">

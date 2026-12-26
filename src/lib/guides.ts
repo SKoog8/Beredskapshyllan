@@ -945,6 +945,17 @@ export const GUIDES: GuideMeta[] = [
     minutes: 6,
     featured: true,
   },
+  {
+    slug: "brandskyddskontroll",
+    title: "Brandskyddskontroll av skorsten, eldstad och braskamin – så ofta och så går det till",
+    seoTitle: "Brandskyddskontroll av skorsten, eldstad och kamin",
+    description:
+      "Hur ofta ska eldstad och skorsten brandskyddskontrolleras? Se intervallen på 3 och 6 år, vad som kontrolleras och skillnaden mot sotning.",
+    topic: "varme",
+    published: "2026-12-27",
+    updated: "2026-12-27",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

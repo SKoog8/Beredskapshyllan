@@ -606,7 +606,7 @@ export const TERMS: Term[] = [
       "Sot och tjära i skorstenen kan börja brinna – så kallad soteld. Hur ofta din eldstad ska sotas beror på typ av eldstad och hur mycket du eldar; kontakta kommunens sotare om du är osäker. Har du en kamin som reservvärme är det klokt att se till att den är sotad och kontrollerad innan du behöver den.",
     ],
     topic: "varme",
-    guides: ["braskamin-som-reservvarme", "ved-for-en-vecka"],
+    guides: ["brandskyddskontroll", "braskamin-som-reservvarme", "ved-for-en-vecka"],
     related: ["kolmonoxid"],
     source: { name: "Lag (2003:778) om skydd mot olyckor", url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2003778-om-skydd-mot-olyckor_sfs-2003-778/" },
   },

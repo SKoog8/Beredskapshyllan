@@ -36,7 +36,8 @@ export default function Content() {
       <p>
         Kommunen ansvarar för att eldstäder sotas och brandskyddskontrolleras regelbundet. En kamin som sällan används
         kan ha fågelbon eller sot i skorstenen som orsakar brand. Elda regelbundet även i vanliga fall – då vet du att den
-        fungerar och att skorstenen har drag.
+        fungerar och att skorstenen har drag. Hur ofta kontrollen ska göras står i guiden om{" "}
+        <Link href="/guider/brandskyddskontroll">brandskyddskontroll</Link>.
       </p>
 
       <Callout title="Torr ved för en vecka" tone="straw">

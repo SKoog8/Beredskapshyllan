@@ -8,6 +8,7 @@ import * as g_beredskap_for_husdjur from "./beredskap-for-husdjur";
 import * as g_beredskap_i_bilen_pa_vintern from "./beredskap-i-bilen-pa-vintern";
 import * as g_beredskap_i_bostadsrattsforeningen from "./beredskap-i-bostadsrattsforeningen";
 import * as g_beredskap_i_fritidshuset from "./beredskap-i-fritidshuset";
+import * as g_brandskyddskontroll from "./brandskyddskontroll";
 import * as g_brandslackare_och_brandfilt from "./brandslackare-och-brandfilt";
 import * as g_brandvarnare from "./brandvarnare";
 import * as g_braskamin_som_reservvarme from "./braskamin-som-reservvarme";
@@ -99,6 +100,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "beredskap-i-bilen-pa-vintern": g_beredskap_i_bilen_pa_vintern,
   "beredskap-i-bostadsrattsforeningen": g_beredskap_i_bostadsrattsforeningen,
   "beredskap-i-fritidshuset": g_beredskap_i_fritidshuset,
+  "brandskyddskontroll": g_brandskyddskontroll,
   "brandslackare-och-brandfilt": g_brandslackare_och_brandfilt,
   "brandvarnare": g_brandvarnare,
   "braskamin-som-reservvarme": g_braskamin_som_reservvarme,
