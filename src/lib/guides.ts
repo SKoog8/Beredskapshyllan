@@ -397,7 +397,7 @@ export const GUIDES: GuideMeta[] = [
   {
     slug: "giltiga-sedlar-och-mynt",
     title: "Giltiga sedlar och mynt – och vad du gör med gamla pengar",
-    seoTitle: "Giltiga sedlar och mynt – och gamla pengar",
+    seoTitle: "Vilka sedlar och mynt är giltiga i Sverige?",
     description:
       "Är din 500-lapp giltig? Se vilka sedlar och mynt som gäller, hur du löser in gamla sedlar före 30 juni 2027 och vad du gör med gamla mynt.",
     topic: "pengar",
@@ -464,9 +464,9 @@ export const GUIDES: GuideMeta[] = [
   {
     slug: "forsta-hjalpen-kurs",
     title: "Första hjälpen och HLR – var du lär dig och varför",
-    seoTitle: "Första hjälpen och HLR – gå en kurs",
+    seoTitle: "Första hjälpen-utbildning och HLR-kurs",
     description:
-      "Därför är en kurs i första hjälpen och HLR en viktig del av beredskapen – vad du lär dig, var kurserna finns och hur ofta du ska repetera.",
+      "Utbildning i första hjälpen och HLR för privatpersoner: vad du lär dig, var kurserna finns och hur ofta du ska repetera.",
     topic: "hygien-och-halsa",
     published: "2026-12-08",
     updated: "2026-12-08",
@@ -519,7 +519,7 @@ export const GUIDES: GuideMeta[] = [
   {
     slug: "viktiga-papper-i-kris",
     title: "Viktiga papper i kris – vad ska finnas i beredskapspärmen?",
-    seoTitle: "Viktiga papper i kris – beredskapspärmen",
+    seoTitle: "Beredskapspärm: viktiga papper i en kris",
     description:
       "Telefonlista, bankuppgifter, försäkringsbrev och läkemedelslista på papper: så samlar du viktiga papper inför en kris när mobil och BankID inte fungerar.",
     topic: "grunderna",
