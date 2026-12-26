@@ -4,13 +4,14 @@ import Shell from "@/components/Shell";
 import PageIntro from "@/components/PageIntro";
 import Checklist from "@/components/Checklist";
 import JsonLd from "@/components/JsonLd";
+import Faq from "@/components/Faq";
 import { CHECKLIST } from "@/lib/checklista";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Checklista för hemberedskap – bocka av och skriv ut",
+  title: "Checklista för hemberedskap – lista att bocka av och skriva ut",
   description:
-    "Interaktiv checklista för hemberedskap: vatten, mat, värme, radio, ljus, kontanter, mediciner och hygien. Bocka av det du har och skriv ut listan.",
+    "Checklista för hemberedskap enligt myndigheternas råd: vatten, mat, värme, radio, ljus, kontanter, mediciner och hygien. Bocka av och skriv ut listan.",
   alternates: { canonical: "/checklista" },
 };
 
@@ -29,6 +30,56 @@ export default function ChecklistPage() {
       </PageIntro>
       <div className="mt-6">
         <Checklist />
+      </div>
+      <div className="no-print article mt-16 max-w-3xl">
+        <h2>Vad ska man ha hemma vid en kris?</h2>
+        <p>
+          Myndigheten för civilt försvar råder alla hushåll att kunna klara sig själva i minst en vecka. Grunderna är
+          vatten (3–5 liter per person och dygn), mat som inte behöver kyl eller frys, ett sätt att laga mat utan el,
+          sovsäckar och varma kläder, ficklampor och batterier, en radio som fungerar utan el, kontanter, egna mediciner
+          och hygienartiklar. Checklistan ovan bygger på de råden.
+        </p>
+        <p>
+          Mer om varje del finns i guiderna om <Link href="/guider/hemberedskap-for-en-vecka">hemberedskap för en
+          vecka</Link>, <Link href="/guider/krislada">vad som ska finnas i en krislåda</Link> och{" "}
+          <Link href="/guider/krismat-for-en-vecka">krismat för en vecka</Link>.
+        </p>
+        <h2>Så använder du checklistan</h2>
+        <ul>
+          <li>Bocka av det ni redan har. Bockarna sparas i din webbläsare, så du kan fortsätta en annan dag.</li>
+          <li>
+            Skriv ut listan och sätt den på kylskåpet eller i förrådet. Gå igenom den ett par gånger om året, till
+            exempel under Beredskapsveckan på hösten.
+          </li>
+          <li>
+            Vill du veta mängderna för just er familj? Använd <Link href="/min-beredskap">Min beredskap</Link> eller{" "}
+            <Link href="/kalkylator">beredskapskalkylatorn</Link>.
+          </li>
+        </ul>
+        <Faq
+          items={[
+            {
+              q: "Vad ska man ha hemma för att klara en vecka?",
+              a: "Dricksvatten, mat som klarar rumstemperatur, värme (sovsäckar, filtar, varma kläder), ljus och batterier, en radio som fungerar utan el, kontanter, mediciner för en månad och det som behövs för toalett och hygien utan vatten.",
+            },
+            {
+              q: "Kan man skriva ut checklistan?",
+              a: "Ja. Tryck på Skriv ut överst på sidan, så blir det en ren lista utan menyer och knappar.",
+            },
+            {
+              q: "Vem står bakom råden?",
+              a: "Checklistan bygger på råd från Myndigheten för civilt försvar, krisinformation.se, Livsmedelsverket och Riksbanken.",
+            },
+          ]}
+        />
+        <p className="text-sm text-ink/60">
+          Källor:{" "}
+          <a href="https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/grunder-i-hemberedskap/">
+            Myndigheten för civilt försvar – Grunder i hemberedskap
+          </a>
+          ,{" "}
+          <a href="https://www.krisinformation.se/din-beredskap/hemberedskap/">Krisinformation.se – Hemberedskap</a>.
+        </p>
       </div>
       <JsonLd
         data={{

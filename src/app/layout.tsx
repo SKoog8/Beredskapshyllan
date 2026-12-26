@@ -14,7 +14,7 @@ const description =
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Beredskapshyllan – hemberedskap för en vecka",
+    default: "Hemberedskap: guider och checklista | Beredskapshyllan",
     template: `%s | ${SITE_NAME}`,
   },
   description,
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: SITE_NAME,
     locale: "sv_SE",
-    title: "Beredskapshyllan – hemberedskap för en vecka",
+    title: "Hemberedskap: guider och checklista | Beredskapshyllan",
     description,
   },
   twitter: { card: "summary_large_image" },

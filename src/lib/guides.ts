@@ -22,7 +22,7 @@ export const GUIDES: GuideMeta[] = [
   {
     slug: "hemberedskap-for-en-vecka",
     title: "Hemberedskap: så klarar du dig en vecka utan samhällets hjälp",
-    seoTitle: "Hemberedskap – så klarar du en vecka",
+    seoTitle: "Hemberedskap för en vecka – lista och råd",
     description:
       "Komplett genomgång av hemberedskap: vatten, mat, värme, kommunikation, pengar och mediciner för en vecka – i den ordning du bör skaffa dem.",
     topic: "grunderna",
@@ -131,7 +131,6 @@ export const GUIDES: GuideMeta[] = [
     published: "2026-12-08",
     updated: "2026-12-08",
     minutes: 5,
-    featured: true,
   },
   {
     slug: "hemberedskap-i-lagenhet",
@@ -933,6 +932,18 @@ export const GUIDES: GuideMeta[] = [
     published: "2026-12-26",
     updated: "2026-12-26",
     minutes: 5,
+  },
+  {
+    slug: "krislada",
+    title: "Krislåda: vad ska finnas i den? Hela listan enligt myndigheterna",
+    seoTitle: "Krislåda – vad ska finnas i den? Checklista",
+    description:
+      "Vad ska finnas i en krislåda? Hela listan enligt MCF och krisinformation.se: vatten, mat, värme, radio, ljus, kontanter, mediciner och brandskydd.",
+    topic: "grunderna",
+    published: "2026-12-26",
+    updated: "2026-12-26",
+    minutes: 6,
+    featured: true,
   },
 ];
 

@@ -7,6 +7,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 
 ### Grunderna
 - [x] Krisväska / go-bag: packlista om ni måste lämna hemmet → `krisvaska-packlista`
+- [x] Krislåda – vad ska finnas i den? (sökord "krislåda") → `krislada`
 - [x] Hemberedskap i lägenhet (lite förvaringsutrymme) → `hemberedskap-i-lagenhet`
 - [x] Hemberedskap för barnfamiljer → `hemberedskap-for-barnfamiljer`
 - [x] Hemberedskap för äldre och personer med funktionsnedsättning → `beredskap-for-aldre-och-funktionsnedsattning`

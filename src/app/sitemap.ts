@@ -6,9 +6,9 @@ import { TERMS } from "@/lib/fakta";
 
 // Senaste ändringsdatum för sidor som inte har ett eget datum i data. Uppdatera när sidan ändras.
 const PAGE_UPDATED = {
-  hem: "2026-12-08",
-  fakta: "2026-12-22",
-  checklista: "2026-12-08",
+  hem: "2026-12-26",
+  fakta: "2026-12-26",
+  checklista: "2026-12-26",
   kalkylator: "2026-12-08",
   minBeredskap: "2026-12-09",
   prylar: "2026-12-08",

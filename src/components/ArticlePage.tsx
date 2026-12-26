@@ -59,6 +59,15 @@ export default function ArticlePage({ title, subtitle, path, guide, sources, chi
       <main className="flex-1 max-w-3xl mx-auto w-full px-4 sm:px-6 py-8">
         <article className="article">
           {children}
+          {guide && guide.slug !== "hemberedskap-for-en-vecka" && (
+            <p className="no-print not-prose mt-12 rounded-2xl bg-moss px-5 py-4 text-ink/80">
+              <strong className="text-ink">Ny på hemberedskap?</strong> Börja med grundguiden{" "}
+              <Link href="/guider/hemberedskap-for-en-vecka" className="font-semibold text-olive underline underline-offset-2">
+                hemberedskap för en vecka
+              </Link>{" "}
+              eller bocka av <Link href="/checklista" className="font-semibold text-olive underline underline-offset-2">checklistan</Link>.
+            </p>
+          )}
           {sources && sources.length > 0 && (
             <section className="not-prose mt-14 border-t border-canvas-dark pt-6">
               <h2 className="text-lg font-bold text-ink mb-2">Källor</h2>

@@ -46,6 +46,7 @@ import * as g_kolmonoxidvarnare from "./kolmonoxidvarnare";
 import * as g_kommunen_i_kris from "./kommunen-i-kris";
 import * as g_kommunikation_i_kris from "./kommunikation-i-kris";
 import * as g_kontanter_hemma from "./kontanter-hemma";
+import * as g_krislada from "./krislada";
 import * as g_krismat_for_en_vecka from "./krismat-for-en-vecka";
 import * as g_krismat_utan_tillagning from "./krismat-utan-tillagning";
 import * as g_krismeny_for_en_vecka from "./krismeny-for-en-vecka";
@@ -136,6 +137,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "kommunen-i-kris": g_kommunen_i_kris,
   "kommunikation-i-kris": g_kommunikation_i_kris,
   "kontanter-hemma": g_kontanter_hemma,
+  "krislada": g_krislada,
   "krismat-for-en-vecka": g_krismat_for_en_vecka,
   "krismat-utan-tillagning": g_krismat_utan_tillagning,
   "krismeny-for-en-vecka": g_krismeny_for_en_vecka,
