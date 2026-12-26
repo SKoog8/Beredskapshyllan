@@ -5,7 +5,8 @@ hygien. Next.js + Tailwind på Vercel, samma upplägg som Smartstyra. Se `STARTA
 
 Mål: stor, SEO-optimerad faktabas + guider, intäkter via affiliate (se `docs/affiliate.md`).
 Nya ämnen till guider och faktaord står i `docs/guide-ideer.md`. En ny guide publiceras automatiskt varje
-morgon enligt `docs/daglig-rutin.md`.
+morgon enligt `docs/daglig-rutin.md`. Varannan vecka (den 1:a och 15:e) körs en SEO-analys enligt
+`docs/seo-analys.md`, med rapporter i `docs/seo-rapporter/`.
 
 Innan du committar: `node scripts/check-seo.mjs && npx tsc --noEmit && npm run build`. Efter en ny
 guidefil: `node scripts/gen-content-index.mjs`.

@@ -73,14 +73,25 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 - [x] Krisinformation.se → `/fakta/krisinformation-se`
 - [x] Beredskapsveckan → `/fakta/beredskapsveckan`
 
+## Inför Beredskapsveckan (skrivs 15 augusti – vecka 38)
+
+Beredskapsveckan är alltid vecka 39 (2027: 27 september–3 oktober). Den dagliga rutinen tar punkterna här
+**först** under den perioden, så att guiderna hinner indexeras innan sökningarna toppar. Resten av året
+hoppas avsnittet över. Kontrollera årets datum och tema på mcf.se innan du skriver.
+
+- [ ] Beredskapsveckan – vad är det och vad kan du göra hemma? (sökord "beredskapsveckan", årets tema)
+- [ ] Öva hemberedskap: testa en helg utan el och vatten (MCF:s råd om att öva)
+- [ ] Sju dagar – så kan en krisvecka se ut, dag för dag (MCF:s material "Sju dagar")
+- [ ] Gå igenom hemberedskapen inför hösten: byt vatten, batterier och mat på en kväll
+- [ ] Hemberedskap när du bor ensam
+- [ ] Prata med barn om kris och beredskap (krisinformation.se, Rädda Barnen)
+
 ## Nya idéer (att skriva)
 
 ### Guider
 - [ ] Matförråd vid kris – vad ska finnas i skafferiet? (sökord "matförråd kris", Livsmedelsverkets lista)
 - [ ] Är det 72 timmar eller en vecka som gäller? (MCF tar upp frågan i sina vanliga frågor)
-- [ ] Prepping – vad är det och hur börjar man? (sökord "prepping", "preppa")
 - [ ] Beredskapslista – det viktigaste på en sida att skriva ut (sökord "beredskapslista")
-- [ ] Brandsäkerhet hemma: brandvarnare, brandfilt och brandsläckare (krisinformation.se)
 - [ ] Långvarigt strömavbrott – vad gör man timme för timme? (sökord "strömavbrott vad göra")
 - [x] Ved: hur mycket behövs för en vecka och hur du förvarar den → `ved-for-en-vecka`
 - [x] Hemberedskap på budget – det viktigaste för under 1 000 kr → `hemberedskap-pa-budget` (skriven utan prisgränser)

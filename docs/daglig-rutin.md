@@ -14,7 +14,9 @@ All publicering sker direkt på `main` – det är den grenen Vercel publicerar.
 
 ## 2. Välj ämne
 
-Ta den första punkten under "Guider" i `docs/guide-ideer.md` som inte är avbockad. Kontrollera i
+**Mellan 15 augusti och söndagen i vecka 38:** ta först den första obockade punkten under "Inför
+Beredskapsveckan" i `docs/guide-ideer.md`. Är de klara, eller är det en annan tid på året: ta den första
+punkten under "Guider" i `docs/guide-ideer.md` som inte är avbockad. Kontrollera i
 `src/lib/guides.ts` att ämnet inte redan täcks av en befintlig guide. Gör det det: bocka av punkten med en
 kommentar och ta nästa. Är listan tom: hitta på ett nytt, sökbart ämne inom hemberedskap som inte redan
 täcks, lägg först till det i listan och skriv sedan om det.
