@@ -21,6 +21,9 @@ Huvudord: hemberedskap, hemberedskap lista, hemberedskap checklista, krislåda, 
 vad ska man ha hemma vid kris, krismat lista, krismat för en vecka, hur mycket vatten per person kris,
 kontanter hemma kris, strömavbrott vad göra, vevradio, krisväska, beredskapsveckan.
 
+Saknas Firecrawl i sessionen: använd WebSearch i stället och skriv i rapporten att placeringarna är
+ungefärliga.
+
 Lägg gärna till två–tre sökord som är aktuella just nu (säsong, nyheter, storm, Beredskapsveckan).
 
 ## 3. Kolla sajten
