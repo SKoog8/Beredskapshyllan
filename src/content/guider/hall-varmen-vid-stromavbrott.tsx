@@ -22,6 +22,8 @@ export default function Content() {
         Det beror på hur välisolerat huset är och hur kallt det är ute. Ett modernt, välisolerat hus kan hålla en
         acceptabel temperatur i ett dygn eller mer, medan ett äldre, dragigt hus kan bli kallt redan efter några timmar
         när det är riktigt kallt ute. Räkna med att ni behöver kunna hålla er varma utan uppvärmning i flera dygn.
+        Siffror för olika hustyper finns i guiden om{" "}
+        <Link href="/guider/sa-lange-haller-huset-varmen">hur länge huset håller värmen</Link>.
       </p>
 
       <h2>Samla er i ett rum</h2>

@@ -714,6 +714,19 @@ export const TERMS: Term[] = [
     related: ["hemvarnet", "civilforsvarsforbundet", "totalforsvarsplikt"],
     source: { name: "Myndigheten för civilt försvar", url: "https://www.mcf.se/sv/rad-till-privatpersoner/engagera-dig/engagera-dig-i-en-frivillig-forsvarsorganisation---du-behovs/" },
   },
+  {
+    slug: "inverterelverk",
+    term: "Inverterelverk",
+    short: "Ett elverk med inbyggd frekvensomriktare (inverter), som ger el av jämnare kvalitet till känslig elektronik.",
+    body: [
+      "Enklare elverk kan ge el av ojämn kvalitet, vilket kan störa eller skada modern elektronik. Enligt Energimyndigheten behövs ett inverterelverk för att driva känslig elektronik i hemmet, och i myndighetens tester gav elverk med inverter el av betydligt högre kvalitet.",
+      "Välj effekt efter de apparater du vill använda samtidigt, och tänk på att motorer i till exempel kyl, frys och pumpar har hög startström. Som alla bensindrivna elverk ska det stå utomhus, en bit från fönster och ventiler, eftersom avgaserna innehåller kolmonoxid.",
+    ],
+    topic: "el-och-ljus",
+    guides: ["elverk-for-villan"],
+    related: ["elverk", "portabel-kraftstation", "kolmonoxid"],
+    source: { name: "Energimyndigheten", url: "https://www.energimyndigheten.se/energiberedskap/hushall/elavbrott/reservelverk--reservvarme/" },
+  },
 ];
 
 export const term = (slug: string) => TERMS.find((t) => t.slug === slug);

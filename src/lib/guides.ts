@@ -62,7 +62,7 @@ export const GUIDES: GuideMeta[] = [
       "Så håller du huset och familjen varma när strömmen går en kall vinterdag: välj ett rum, täta, klä dig rätt och undvik kolmonoxid och brand.",
     topic: "varme",
     published: "2026-12-08",
-    updated: "2026-12-25",
+    updated: "2026-12-26",
     minutes: 7,
     featured: true,
   },
@@ -923,6 +923,16 @@ export const GUIDES: GuideMeta[] = [
     published: "2026-12-25",
     updated: "2026-12-25",
     minutes: 3,
+  },
+  {
+    slug: "sa-lange-haller-huset-varmen",
+    title: "Elavbrott på vintern: så länge håller huset värmen",
+    description:
+      "Hur snabbt blir huset kallt utan el? Energimyndighetens siffror för villor och lägenheter, när det är för kallt att bo kvar och vad du gör under tiden.",
+    topic: "varme",
+    published: "2026-12-26",
+    updated: "2026-12-26",
+    minutes: 5,
   },
 ];
 

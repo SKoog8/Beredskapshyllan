@@ -61,6 +61,7 @@ import * as g_oro_i_kris from "./oro-i-kris";
 import * as g_oversvamning_skydda_huset from "./oversvamning-skydda-huset";
 import * as g_pmr_och_jaktradio from "./pmr-och-jaktradio";
 import * as g_prepping_for_nyborjare from "./prepping-for-nyborjare";
+import * as g_sa_lange_haller_huset_varmen from "./sa-lange-haller-huset-varmen";
 import * as g_samla_regnvatten from "./samla-regnvatten";
 import * as g_se_alert from "./se-alert";
 import * as g_skogsbrand_nara_hemmet from "./skogsbrand-nara-hemmet";
@@ -150,6 +151,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "oversvamning-skydda-huset": g_oversvamning_skydda_huset,
   "pmr-och-jaktradio": g_pmr_och_jaktradio,
   "prepping-for-nyborjare": g_prepping_for_nyborjare,
+  "sa-lange-haller-huset-varmen": g_sa_lange_haller_huset_varmen,
   "samla-regnvatten": g_samla_regnvatten,
   "se-alert": g_se_alert,
   "skogsbrand-nara-hemmet": g_skogsbrand_nara_hemmet,
