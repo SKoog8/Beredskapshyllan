@@ -76,6 +76,12 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 ## Nya idéer (att skriva)
 
 ### Guider
+- [ ] Matförråd vid kris – vad ska finnas i skafferiet? (sökord "matförråd kris", Livsmedelsverkets lista)
+- [ ] Är det 72 timmar eller en vecka som gäller? (MCF tar upp frågan i sina vanliga frågor)
+- [ ] Prepping – vad är det och hur börjar man? (sökord "prepping", "preppa")
+- [ ] Beredskapslista – det viktigaste på en sida att skriva ut (sökord "beredskapslista")
+- [ ] Brandsäkerhet hemma: brandvarnare, brandfilt och brandsläckare (krisinformation.se)
+- [ ] Långvarigt strömavbrott – vad gör man timme för timme? (sökord "strömavbrott vad göra")
 - [x] Ved: hur mycket behövs för en vecka och hur du förvarar den → `ved-for-en-vecka`
 - [x] Hemberedskap på budget – det viktigaste för under 1 000 kr → `hemberedskap-pa-budget` (skriven utan prisgränser)
 - [x] Batterier för beredskap: AA, AAA och laddbara – vad håller längst? → `batterier-for-beredskap`
