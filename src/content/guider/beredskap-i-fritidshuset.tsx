@@ -25,7 +25,8 @@ export default function Content() {
         <li>Kan ni ta er dit? Räcker bränslet i bilen, och är vägen framkomlig på vintern?</li>
         <li>Går huset att värma utan el? En vedspis eller kamin med torr ved är guld värd.</li>
         <li>Finns vatten? En grävd eller borrad brunn kräver oftast el till pumpen.</li>
-        <li>Är stugan vinterbonad, eller är vattnet avstängt och ledningarna tömda?</li>
+        <li>Är stugan vinterbonad, eller är vattnet avstängt och ledningarna tömda? Se{" "}
+          <Link href="/guider/stanga-sommarstugan">stänga ner sommarstugan inför vintern</Link>.</li>
       </ul>
       <p>
         Följ alltid myndigheternas råd. Om de uppmanar folk att stanna hemma, eller om vägarna behövs för

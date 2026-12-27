@@ -71,6 +71,7 @@ import * as g_skyddsrum from "./skyddsrum";
 import * as g_snooveder_hemma from "./snooveder-hemma";
 import * as g_solceller_och_batteri_som_reservkraft from "./solceller-och-batteri-som-reservkraft";
 import * as g_spisvakt from "./spisvakt";
+import * as g_stanga_sommarstugan from "./stanga-sommarstugan";
 import * as g_stearinljus_vid_stromavbrott from "./stearinljus-vid-stromavbrott";
 import * as g_stromavbrott_ljus_och_laddning from "./stromavbrott-ljus-och-laddning";
 import * as g_toalett_utan_vatten from "./toalett-utan-vatten";
@@ -163,6 +164,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "snooveder-hemma": g_snooveder_hemma,
   "solceller-och-batteri-som-reservkraft": g_solceller_och_batteri_som_reservkraft,
   "spisvakt": g_spisvakt,
+  "stanga-sommarstugan": g_stanga_sommarstugan,
   "stearinljus-vid-stromavbrott": g_stearinljus_vid_stromavbrott,
   "stromavbrott-ljus-och-laddning": g_stromavbrott_ljus_och_laddning,
   "toalett-utan-vatten": g_toalett_utan_vatten,

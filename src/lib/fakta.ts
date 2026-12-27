@@ -740,6 +740,19 @@ export const TERMS: Term[] = [
     related: ["elverk", "portabel-kraftstation", "kolmonoxid"],
     source: { name: "Energimyndigheten", url: "https://www.energimyndigheten.se/energiberedskap/hushall/elavbrott/reservelverk--reservvarme/" },
   },
+  {
+    slug: "evakuering",
+    term: "Evakuering",
+    short: "Vardagligt ord för utrymning: att människor flyttas från ett område där det är fara för liv och hälsa.",
+    body: [
+      "Evakuering används ibland i samma betydelse som utrymning, men enligt Myndigheten för civilt försvar är det utrymning som är det begrepp som ska användas.",
+      "Under höjd beredskap är det länsstyrelsen som beslutar om utrymning i sitt län. Fundera redan nu på vart du kan åka och vad du behöver ta med, och följ myndigheternas anvisningar om det blir aktuellt.",
+    ],
+    topic: "grunderna",
+    guides: ["utrymning-och-evakuering", "krisvaska-packlista"],
+    related: ["utrymning", "krisvaska"],
+    source: { name: "Myndigheten för civilt försvar", url: "https://www.mcf.se/sv/amnesomraden/beredskap-for-kris-och-krig/befolkningsskydd/utrymning/om-utrymning-under-hojd-beredskap/" },
+  },
 ];
 
 export const term = (slug: string) => TERMS.find((t) => t.slug === slug);

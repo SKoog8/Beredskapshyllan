@@ -956,6 +956,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-27",
     minutes: 5,
   },
+  {
+    slug: "stanga-sommarstugan",
+    title: "Stänga ner sommarstugan inför vintern: vatten, el, mat och brandsäkerhet",
+    seoTitle: "Stänga ner sommarstugan inför vintern – checklista",
+    description:
+      "Så stänger du sommarstugan för vintern: töm vattnet i rätt ordning, välj grundvärme eller kallt hus, håll möss ute och minska risken för brand.",
+    topic: "grunderna",
+    published: "2026-12-27",
+    updated: "2026-12-27",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

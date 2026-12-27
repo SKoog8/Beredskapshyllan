@@ -39,7 +39,7 @@ export default function Content() {
           kontrollera att de går att vrida.</li>
         <li><strong>Stäng och töm utekranar</strong> inför vintern om de inte är frostfria.</li>
         <li><strong>Se över fritidshuset</strong>: står det ouppvärmt bör vattnet vara avstängt och ledningarna tömda.
-          Se <Link href="/guider/beredskap-i-fritidshuset">beredskap i fritidshuset</Link>.</li>
+          Se <Link href="/guider/stanga-sommarstugan">stänga ner sommarstugan inför vintern</Link>.</li>
       </ol>
       <Callout title="Ditt ansvar som husägare" tone="fog">
         VA-bolaget äger vattenmätaren, men fastighetsägaren ansvarar för ledningarna på tomten och för att skydda mätaren
