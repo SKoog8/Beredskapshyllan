@@ -1,17 +1,17 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import Shell from "@/components/Shell";
 import PageIntro from "@/components/PageIntro";
 import GuideCard from "@/components/GuideCard";
 import { guidesIn } from "@/lib/guides";
 import { TOPICS } from "@/lib/topics";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata: Metadata = {
+export const metadata = pageMeta({
   title: "Alla guider om hemberedskap",
   description:
     "Alla våra guider om hemberedskap, sorterade efter ämne: vatten, mat, värme, kommunikation, pengar, ström och hygien.",
-  alternates: { canonical: "/guider" },
-};
+  path: "/guider",
+});
 
 export default function GuidesPage() {
   return (

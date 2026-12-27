@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ORGANIZATION } from "@/components/ArticlePage";
 import Header from "@/components/Header";
@@ -9,6 +10,31 @@ import Faq from "@/components/Faq";
 import { GUIDES } from "@/lib/guides";
 import { TERMS, alphabetical } from "@/lib/fakta";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { pageMeta } from "@/lib/meta";
+
+const TITLE = "Hemberedskap: guider och checklista | Beredskapshyllan";
+export const metadata: Metadata = {
+  ...pageMeta({
+    title: TITLE,
+    description:
+      "Lugna, konkreta guider om hemberedskap: vatten, mat, värme, kommunikation och pengar – så att familjen klarar en vecka när samhället slutar fungera.",
+    path: "/",
+  }),
+  title: { absolute: TITLE },
+};
+
+// Byggs om en gång per dygn, så att nyårslänken nedan försvinner av sig själv.
+export const revalidate = 86400;
+
+/** Länken till fyrverkeriguiden visas 15 december–1 januari. */
+function isNewYearSeason() {
+  const [month, day] = new Date()
+    .toLocaleDateString("sv-SE", { timeZone: "Europe/Stockholm" })
+    .split("-")
+    .slice(1)
+    .map(Number);
+  return (month === 12 && day >= 15) || (month === 1 && day === 1);
+}
 
 const HOME_LIST: [string, string][] = [
   ["Dricksvatten: 3–5 liter per person och dygn", "/guider/hur-mycket-vatten-behover-man"],
@@ -146,6 +172,14 @@ export default function Home() {
               <GuideCard key={g.slug} guide={g} />
             ))}
           </div>
+          {isNewYearSeason() && (
+            <p className="mt-6 text-lg text-ink/75">
+              Inför nyår:{" "}
+              <Link href="/guider/fyrverkerier-pa-nyar" className="font-semibold text-olive underline underline-offset-2">
+                regler och råd för fyrverkerier på nyår
+              </Link>
+            </p>
+          )}
         </section>
 
         <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-20">

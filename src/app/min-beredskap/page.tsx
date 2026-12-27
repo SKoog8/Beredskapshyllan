@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import Shell from "@/components/Shell";
 import PageIntro from "@/components/PageIntro";
@@ -6,13 +5,14 @@ import MinBeredskap from "@/components/MinBeredskap";
 import Faq from "@/components/Faq";
 import JsonLd from "@/components/JsonLd";
 import { SITE_URL } from "@/lib/site";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata: Metadata = {
+export const metadata = pageMeta({
   title: "Min beredskap – testa hur väl förberett ert hushåll är",
   description:
     "Fyll i vad ni har hemma och se direkt vad som saknas för att klara en vecka: vatten, mat, värme, radio, kontanter och mediciner – viktigast först.",
-  alternates: { canonical: "/min-beredskap" },
-};
+  path: "/min-beredskap",
+});
 
 export default function MinBeredskapPage() {
   return (

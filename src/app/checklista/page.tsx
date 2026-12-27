@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import Shell from "@/components/Shell";
 import PageIntro from "@/components/PageIntro";
@@ -7,13 +6,14 @@ import JsonLd from "@/components/JsonLd";
 import Faq from "@/components/Faq";
 import { CHECKLIST } from "@/lib/checklista";
 import { SITE_URL } from "@/lib/site";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata: Metadata = {
-  title: "Checklista för hemberedskap – lista att bocka av och skriva ut",
+export const metadata = pageMeta({
+  title: "Checklista för hemberedskap – skriv ut",
   description:
     "Checklista för hemberedskap enligt myndigheternas råd: vatten, mat, värme, radio, ljus, kontanter, mediciner och hygien. Bocka av och skriv ut listan.",
-  alternates: { canonical: "/checklista" },
-};
+  path: "/checklista",
+});
 
 export default function ChecklistPage() {
   return (
@@ -41,8 +41,9 @@ export default function ChecklistPage() {
         </p>
         <p>
           Mer om varje del finns i guiderna om <Link href="/guider/hemberedskap-for-en-vecka">hemberedskap för en
-          vecka</Link>, <Link href="/guider/krislada">vad som ska finnas i en krislåda</Link> och{" "}
-          <Link href="/guider/krismat-for-en-vecka">krismat för en vecka</Link>.
+          vecka</Link>, <Link href="/guider/krislada">vad som ska finnas i en krislåda</Link>,{" "}
+          <Link href="/guider/krismat-for-en-vecka">krismat för en vecka</Link> och{" "}
+          <Link href="/guider/ficklampa-eller-lykta">ficklampa eller lykta vid strömavbrott</Link>.
         </p>
         <h2>Så använder du checklistan</h2>
         <ul>

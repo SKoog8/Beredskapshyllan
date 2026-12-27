@@ -1,17 +1,17 @@
-import type { Metadata } from "next";
 import Shell from "@/components/Shell";
 import PageIntro from "@/components/PageIntro";
 import Kalkylator from "@/components/Kalkylator";
 import Faq from "@/components/Faq";
 import JsonLd from "@/components/JsonLd";
 import { SITE_URL } from "@/lib/site";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata: Metadata = {
+export const metadata = pageMeta({
   title: "Beredskapskalkylator – hur mycket vatten och mat behöver ni?",
   description:
     "Räkna ut hur mycket vatten, mat, kontanter och annat ditt hushåll behöver för att klara en vecka eller längre. Bygger på myndigheternas råd.",
-  alternates: { canonical: "/kalkylator" },
-};
+  path: "/kalkylator",
+});
 
 export default function KalkylatorPage() {
   return (

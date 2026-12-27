@@ -84,7 +84,8 @@ automatiskt av `ArticlePage`.
 ## 5. Ett nytt faktaord (om det finns tid)
 
 Finns det en obockad punkt under "Faktaord att lägga till" i `docs/guide-ideer.md` som du kan skriva om med
-säkra källor: lägg till den i `src/lib/fakta.ts` (en mening i `short`, ett–två stycken i `body`, `topic`,
+säkra källor: lägg till den i `src/lib/fakta.ts` (en mening i `short`, en `description` på 100–160 tecken med hela
+meningar direkt efter `short`, ett–två stycken i `body`, `topic`,
 gärna `guides`, `related` och `source`). Bocka av den.
 
 ## 6. Kontrollera

@@ -1,17 +1,17 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import Shell from "@/components/Shell";
 import PageIntro from "@/components/PageIntro";
 import JsonLd from "@/components/JsonLd";
 import { TERMS, alphabetical } from "@/lib/fakta";
 import { SITE_URL } from "@/lib/site";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata: Metadata = {
+export const metadata = pageMeta({
   title: "Faktabas A–Ö: ord och begrepp inom hemberedskap",
   description:
     "Uppslagsverk om hemberedskap och prepping: VMA, Hesa Fredrik, rullande lager, nödvatten, skyddsrum, kolmonoxid och fler begrepp förklarade.",
-  alternates: { canonical: "/fakta" },
-};
+  path: "/fakta",
+});
 
 export default function FaktaPage() {
   const terms = alphabetical(TERMS);

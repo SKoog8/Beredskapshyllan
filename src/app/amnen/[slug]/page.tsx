@@ -11,6 +11,7 @@ import { guidesIn } from "@/lib/guides";
 import { alphabetical, termsIn } from "@/lib/fakta";
 import { productsIn } from "@/lib/products";
 import { SITE_URL } from "@/lib/site";
+import { pageMeta } from "@/lib/meta";
 
 export const dynamicParams = false;
 
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const t = findTopic(slug);
   if (!t) return {};
-  return { title: t.title, description: t.description, alternates: { canonical: `/amnen/${t.slug}` } };
+  return pageMeta({ title: t.title, description: t.description, path: `/amnen/${t.slug}` });
 }
 
 export default async function TopicPage({ params }: { params: Promise<{ slug: string }> }) {

@@ -9,6 +9,8 @@ export interface Term {
   term: string;
   /** En mening som svarar på "vad är ...?" – visas i listor och i sökresultaten */
   short: string;
+  /** Beskrivning i sökresultaten, 100–160 tecken och hela meningar. Utan den används hela meningar ur short och body. */
+  description?: string;
   /** Längre förklaring, ett stycke per rad */
   body: string[];
   topic: string;
@@ -23,6 +25,7 @@ export const TERMS: Term[] = [
     slug: "hemberedskap",
     term: "Hemberedskap",
     short: "Att kunna klara sig själv hemma utan samhällets hjälp i minst en vecka.",
+    description: "Hemberedskap betyder att hushållet kan klara sig själv i minst en vecka utan samhällets hjälp. Läs vad som ingår och hur du förbereder dig.",
     body: [
       "Hemberedskap betyder att hushållet har det som behövs för att klara sig i minst sju dagar om el, vatten, värme, betalningar eller varuleveranser slutar fungera. Det handlar om vatten, mat, värme, ljus, information och mediciner – och om en plan för hur ni ska göra.",
       "Myndigheten för civilt försvar rekommenderar att alla har hemberedskap. Ju fler som klarar sig själva, desto mer kan samhällets resurser läggas på dem som behöver hjälp mest.",
@@ -36,6 +39,7 @@ export const TERMS: Term[] = [
     slug: "prepping",
     term: "Prepping",
     short: "Att förbereda sig och sitt hushåll för kriser, från strömavbrott till krig.",
+    description: "Prepping är att förbereda sig och sitt hushåll för kriser, från strömavbrott till krig. I Sverige används ordet ofta synonymt med hemberedskap.",
     body: [
       "Ordet kommer från engelskans \"prepare\", förbereda. En prepper har förråd och kunskaper för att klara sig när samhällets funktioner inte fungerar. I Sverige används ordet ofta synonymt med hemberedskap, även om vissa preppare förbereder sig för betydligt längre tid än en vecka.",
       "Myndigheten för civilt försvar använder själv uttrycket \"preppa för en vecka\" för att beskriva den grundnivå som alla hushåll bör ha.",
@@ -48,6 +52,7 @@ export const TERMS: Term[] = [
     slug: "rullande-lager",
     term: "Rullande lager",
     short: "Ett förråd där du äter det äldsta först och fyller på med nytt, så att inget blir gammalt.",
+    description: "Ett rullande lager är ett förråd där du äter det äldsta först och fyller på med nytt. Då blir inget gammalt, och du köper bara mat familjen faktiskt äter.",
     body: [
       "I stället för att ha en separat krislåda som står orörd i åratal använder du förrådet i vardagen. Nya varor ställs längst in, de äldsta tas först. Principen kallas också först in, först ut.",
       "Fördelen är att maten alltid är färsk, att du bara köper sådant familjen faktiskt äter och att förrådet inte kostar mer än vanlig mat.",
@@ -60,6 +65,7 @@ export const TERMS: Term[] = [
     slug: "krismat",
     term: "Krismat",
     short: "Mat som håller länge i rumstemperatur och kan ätas kall eller lagas med lite vatten och värme.",
+    description: "Krismat är mat som håller länge i rumstemperatur och går att äta utan att lagas, till exempel knäckebröd, konserver, nötter och torkad frukt.",
     body: [
       "Bra krismat är energirik, tål rumstemperatur, kräver lite eller inget vatten och går att äta utan att lagas. Exempel är knäckebröd, konserver, nötter, müsli, torkad frukt, buljong, pulvermos och färdigrätter i påse.",
       "Räkna med ungefär 2 000–2 500 kilokalorier per vuxen och dygn. Undvik att bara lita på pasta och ris – de kräver både mycket vatten och lång koktid.",
@@ -72,6 +78,7 @@ export const TERMS: Term[] = [
     slug: "frystorkad-mat",
     term: "Frystorkad mat",
     short: "Mat som torkats i frysvakuum så att den håller i flera år och blir lätt.",
+    description: "Frystorkad mat är lätt, håller ofta i flera år och tillagas med kokande vatten i påsen. I en kris kräver den både vatten och bränsle.",
     body: [
       "Frystorkad mat, ofta kallad friluftsmat eller expeditionsmat, tillagas genom att man häller kokande vatten direkt i påsen. Den väger lite och har lång hållbarhet, ofta flera år.",
       "Nackdelen i en kris är att den kräver varmt vatten – och därmed både vatten och bränsle. Den är också dyrare per måltid än konserver. Se den som ett komplement till vanlig mat i förrådet.",
@@ -84,6 +91,7 @@ export const TERMS: Term[] = [
     slug: "vattendunk",
     term: "Vattendunk",
     short: "En tät behållare för att förvara eller hämta dricksvatten, ofta 5–20 liter.",
+    description: "En vattendunk är en tät behållare för att lagra eller hämta dricksvatten, ofta 5–20 liter. Välj en för livsmedel och tänk på att 10 liter väger 10 kilo.",
     body: [
       "En vattendunk behövs både för att lagra vatten hemma och för att hämta vatten från en nödvattentank om kommunen ställer ut sådana. Välj en dunk avsedd för livsmedel, gärna med tappkran.",
       "Hopfällbara dunkar tar liten plats när de inte används, men stela dunkar är tåligare och lättare att hålla rena. Tänk på att 10 liter vatten väger 10 kilo – flera mindre dunkar kan vara lättare att bära än en stor.",
@@ -96,6 +104,7 @@ export const TERMS: Term[] = [
     slug: "nodvatten",
     term: "Nödvatten",
     short: "Dricksvatten som kommunen delar ut när vattenledningsnätet inte fungerar.",
+    description: "Nödvatten är dricksvatten som kommunen delar ut när vattnet i kranen inte går att använda. Du behöver själv ha något att bära hem det i.",
     body: [
       "Om dricksvattnet i kranen inte går att använda ansvarar kommunen för att ordna nödvatten, ofta genom tankar eller tankbilar som ställs ut på bestämda platser. Du behöver själv ha något att bära hem vattnet i.",
       "Var tänker din kommun ställa ut nödvatten? Information ges via kommunens webbplats, lokalradion och krisinformation.se.",
@@ -108,6 +117,7 @@ export const TERMS: Term[] = [
     slug: "kokningsrekommendation",
     term: "Kokningsrekommendation",
     short: "Ett besked från kommunen om att kranvattnet måste kokas innan du dricker det.",
+    description: "En kokningsrekommendation är ett besked från kommunen om att kranvattnet måste kokas innan du dricker det. Läs när den ges och vad den gäller.",
     body: [
       "Kommunen går ut med en kokningsrekommendation när det finns risk att dricksvattnet innehåller bakterier, virus eller parasiter, till exempel efter en ledningsläcka eller översvämning.",
       "Följ alltid kommunens anvisningar om hur länge vattnet ska koka och vad det ska användas till. Det gäller ofta även vatten till tandborstning och till att skölja grönsaker.",
@@ -120,6 +130,7 @@ export const TERMS: Term[] = [
     slug: "vattenreningstablett",
     term: "Vattenreningstablett",
     short: "Tabletter som desinficerar vatten från till exempel en sjö eller brunn.",
+    description: "Vattenreningstabletter dödar de flesta bakterier och virus i vatten från till exempel en sjö. De tar inte bort smuts, kemikalier eller gifter.",
     body: [
       "Reningstabletter, ofta med klor eller klordioxid, dödar de flesta bakterier och virus i vatten. De tar inte bort smuts, kemikalier eller gifter, så vattnet bör vara så klart som möjligt först – sila det gärna genom en tygbit.",
       "Följ alltid förpackningens doseringsanvisning och väntetid. Tabletter är ett komplement till lagrat vatten, inte en ersättning.",
@@ -132,6 +143,7 @@ export const TERMS: Term[] = [
     slug: "vattenfilter",
     term: "Vattenfilter",
     short: "Ett filter som silar bort bakterier och parasiter ur vatten från naturen.",
+    description: "Ett vattenfilter silar bort bakterier och parasiter ur vatten från naturen. Många filter tar inte bort virus eller kemikalier, så kontrollera ditt.",
     body: [
       "Portabla vattenfilter för friluftsliv tar bort bakterier och parasiter mekaniskt. Många filter tar inte bort virus eller kemikalier – kontrollera vad just ditt filter klarar.",
       "Ett filter är ett bra komplement om du har tillgång till en sjö, å eller brunn i närheten. Kombinera gärna med kokning eller reningstabletter för att vara säker.",
@@ -156,6 +168,7 @@ export const TERMS: Term[] = [
     slug: "kolmonoxid",
     term: "Kolmonoxid",
     short: "En luktfri, färglös och giftig gas som bildas när något brinner med för lite syre.",
+    description: "Kolmonoxid är en luktfri, färglös och giftig gas som bildas när något brinner med för lite syre. Läs om symtomen och hur du skyddar dig.",
     body: [
       "Kolmonoxid bildas vid ofullständig förbränning, till exempel från grillar, gasolvärmare, stormkök, elverk och kaminer med dåligt drag. Gasen går inte att känna och kan vara dödlig.",
       "Använd aldrig grill, elverk eller kök som är gjorda för utomhusbruk inomhus. En kolmonoxidvarnare är billig och varnar innan halterna blir farliga. Symtom är huvudvärk, yrsel, illamående och trötthet.",
@@ -167,7 +180,8 @@ export const TERMS: Term[] = [
   {
     slug: "vevradio",
     term: "Vevradio",
-    short: "En radio som laddas genom att du vevar på en handtag, ofta kombinerad med solcell och ficklampa.",
+    short: "En radio som laddas genom att du vevar på ett handtag, ofta kombinerad med solcell och ficklampa.",
+    description: "En vevradio laddas genom att du vevar på ett handtag och fungerar även när strömmen är borta. Kontrollera att den tar emot FM, där P4 sänder.",
     body: [
       "En vevradio fungerar även när batterierna är slut och strömmen är borta. Många modeller har också en solcell, en ficklampa och ett USB-uttag för att ladda mobilen en liten bit.",
       "Kontrollera att radion tar emot FM – det är där Sveriges Radio P4 sänder viktig information i en kris. En vanlig batteriradio med extra batterier fungerar också utmärkt.",
@@ -180,6 +194,7 @@ export const TERMS: Term[] = [
     slug: "p4-beredskapskanal",
     term: "P4 som beredskapskanal",
     short: "Sveriges Radio P4 är den kanal som sänder viktiga meddelanden till allmänheten i en kris.",
+    description: "Sveriges Radio P4 är kanalen som sänder VMA och viktig information från myndigheter i en kris. Ta reda på vilken frekvens P4 har där du bor.",
     body: [
       "Sveriges Radio har ett särskilt beredskapsansvar och P4 är den kanal där VMA och information från myndigheter sänds. P4 har lokala kanaler över hela landet, så du får även information om det som händer där du bor.",
       "Ta reda på vilken frekvens P4 har där du bor och skriv upp den på radion eller på er krisplan.",
@@ -192,6 +207,7 @@ export const TERMS: Term[] = [
     slug: "vma",
     term: "VMA – Viktigt meddelande till allmänheten",
     short: "Ett varningssystem som används när det finns fara för liv, hälsa, egendom eller miljö.",
+    description: "VMA, viktigt meddelande till allmänheten, är ett varningssystem vid fara för liv, hälsa, egendom eller miljö. Läs hur du får larmet och vad du ska göra.",
     body: [
       "VMA sänds i radio och tv och skickas till mobiler i det drabbade området, sedan den 1 juli 2026 även med varningslarmet SE-Alert. Det kan till exempel gälla en stor brand med giftig rök, ett gasutsläpp eller ett hot mot dricksvattnet.",
       "I vissa områden ljuder också utomhussignalen Hesa Fredrik. Då ska du gå inomhus, stänga dörrar, fönster och ventilation och lyssna på Sveriges Radio P4.",
@@ -205,6 +221,7 @@ export const TERMS: Term[] = [
     slug: "hesa-fredrik",
     term: "Hesa Fredrik",
     short: "Smeknamnet på det svenska utomhusvarningssystemet med tyfoner.",
+    description: "Hesa Fredrik är smeknamnet på Sveriges utomhusvarning med tyfoner. Läs vad signalerna betyder, när de testas och vad du gör när du hör dem.",
     body: [
       "Hesa Fredrik testas klockan 15.00 den första helgfria måndagen i mars, juni, september och december. Hör du signalen vid någon annan tidpunkt är det på riktigt.",
       "Signalen för VMA är 7 sekunders ljud följt av 14 sekunders tystnad, upprepat i minst 2 minuter. Signalen för faran över är en sammanhängande signal på 30 sekunder. I krig används också signaler för flyglarm och beredskapslarm.",
@@ -217,6 +234,7 @@ export const TERMS: Term[] = [
     slug: "113-13",
     term: "113 13",
     short: "Sveriges nationella informationsnummer vid olyckor och kriser.",
+    description: "113 13 är Sveriges nationella informationsnummer vid olyckor och kriser. Ring för att få eller lämna information. Vid fara för liv ringer du alltid 112.",
     body: [
       "Hit ringer du för att få eller lämna information om en allvarlig händelse, när det inte är bråttom. Vid fara för liv, hälsa eller egendom ringer du alltid 112.",
       "Spara numret i telefonen och skriv upp det på papper i krisplanen, eftersom mobilen kan vara urladdad.",
@@ -229,6 +247,7 @@ export const TERMS: Term[] = [
     slug: "trygghetspunkt",
     term: "Trygghetspunkt",
     short: "En plats i kommunen där du kan få information och hjälp när andra kanaler inte fungerar.",
+    description: "En trygghetspunkt är en plats i kommunen där du kan få information och hjälp i en kris. Ta reda på var de närmaste finns innan något händer.",
     body: [
       "Många kommuner har förberett trygghetspunkter, ofta i skolor, bibliotek eller idrottshallar, som öppnas vid en större kris. Där kan du få information, larma om nödläge och ibland få värme eller vatten.",
       "Ta reda på var de närmaste trygghetspunkterna finns innan något händer – informationen finns på din kommuns webbplats.",
@@ -241,6 +260,7 @@ export const TERMS: Term[] = [
     slug: "betalningsberedskap",
     term: "Betalningsberedskap",
     short: "Att kunna betala även när ett eller flera betalsätt slutar fungera.",
+    description: "Betalningsberedskap är att kunna betala även när ett betalsätt slutar fungera. Riksbanken råder till flera olika betalsätt och cirka 1 000 kr per vuxen.",
     body: [
       "Riksbanken rekommenderar att hushåll har flera olika betalsätt: kort från olika kortnätverk, en betaltjänst i mobilen som Swish, fysiska kort och pinkoder lätt tillgängliga och cirka 1 000 kronor i kontanter per vuxen i blandade valörer.",
       "Riksbanken uppmanar också till att använda kontanter regelbundet i vardagen, så att kontanthanteringen hålls i gång och fungerar i en kris.",
@@ -257,6 +277,7 @@ export const TERMS: Term[] = [
     slug: "powerbank",
     term: "Powerbank",
     short: "Ett laddningsbart batteri för att ladda mobilen och andra USB-prylar utan el.",
+    description: "En powerbank är ett laddningsbart batteri för mobilen och andra USB-prylar. En på 20 000 mAh räcker ofta till tre–fyra laddningar av en vanlig mobil.",
     body: [
       "Kapaciteten anges i milliampertimmar (mAh). En powerbank på 20 000 mAh räcker ofta till tre–fyra fulla laddningar av en vanlig mobil, beroende på telefonens batteri och förluster vid laddningen.",
       "Ladda powerbanken regelbundet – de flesta tappar laddning sakta när de ligger oanvända. Kombinera gärna med en solcellsladdare för längre avbrott.",
@@ -281,6 +302,7 @@ export const TERMS: Term[] = [
     slug: "portabel-kraftstation",
     term: "Portabel kraftstation",
     short: "Ett stort uppladdningsbart batteri med vanliga eluttag, USB och ofta solcellsingång.",
+    description: "En portabel kraftstation är ett stort laddningsbart batteri med vanliga eluttag. Den är tyst och avgasfri och kan därför användas inomhus.",
     body: [
       "En portabel kraftstation är som en mycket stor powerbank med 230-voltsuttag. Den kan driva lampor, en router, en laptop eller en liten kyl en tid, och kan laddas med solpaneler.",
       "Den är tyst och avgasfri och kan därför användas inomhus, till skillnad från ett bensindrivet elverk. Kapaciteten anges i wattimmar (Wh).",
@@ -293,6 +315,7 @@ export const TERMS: Term[] = [
     slug: "elverk",
     term: "Elverk",
     short: "En generator som gör el med hjälp av en bensin- eller dieselmotor.",
+    description: "Ett elverk gör el med en bensin- eller dieselmotor. Det måste alltid stå utomhus, en bit från fönster och ventiler, eftersom avgaserna innehåller kolmonoxid.",
     body: [
       "Ett elverk ger el så länge du har bränsle. Det måste alltid stå utomhus, en bit från fönster och ventiler, eftersom avgaserna innehåller kolmonoxid.",
       "Koppla aldrig in ett elverk i husets elcentral på egen hand. Det kräver en omkopplare som installeras av en behörig elinstallatör – annars kan ström matas ut på elnätet och skada de som reparerar det.",
@@ -305,6 +328,7 @@ export const TERMS: Term[] = [
     slug: "nodtoalett",
     term: "Nödtoalett",
     short: "En tillfällig toalett, till exempel en hink med soppåse, när det inte går att spola.",
+    description: "En nödtoalett är en tillfällig toalett när det inte går att spola, till exempel en hink med soppåse. Läs hur du gör en och tar hand om avfallet.",
     body: [
       "Om vattnet försvinner går det inte att spola, och att spola med hinkvatten slösar på dricksvattnet. En enkel nödtoalett görs av en hink eller själva toalettstolen med en kraftig soppåse, där du strör i kattsand, torvströ eller sågspån efter varje besök.",
       "Knyt ihop påsarna och förvara dem svalt och avskilt tills kommunen meddelar hur avfallet ska hanteras.",
@@ -317,6 +341,7 @@ export const TERMS: Term[] = [
     slug: "totalforsvar",
     term: "Totalförsvar",
     short: "Den verksamhet som behövs för att förbereda Sverige för krig – både militärt och civilt försvar.",
+    description: "Totalförsvaret är det militära och det civila försvaret tillsammans. Alla som bor i Sverige och är 16–70 år omfattas av totalförsvarsplikten.",
     body: [
       "Totalförsvaret består av det militära försvaret och det civila försvaret. Det civila försvaret omfattar hela samhället: myndigheter, kommuner, regioner, företag, frivilliga organisationer och enskilda människor.",
       "Alla som bor i Sverige och är mellan 16 och 70 år omfattas av totalförsvarsplikt och kan behöva bidra om Sverige hamnar i krig.",
@@ -328,6 +353,7 @@ export const TERMS: Term[] = [
     slug: "civilt-forsvar",
     term: "Civilt försvar",
     short: "Den del av totalförsvaret som skyddar befolkningen och håller samhället i gång i krig.",
+    description: "Det civila försvaret skyddar befolkningen och håller samhället i gång i krig. Din egen hemberedskap är en del av det.",
     body: [
       "Det civila försvaret ska skydda civilbefolkningen, se till att de viktigaste samhällsfunktionerna fungerar och stödja Försvarsmakten. Din egen hemberedskap är en del av det civila försvaret.",
     ],
@@ -348,6 +374,7 @@ export const TERMS: Term[] = [
     slug: "myndigheten-for-civilt-forsvar",
     term: "Myndigheten för civilt försvar (MCF)",
     short: "Den myndighet som samordnar Sveriges civila försvar och ger råd om hemberedskap.",
+    description: "Myndigheten för civilt försvar (MCF) samordnar Sveriges civila försvar och ger råd om hemberedskap. Den ersatte MSB den 1 januari 2026.",
     body: [
       "Myndigheten för civilt försvar ersatte Myndigheten för samhällsskydd och beredskap (MSB) den 1 januari 2026. Myndigheten ger bland annat ut broschyren Om krisen eller kriget kommer och råd om hemberedskap på mcf.se.",
     ],
@@ -359,6 +386,7 @@ export const TERMS: Term[] = [
     slug: "om-krisen-eller-kriget-kommer",
     term: "Om krisen eller kriget kommer",
     short: "Broschyren som skickats till alla svenska hushåll med råd om beredskap, kris och krig.",
+    description: "Om krisen eller kriget kommer är broschyren med råd om beredskap, kris och krig som har skickats till alla svenska hushåll. Läs vad den tar upp.",
     body: [
       "Broschyren skickades ut första gången 2018 och i en uppdaterad version i november 2024. Den beskriver hur du förbereder dig, vad varningssignalerna betyder, hur du hittar skyddsrum och hur du känner igen falsk information.",
       "Den finns att läsa och ladda ner på flera språk hos Myndigheten för civilt försvar.",
@@ -383,6 +411,7 @@ export const TERMS: Term[] = [
     slug: "krisvaska",
     term: "Krisväska",
     short: "En packad väska med det viktigaste om du snabbt måste lämna hemmet.",
+    description: "En krisväska är en packad väska med det viktigaste om du snabbt måste lämna hemmet: mediciner, id-handlingar, kontanter, laddare och varma kläder.",
     body: [
       "En krisväska (kallas ibland evakueringsväska eller go-bag) innehåller mediciner, id-handlingar, kontanter, laddare, varma kläder, vatten och lite mat – det du behöver de första dygnen om du måste lämna bostaden, till exempel vid brand, översvämning eller evakuering.",
       "Väskan ska stå lättillgänglig och gås igenom ett par gånger om året, så att mediciner och kläder fortfarande stämmer.",
@@ -395,6 +424,7 @@ export const TERMS: Term[] = [
     slug: "krislada",
     term: "Krislåda",
     short: "Det som behövs för att hushållet ska klara sig hemma i minst en vecka utan el, vatten och affärer.",
+    description: "En krislåda samlar det hushållet behöver för att klara sig hemma i minst en vecka: vatten, mat, värme, ljus, radio, kontanter och mediciner.",
     body: [
       "En krislåda samlar grunderna i hemberedskap: dricksvatten, mat som inte behöver kyl, ett sätt att laga mat utan el, sovsäckar och varma kläder, ficklampor och batterier, en radio som fungerar utan el, kontanter, mediciner och hygienartiklar.",
       "Det behöver inte vara en låda – det viktiga är att sakerna finns hemma och räcker en vecka. Till skillnad från en krisväska är krislådan till för att stanna hemma, inte för att lämna bostaden.",
@@ -408,6 +438,7 @@ export const TERMS: Term[] = [
     slug: "beredskapslarm",
     term: "Beredskapslarm",
     short: "Varningssignal via Hesa Fredrik som betyder att Sverige har höjt till högsta beredskap.",
+    description: "Beredskapslarm är signalen i Hesa Fredrik som betyder att regeringen har beslutat om högsta beredskap. Läs vad du ska göra när larmet ljuder.",
     body: [
       "Beredskapslarmet ljuder i utomhusvarningssystemet när regeringen beslutat om högsta beredskap. Den som är totalförsvarspliktig ska då inställa sig enligt sin krigsplacering.",
       "Lyssna på Sveriges Radio P4 och följ myndigheternas information när larmet ljuder.",
@@ -420,6 +451,7 @@ export const TERMS: Term[] = [
     slug: "flyglarm",
     term: "Flyglarm",
     short: "Varningssignal som betyder att flyganfall hotar – sök skydd direkt.",
+    description: "Flyglarm är varningssignalen som betyder att flyganfall hotar. Sök skydd direkt, helst i ett skyddsrum, och lyssna på radio för mer information.",
     body: [
       "Flyglarm ljuder i utomhusvarningssystemet när det finns risk för flyganfall. Då ska du omedelbart söka skydd, helst i ett skyddsrum eller annat skyddat utrymme, och lyssna på radio för mer information.",
       "Signalen \"faran över\" betyder att hotet har upphört i området.",
@@ -445,6 +477,7 @@ export const TERMS: Term[] = [
     slug: "hemvarnet",
     term: "Hemvärnet",
     short: "Den del av Försvarsmakten som består av lokalt förankrade, frivilliga soldater.",
+    description: "Hemvärnet är den del av Försvarsmakten som består av lokalt förankrade, frivilliga soldater. De bevakar viktiga platser och stödjer samhället i kriser.",
     body: [
       "Hemvärnet ingår i Försvarsmakten och är organiserat i bataljoner runt om i landet. Soldaterna har ofta civila jobb och övar regelbundet. Uppgiften är bland annat att bevaka och skydda viktiga platser och stödja samhället vid kriser.",
       "Den som vill bidra till totalförsvaret kan söka till Hemvärnet via Försvarsmakten.",
@@ -457,6 +490,7 @@ export const TERMS: Term[] = [
     slug: "civilforsvarsforbundet",
     term: "Civilförsvarsförbundet",
     short: "Ideell frivillig försvarsorganisation som utbildar allmänheten i hemberedskap och krisberedskap.",
+    description: "Civilförsvarsförbundet är en ideell försvarsorganisation som utbildar allmänheten i hemberedskap, med lokala föreningar i många kommuner.",
     body: [
       "Civilförsvarsförbundet är en av Sveriges frivilliga försvarsorganisationer. Förbundet håller kurser och informationsträffar om bland annat hemberedskap och har lokala föreningar i många kommuner.",
       "Att engagera sig i en frivillig försvarsorganisation är ett sätt att både lära sig mer och göra nytta för andra i en kris.",
@@ -469,6 +503,7 @@ export const TERMS: Term[] = [
     slug: "totalforsvarsplikt",
     term: "Totalförsvarsplikt",
     short: "Plikten för alla som bor i Sverige och är 16–70 år att bidra till totalförsvaret.",
+    description: "Totalförsvarsplikten gäller alla som bor i Sverige och är 16–70 år. Den kan fullgöras som värnplikt, civilplikt eller allmän tjänsteplikt.",
     body: [
       "Totalförsvarsplikten kan fullgöras som värnplikt, civilplikt eller allmän tjänsteplikt. Allmän tjänsteplikt aktiveras av regeringen och kan innebära att du fortsätter i ditt nuvarande arbete eller att Arbetsförmedlingen anvisar dig till annat arbete som är viktigt för totalförsvaret.",
       "Den som har fått en krigsplacering ska känna till den – det kan gälla både militär och civil verksamhet, till exempel genom arbetsgivaren.",
@@ -493,6 +528,7 @@ export const TERMS: Term[] = [
     slug: "wattimme",
     term: "Wattimme (Wh) och mAh",
     short: "Wh anger hur mycket energi ett batteri rymmer; mAh anger laddning vid en viss spänning.",
+    description: "Wattimmar (Wh) visar hur mycket energi ett batteri rymmer och är bästa måttet för att jämföra batterier. Läs hur du räknar om mAh till Wh.",
     body: [
       "Wattimmar (Wh) är det bästa måttet för att jämföra batterier, eftersom det tar hänsyn till spänningen. Kapacitet i mAh går att räkna om: Wh = mAh × volt / 1000. En powerbank på 20 000 mAh med celler på 3,7 V rymmer alltså omkring 74 Wh.",
       "När du väljer kraftstation eller powerbank: räkna ut hur många wattimmar dina prylar drar per dygn och lägg till marginal för förluster.",
@@ -517,6 +553,7 @@ export const TERMS: Term[] = [
     slug: "kaliumjodid",
     term: "Kaliumjodid (jodtablett)",
     short: "Det verksamma ämnet i jodtabletter, som skyddar sköldkörteln mot radioaktivt jod.",
+    description: "Kaliumjodid är det verksamma ämnet i jodtabletter. Taget i rätt tid skyddar det sköldkörteln mot radioaktivt jod vid en kärnkraftsolycka.",
     body: [
       "Vid en kärnkraftsolycka kan radioaktivt jod spridas. Tar man kaliumjodid i rätt tid mättas sköldkörteln med vanligt jod och tar då inte upp det radioaktiva.",
       "Jodtabletter ska bara tas när myndigheterna uppmanar till det. De skyddar inte mot annan strålning.",
@@ -540,6 +577,7 @@ export const TERMS: Term[] = [
     slug: "pmr-radio",
     term: "PMR-radio (PMR446)",
     short: "Licensfri kommunikationsradio för korta avstånd, som fungerar utan mobilnät.",
+    description: "PMR446 är licensfri radio för korta avstånd som fungerar utan mobilnät. Räckvidden är ofta några hundra meter till ett par kilometer.",
     body: [
       "PMR446 är frekvensbandet 446,0–446,2 MHz, som i Sverige får användas utan tillstånd av handhållna radioapparater med inbyggd antenn och en effekt på högst 500 mW e.r.p. Räckvidden är i praktiken ofta några hundra meter till ett par kilometer, beroende på terräng och bebyggelse.",
       "I en kris kan PMR-radio hålla ihop familjen eller grannskapet när mobilnätet ligger nere. Kom överens i förväg om kanal och tider.",
@@ -553,6 +591,7 @@ export const TERMS: Term[] = [
     slug: "bast-fore",
     term: "Bäst före",
     short: "Datum till vilket tillverkaren garanterar kvaliteten – maten är ofta bra även efteråt.",
+    description: "Bäst före är en kvalitetsgaranti, inte en gräns för när maten blir farlig. Läs skillnaden mot sista förbrukningsdag, som du däremot ska följa.",
     body: [
       "Bäst före-datum är en kvalitetsgaranti, inte en gräns för när maten blir farlig. Torra och konserverade varor håller ofta långt efter datumet om förpackningen är hel. Lita på syn, lukt och smak.",
       "Sista förbrukningsdag gäller däremot varor som snabbt kan bli hälsofarliga, till exempel viss köttfärs och färsk fisk, och ska följas.",
@@ -565,6 +604,7 @@ export const TERMS: Term[] = [
     slug: "desinformation",
     term: "Desinformation",
     short: "Medvetet falsk eller vilseledande information som sprids för att skada.",
+    description: "Desinformation är medvetet falsk eller vilseledande information som sprids för att skada. Läs hur du kontrollerar en uppgift innan du delar den.",
     body: [
       "I en kris eller ett krig kan desinformation användas för att skapa oro, splittring eller misstro mot myndigheter. Den kan spridas via sociala medier, falska webbsidor eller rykten.",
       "Kontrollera avsändaren, jämför med officiella källor som krisinformation.se och Sveriges Radio, och tänk efter innan du delar vidare.",
@@ -577,6 +617,7 @@ export const TERMS: Term[] = [
     slug: "krisinformation-se",
     term: "Krisinformation.se",
     short: "Myndigheternas gemensamma webbplats för information vid kriser och allvarliga händelser.",
+    description: "Krisinformation.se är myndigheternas gemensamma webbplats vid kriser och allvarliga händelser. Den finns också som app.",
     body: [
       "På krisinformation.se samlas information från myndigheter, regioner och kommuner när något allvarligt händer, till exempel stora strömavbrott, bränder eller störningar i dricksvattnet. Webbplatsen har också en app.",
       "Tillsammans med Sveriges Radio P4 är det en av de viktigaste källorna att följa i en kris.",
@@ -589,6 +630,7 @@ export const TERMS: Term[] = [
     slug: "beredskapsveckan",
     term: "Beredskapsveckan",
     short: "Årlig nationell kampanj som uppmanar hushåll att förbereda sig för kriser.",
+    description: "Beredskapsveckan är en årlig nationell kampanj för hemberedskap, ofta på hösten. Ett bra tillfälle att gå igenom förrådet och prata om krisplanen.",
     body: [
       "Under Beredskapsveckan, som brukar hållas på hösten, ordnar myndigheter, kommuner och frivilliga organisationer aktiviteter och information om hemberedskap.",
       "Veckan är ett bra tillfälle att gå igenom förrådet, testa ficklampor och radio och prata igenom krisplanen med familjen.",
@@ -601,6 +643,7 @@ export const TERMS: Term[] = [
     slug: "sotning",
     term: "Sotning",
     short: "Rengöring av eldstäder och rökkanaler för att minska risken för brand, som kommunen ansvarar för.",
+    description: "Sotning är rengöring av eldstäder och rökkanaler för att minska risken för brand. Kommunen ansvarar för att det görs. Läs vad som gäller för din eldstad.",
     body: [
       "Enligt lagen om skydd mot olyckor ansvarar kommunen för att fasta eldstäder och tillhörande rökkanaler rengörs (sotas) och brandskyddskontrolleras. Kommunen får i vissa fall låta fastighetsägaren sota själv, om det kan ske på ett brandsäkert sätt.",
       "Sot och tjära i skorstenen kan börja brinna – så kallad soteld. Hur ofta din eldstad ska sotas beror på typ av eldstad och hur mycket du eldar; kontakta kommunens sotare om du är osäker. Har du en kamin som reservvärme är det klokt att se till att den är sotad och kontrollerad innan du behöver den.",
@@ -614,6 +657,7 @@ export const TERMS: Term[] = [
     slug: "se-alert",
     term: "SE-Alert",
     short: "Varningslarm som skickar VMA direkt till mobiler i ett drabbat område, utan app eller registrering.",
+    description: "SE-Alert är varningslarmet som skickar VMA direkt till mobiler i ett drabbat område, utan app eller registrering. Läs hur det låter och fungerar.",
     body: [
       "SE-Alert togs i drift den 1 juli 2026 och bygger på tekniken cell broadcast, som når alla kompatibla mobiler i ett område på några sekunder. Mobilen ger ifrån sig en skarp signal i tio sekunder, vibrerar och visar ett meddelande.",
       "Systemet kompletterar radio, tv, sms och Hesa Fredrik. För att få larmet behöver mobilen vara uppdaterad, påslagen och ansluten till mobilnätet i det drabbade området.",
@@ -627,6 +671,7 @@ export const TERMS: Term[] = [
     slug: "t-rod",
     term: "T-röd (rödsprit)",
     short: "Denaturerad sprit som används som bränsle i spritkök.",
+    description: "T-röd, eller rödsprit, är denaturerad sprit som används som bränsle i spritkök. Den är mycket brandfarlig och brinner med nästan osynlig låga.",
     body: [
       "T-röd är etanol som har gjorts odrickbar. Den är ett vanligt bränsle i stormkök och lätt att förvara, men räknas som mycket brandfarlig och brinner med en nästan osynlig låga.",
       "Fyll aldrig på en brännare som är tänd eller varm. I en lägenhet i ett flerbostadshus får du ha behållare som rymmer högst 5 liter brandfarlig vätska.",
@@ -653,6 +698,7 @@ export const TERMS: Term[] = [
     slug: "utrymning",
     term: "Utrymning",
     short: "Att människor flyttas från ett område eller en byggnad när det är fara för liv och hälsa.",
+    description: "Utrymning är att människor flyttas från ett område eller en byggnad när det är fara för liv och hälsa. Läs vem som beslutar och hur du förbereder dig.",
     body: [
       "Vid en olycka, till exempel en brand, beslutar räddningstjänsten om utrymning. Polisen kan också besluta om det vid ett allvarligt hot, och under höjd beredskap är det länsstyrelsen som beslutar.",
       "Fundera i förväg på vad du tar med och vart du kan åka. Stäng av gas, vatten och el, stäng fönstren och lås när du går, och följ myndigheternas anvisningar.",
@@ -679,6 +725,7 @@ export const TERMS: Term[] = [
     slug: "krigsplacering",
     term: "Krigsplacering",
     short: "Att du har en bestämd uppgift om Sverige hamnar i krig eller höjd beredskap.",
+    description: "En krigsplacering betyder att du har en bestämd uppgift om Sverige hamnar i krig eller höjd beredskap. Du kan bara ha en åt gången.",
     body: [
       "Du kan vara krigsplacerad som värnpliktig, civilpliktig eller genom din anställning. Du kan bara ha en krigsplacering åt gången, och Plikt- och prövningsverket för register över vilka som är krigsplacerade.",
       "Den som är krigsplacerad som värnpliktig i ett krigsförband får en krigsplaceringsorder, där det bland annat står var du ska inställa dig. Är du osäker på om du är krigsplacerad genom jobbet kan du fråga din arbetsgivare.",
@@ -759,3 +806,14 @@ export const term = (slug: string) => TERMS.find((t) => t.slug === slug);
 export const termsIn = (topicSlug: string) => TERMS.filter((t) => t.topic === topicSlug);
 export const termsForGuide = (guideSlug: string) => TERMS.filter((t) => t.guides?.includes(guideSlug));
 export const alphabetical = (list: Term[]) => [...list].sort((a, b) => a.term.localeCompare(b.term, "sv"));
+
+/** Beskrivning för sökresultaten: hela meningar, aldrig avhuggen mitt i en. */
+export function termDescription(t: Term): string {
+  if (t.description) return t.description;
+  let text = t.short;
+  for (const sentence of t.body.join(" ").split(/(?<=[.!?]) (?=[A-ZÅÄÖ])/)) {
+    if (text.length + 1 + sentence.length > 160) break;
+    text += ` ${sentence}`;
+  }
+  return text;
+}

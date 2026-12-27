@@ -133,7 +133,9 @@ export default function Content() {
         Stearinljus och värmeljus finns med på myndigheternas listor, och de ger ljus och lite värme. Men levande ljus är
         också en vanlig orsak till bostadsbränder. Ställ dem på ett underlag som inte kan fatta eld, håll avstånd till
         gardiner och lämna dem aldrig utan uppsikt. Fler råd finns i guiden om{" "}
-        <Link href="/guider/stearinljus-vid-stromavbrott">stearinljus och värmeljus vid strömavbrott</Link>.
+        <Link href="/guider/stearinljus-vid-stromavbrott">stearinljus och värmeljus vid strömavbrott</Link>. Blir det
+        kallt inne behövs annat än ljus: läs hur ni{" "}
+        <Link href="/guider/hall-varmen-vid-stromavbrott">håller värmen vid strömavbrott</Link>.
       </p>
 
       <h2>Så mycket ljus behöver hushållet</h2>

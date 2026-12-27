@@ -18,7 +18,6 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description,
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     siteName: SITE_NAME,

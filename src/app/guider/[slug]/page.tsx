@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import ArticlePage from "@/components/ArticlePage";
 import { GUIDES, guide as findGuide } from "@/lib/guides";
 import { CONTENT } from "@/content/guider";
+import { SITE_NAME } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: g.seoTitle ?? g.title,
     description: g.description,
     alternates: { canonical: path },
-    openGraph: { type: "article", title: g.title, description: g.description, url: path, publishedTime: g.published, modifiedTime: g.updated },
+    openGraph: { type: "article", siteName: SITE_NAME, locale: "sv_SE", title: g.title, description: g.description, url: path, publishedTime: g.published, modifiedTime: g.updated },
   };
 }
 

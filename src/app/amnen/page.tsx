@@ -1,14 +1,14 @@
-import type { Metadata } from "next";
 import Shell from "@/components/Shell";
 import PageIntro from "@/components/PageIntro";
 import TopicGrid from "@/components/TopicGrid";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata: Metadata = {
+export const metadata = pageMeta({
   title: "Ämnen inom hemberedskap",
   description:
     "Hemberedskap i åtta delar: grunderna, vatten, mat, värme, kommunikation, pengar, ström och ljus samt hygien och hälsa.",
-  alternates: { canonical: "/amnen" },
-};
+  path: "/amnen",
+});
 
 export default function TopicsPage() {
   return (

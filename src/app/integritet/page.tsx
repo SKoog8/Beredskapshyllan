@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
 import ArticlePage from "@/components/ArticlePage";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata: Metadata = {
+export const metadata = pageMeta({
   title: "Integritet och kakor",
   description: "Så hanterar Beredskapshyllan personuppgifter, besöksstatistik och kakor.",
-  alternates: { canonical: "/integritet" },
-};
+  path: "/integritet",
+});
 
 export default function PrivacyPage() {
   return (

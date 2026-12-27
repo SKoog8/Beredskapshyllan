@@ -1,5 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Shell from "@/components/Shell";
+
+// Ingen canonical här: en sida som inte finns ska inte peka på startsidan.
+export const metadata: Metadata = {
+  title: "Sidan hittades inte",
+  description: "Sidan finns inte, eller så har den flyttat.",
+  openGraph: { title: "Sidan hittades inte", description: "Sidan finns inte, eller så har den flyttat." },
+};
 
 export default function NotFound() {
   return (

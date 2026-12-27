@@ -4,10 +4,11 @@ import { notFound } from "next/navigation";
 import Shell from "@/components/Shell";
 import GuideCard from "@/components/GuideCard";
 import JsonLd from "@/components/JsonLd";
-import { TERMS, term as findTerm } from "@/lib/fakta";
+import { TERMS, term as findTerm, termDescription } from "@/lib/fakta";
 import { guide as findGuide } from "@/lib/guides";
 import { topic as findTopic } from "@/lib/topics";
 import { SITE_URL } from "@/lib/site";
+import { pageMeta } from "@/lib/meta";
 
 export const dynamicParams = false;
 
@@ -21,11 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const t = findTerm(slug);
   if (!t) return {};
-  return {
-    title: metaTitle(t.term),
-    description: `${t.short} ${t.body[0]}`.slice(0, 155).replace(/\s+\S*$/, "") + "…",
-    alternates: { canonical: `/fakta/${t.slug}` },
-  };
+  return pageMeta({ title: metaTitle(t.term), description: termDescription(t), path: `/fakta/${t.slug}` });
 }
 
 export default async function TermPage({ params }: { params: Promise<{ slug: string }> }) {

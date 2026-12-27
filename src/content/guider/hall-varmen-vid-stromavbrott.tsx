@@ -38,6 +38,10 @@ export default function Content() {
         <li>Bygg gärna en "koja" av ett tält eller filtar över ett bord – kroppsvärmen stannar kvar.</li>
         <li>Sov tillsammans och använd sovsäckar.</li>
       </ul>
+      <p>
+        Ljus i rummet ordnar ni säkrast med batterier i stället för levande ljus. Vad som passar bäst står i guiden om{" "}
+        <Link href="/guider/ficklampa-eller-lykta">ficklampa eller lykta vid strömavbrott</Link>.
+      </p>
 
       <h2>Klä er rätt – även inomhus</h2>
       <p>

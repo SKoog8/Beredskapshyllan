@@ -55,6 +55,8 @@ for (const f of files) {
 }
 
 const fakta = read("src/lib/fakta.ts");
+for (const m of fakta.matchAll(/\n    slug: "([^"]+)",\n    term: .*\n    short: .*\n    description: "([^"]+)"/g))
+  if (m[2].length < 100 || m[2].length > 160) errors.push(`faktaordet ${m[1]}: description är ${m[2].length} tecken (ska vara 100–160)`);
 for (const m of fakta.matchAll(/guides: \[([^\]]*)\]/g))
   for (const s of [...m[1].matchAll(/"([^"]+)"/g)].map((x) => x[1]))
     if (!guideSlugs.includes(s)) errors.push(`fakta.ts: guides pekar på okänd guide ${s}`);

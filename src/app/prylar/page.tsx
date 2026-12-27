@@ -1,16 +1,16 @@
-import type { Metadata } from "next";
 import Shell from "@/components/Shell";
 import PageIntro from "@/components/PageIntro";
 import ProductCard from "@/components/ProductCard";
 import { TOPICS } from "@/lib/topics";
 import { productsIn } from "@/lib/products";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata: Metadata = {
+export const metadata = pageMeta({
   title: "Prylar för hemberedskap – det här ska du titta efter",
   description:
     "Vevradio, vattendunkar, stormkök, pannlampor, powerbanks och kolmonoxidvarnare: vad du behöver för hemberedskapen och vad du ska titta efter.",
-  alternates: { canonical: "/prylar" },
-};
+  path: "/prylar",
+});
 
 export default function ProductsPage() {
   return (

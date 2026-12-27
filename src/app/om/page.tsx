@@ -1,13 +1,13 @@
-import type { Metadata } from "next";
 import ArticlePage from "@/components/ArticlePage";
 import KvittraLogo from "@/components/KvittraLogo";
 import { COMPANY_NAME, COMPANY_URL, CONTACT_EMAIL, CONTACT_URL, OWNER_NAME } from "@/lib/site";
+import { pageMeta } from "@/lib/meta";
 
-export const metadata: Metadata = {
+export const metadata = pageMeta({
   title: "Om Beredskapshyllan",
   description: "Beredskapshyllan ger lugna, konkreta råd om hemberedskap. Så arbetar vi med fakta och källor, och så finansieras sajten.",
-  alternates: { canonical: "/om" },
-};
+  path: "/om",
+});
 
 export default function AboutPage() {
   return (
