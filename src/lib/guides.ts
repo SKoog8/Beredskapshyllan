@@ -977,6 +977,16 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-28",
     minutes: 4,
   },
+  {
+    slug: "varmepump-vid-stromavbrott",
+    title: "Värmepump vid strömavbrott – det här händer",
+    description:
+      "Värmepumpen stannar vid strömavbrott. Så håller du värmen, startar den säkert när strömmen kommer tillbaka och förbereder huset i förväg.",
+    topic: "varme",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    minutes: 3,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

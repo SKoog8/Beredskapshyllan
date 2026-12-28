@@ -83,6 +83,7 @@ import * as g_valj_sovsack_for_beredskap from "./valj-sovsack-for-beredskap";
 import * as g_valj_vattendunk from "./valj-vattendunk";
 import * as g_valj_vevradio from "./valj-vevradio";
 import * as g_varmebolja_och_torka from "./varmebolja-och-torka";
+import * as g_varmepump_vid_stromavbrott from "./varmepump-vid-stromavbrott";
 import * as g_vattenfilter_for_kris from "./vattenfilter-for-kris";
 import * as g_ved_for_en_vecka from "./ved-for-en-vecka";
 import * as g_viktiga_papper_i_kris from "./viktiga-papper-i-kris";
@@ -177,6 +178,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "valj-vattendunk": g_valj_vattendunk,
   "valj-vevradio": g_valj_vevradio,
   "varmebolja-och-torka": g_varmebolja_och_torka,
+  "varmepump-vid-stromavbrott": g_varmepump_vid_stromavbrott,
   "vattenfilter-for-kris": g_vattenfilter_for_kris,
   "ved-for-en-vecka": g_ved_for_en_vecka,
   "viktiga-papper-i-kris": g_viktiga_papper_i_kris,

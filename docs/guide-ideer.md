@@ -48,6 +48,7 @@ den första obockade guiden uppifrån. Sorterat ungefär efter sökvolym och aff
 ### Ström och ljus
 - [x] Bästa portabla kraftstationen (affiliate, hög provision) → `valj-portabel-kraftstation`
 - [x] Elverk för villan – storlek, inkoppling, säkerhet → `elverk-for-villan`
+- [x] Värmepump vid strömavbrott → `varmepump-vid-stromavbrott`
 - [x] Bästa pannlampan för hemberedskap (affiliate) → `valj-pannlampa`
 - [x] Solceller och batteri som reservkraft (länka till Smartstyra) → `solceller-och-batteri-som-reservkraft`
 
