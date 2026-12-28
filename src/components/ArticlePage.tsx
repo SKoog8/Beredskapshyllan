@@ -49,8 +49,8 @@ export default function ArticlePage({ title, subtitle, path, guide, sources, chi
           </nav>
         )}
         <h1 className="text-4xl sm:text-5xl font-extrabold leading-[1.08] text-ink">
-          {/* Mjukt bindestreck: ordet är för brett för smala mobiler */}
-          {title.replace(/brandskyddskontroll/i, (w) => `${w.slice(0, 11)}\u00AD${w.slice(11)}`)}
+          {/* Mjukt bindestreck: orden är för breda för smala mobiler */}
+          {title.replace(/(brandskydds|beredskaps)(kontroll|lager)/i, "$1\u00AD$2")}
         </h1>
         <p className="mt-5 text-lg sm:text-xl text-ink/70 leading-relaxed">{subtitle}</p>
         {guide && (
