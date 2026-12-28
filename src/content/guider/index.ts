@@ -1,6 +1,8 @@
 // Genereras av scripts/gen-content-index.mjs – ändra inte för hand.
 import type { ComponentType } from "react";
 import type { Source } from "@/components/ArticlePage";
+import * as g_ai_bedragerier_klonad_rost from "./ai-bedragerier-klonad-rost";
+import * as g_ai_hotet_och_hemberedskap from "./ai-hotet-och-hemberedskap";
 import * as g_avbrottsersattning_vid_stromavbrott from "./avbrottsersattning-vid-stromavbrott";
 import * as g_batterier_for_beredskap from "./batterier-for-beredskap";
 import * as g_beredskap_for_aldre_och_funktionsnedsattning from "./beredskap-for-aldre-och-funktionsnedsattning";
@@ -65,6 +67,7 @@ import * as g_oversvamning_skydda_huset from "./oversvamning-skydda-huset";
 import * as g_pmr_och_jaktradio from "./pmr-och-jaktradio";
 import * as g_prepping_for_nyborjare from "./prepping-for-nyborjare";
 import * as g_sa_lange_haller_huset_varmen from "./sa-lange-haller-huset-varmen";
+import * as g_sam_altmans_beredskapslager from "./sam-altmans-beredskapslager";
 import * as g_samla_regnvatten from "./samla-regnvatten";
 import * as g_se_alert from "./se-alert";
 import * as g_skogsbrand_nara_hemmet from "./skogsbrand-nara-hemmet";
@@ -96,6 +99,8 @@ interface GuideContent {
 }
 
 export const CONTENT: Record<string, GuideContent> = {
+  "ai-bedragerier-klonad-rost": g_ai_bedragerier_klonad_rost,
+  "ai-hotet-och-hemberedskap": g_ai_hotet_och_hemberedskap,
   "avbrottsersattning-vid-stromavbrott": g_avbrottsersattning_vid_stromavbrott,
   "batterier-for-beredskap": g_batterier_for_beredskap,
   "beredskap-for-aldre-och-funktionsnedsattning": g_beredskap_for_aldre_och_funktionsnedsattning,
@@ -160,6 +165,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "pmr-och-jaktradio": g_pmr_och_jaktradio,
   "prepping-for-nyborjare": g_prepping_for_nyborjare,
   "sa-lange-haller-huset-varmen": g_sa_lange_haller_huset_varmen,
+  "sam-altmans-beredskapslager": g_sam_altmans_beredskapslager,
   "samla-regnvatten": g_samla_regnvatten,
   "se-alert": g_se_alert,
   "skogsbrand-nara-hemmet": g_skogsbrand_nara_hemmet,

@@ -610,7 +610,7 @@ export const TERMS: Term[] = [
       "Kontrollera avsändaren, jämför med officiella källor som krisinformation.se och Sveriges Radio, och tänk efter innan du delar vidare.",
     ],
     topic: "kommunikation",
-    guides: ["kallkritik-i-kris"],
+    guides: ["kallkritik-i-kris", "ai-hotet-och-hemberedskap"],
     related: ["krisinformation-se"],
   },
   {

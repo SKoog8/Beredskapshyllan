@@ -56,7 +56,9 @@ export default function Content() {
       <p>
         Barn och unga möter mycket information i sociala medier, och äldre kan vara ovana vid hur bilder och texter kan
         förfalskas. Prata om hur man kontrollerar källor – det är en färdighet som fungerar även i vardagen. Mer om
-        information i kris finns i guiden <Link href="/guider/kommunikation-i-kris">kommunikation i kris</Link>.
+        information i kris finns i guiden <Link href="/guider/kommunikation-i-kris">kommunikation i kris</Link>. Röster
+        och filmer kan också förfalskas, läs om{" "}
+        <Link href="/guider/ai-bedragerier-klonad-rost">AI-bedrägerier med klonad röst</Link>.
       </p>
 
       <Faq

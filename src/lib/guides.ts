@@ -987,6 +987,38 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-28",
     minutes: 3,
   },
+  {
+    slug: "ai-hotet-och-hemberedskap",
+    title: "AI-hotet och din hemberedskap – så förbereder du dig",
+    description:
+      "Cyberangrepp, falsk information och bedrägerier: vad svenska myndigheter säger om AI-hotet, och hur du förbereder hushållet utan att köpa något särskilt.",
+    topic: "kommunikation",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    minutes: 4,
+  },
+  {
+    slug: "ai-bedragerier-klonad-rost",
+    title: "AI-bedrägerier med klonad röst: så skyddar du familjen",
+    seoTitle: "AI-bedrägerier: klonad röst och kodord",
+    description:
+      "Bedragare kan härma en anhörigs röst med AI. Så skyddar du familjen med kodord och motringning, och så gör du om du redan har blivit lurad.",
+    topic: "kommunikation",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    minutes: 4,
+  },
+  {
+    slug: "sam-altmans-beredskapslager",
+    title: "Sam Altmans beredskapslager: vad behövs i ett svenskt hem?",
+    seoTitle: "Sam Altmans beredskapslager – vad behöver du?",
+    description:
+      "Guld, gasmasker och antibiotika: det här har OpenAI:s vd Sam Altman sagt att han har i sitt lager, och så ser det ut jämfört med svenska råd.",
+    topic: "grunderna",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    minutes: 4,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

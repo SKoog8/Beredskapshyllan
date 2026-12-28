@@ -133,6 +133,9 @@ hoppas avsnittet över. Kontrollera årets datum och tema på mcf.se innan du sk
 - [x] Fyrverkerier på nyår: regler och råd → `fyrverkerier-pa-nyar`
 - [x] Elstödet och höga elpriser (uppdatera när december-stödet är klart och vid utbetalning våren 2027) → `elstodet-och-hoga-elpriser`
 - [x] Influensa och vintersmittor hemma → `vinterns-smittor-hemma`
+- [x] AI-hotet och hemberedskap (NCSC, MPF) → `ai-hotet-och-hemberedskap`
+- [x] AI-bedrägerier med klonad röst och kodord i familjen → `ai-bedragerier-klonad-rost`
+- [x] Sam Altmans beredskapslager jämfört med svenska råd (uppdatera om nya uppgifter kommer) → `sam-altmans-beredskapslager`
 
 ### Faktaord
 - [x] Krigsplacering → `/fakta/krigsplacering`
