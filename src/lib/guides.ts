@@ -967,6 +967,16 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-27",
     minutes: 5,
   },
+  {
+    slug: "matforrad-vid-kris",
+    title: "Matförråd vid kris – vad ska finnas i skafferiet?",
+    description:
+      "Livsmedelsverkets matförrådslista med mängder för en vuxen i en vecka, och hur du räknar om den till ditt hushåll och bygger upp förrådet steg för steg.",
+    topic: "mat",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    minutes: 4,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

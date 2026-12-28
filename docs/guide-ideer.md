@@ -91,7 +91,7 @@ hoppas avsnittet över. Kontrollera årets datum och tema på mcf.se innan du sk
 ### Guider
 - [x] Brandskyddskontroll av skorsten, eldstad och braskamin: vad kontrolleras, hur ofta och skillnaden mot sotning (sökord "brandskyddskontroll", "brandskyddskontroll skorsten/eldstad/braskamin"; Search Console dec 2026: plats 3–6 utan egen sida. Länka från `/fakta/sotning`, `braskamin-som-reservvarme` och `ved-for-en-vecka`) → `brandskyddskontroll`
 - [x] Stänga ner sommarstugan inför vintern: vatten, el, mat och brandsäkerhet (sökord "stänga ner sommarstugan"; Search Console dec 2026: plats 7 utan egen sida. Länka från `beredskap-i-fritidshuset`) → `stanga-sommarstugan`
-- [ ] Matförråd vid kris – vad ska finnas i skafferiet? (sökord "matförråd kris", Livsmedelsverkets lista)
+- [x] Matförråd vid kris – vad ska finnas i skafferiet? (sökord "matförråd kris", Livsmedelsverkets lista) → `matforrad-vid-kris`
 - [ ] Är det 72 timmar eller en vecka som gäller? (MCF tar upp frågan i sina vanliga frågor)
 - [ ] Beredskapslista – det viktigaste på en sida att skriva ut (sökord "beredskapslista")
 - [ ] Långvarigt strömavbrott – vad gör man timme för timme? (sökord "strömavbrott vad göra")
@@ -144,7 +144,7 @@ hoppas avsnittet över. Kontrollera årets datum och tema på mcf.se innan du sk
 - [x] Evakuering → `/fakta/evakuering`
 - [x] Inverterelverk → `/fakta/inverterelverk`
 - [x] Lumen → `/fakta/lumen`
-- [ ] Komforttemperatur (sovsäck)
+- [x] Komforttemperatur (sovsäck) → `/fakta/komforttemperatur`
 - [x] Frivilliga försvarsorganisationer → `/fakta/frivilliga-forsvarsorganisationer`
 - [x] Sotning → `/fakta/sotning`
 

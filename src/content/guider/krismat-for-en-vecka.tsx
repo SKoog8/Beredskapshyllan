@@ -69,6 +69,8 @@ export default function Content() {
       <p>
         Vill du ha färdiga förslag? Se <Link href="/guider/krismat-utan-tillagning">30 sorters krismat som inte behöver
         tillagas</Link> och en <Link href="/guider/krismeny-for-en-vecka">krismeny för en vecka med inköpslista</Link>.
+        Livsmedelsverkets mängder per vara finns i guiden om{" "}
+        <Link href="/guider/matforrad-vid-kris">matförråd vid kris</Link>.
         I <Link href="/kalkylator">kalkylatorn</Link> räknar du ut hur mycket ditt hushåll behöver.
       </p>
 

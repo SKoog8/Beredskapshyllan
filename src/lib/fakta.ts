@@ -58,7 +58,7 @@ export const TERMS: Term[] = [
       "Fördelen är att maten alltid är färsk, att du bara köper sådant familjen faktiskt äter och att förrådet inte kostar mer än vanlig mat.",
     ],
     topic: "mat",
-    guides: ["krismat-for-en-vecka", "hemberedskap-pa-budget"],
+    guides: ["krismat-for-en-vecka", "hemberedskap-pa-budget", "matforrad-vid-kris"],
     related: ["krismat", "hemberedskap"],
   },
   {
@@ -71,7 +71,7 @@ export const TERMS: Term[] = [
       "Räkna med ungefär 2 000–2 500 kilokalorier per vuxen och dygn. Undvik att bara lita på pasta och ris – de kräver både mycket vatten och lång koktid.",
     ],
     topic: "mat",
-    guides: ["krismat-for-en-vecka", "krismat-utan-tillagning", "krismeny-for-en-vecka"],
+    guides: ["krismat-for-en-vecka", "krismat-utan-tillagning", "krismeny-for-en-vecka", "matforrad-vid-kris"],
     related: ["rullande-lager", "stormkok", "frystorkad-mat"],
   },
   {
@@ -799,6 +799,20 @@ export const TERMS: Term[] = [
     guides: ["utrymning-och-evakuering", "krisvaska-packlista"],
     related: ["utrymning", "krisvaska"],
     source: { name: "Myndigheten för civilt försvar", url: "https://www.mcf.se/sv/amnesomraden/beredskap-for-kris-och-krig/befolkningsskydd/utrymning/om-utrymning-under-hojd-beredskap/" },
+  },
+  {
+    slug: "komforttemperatur",
+    term: "Komforttemperatur (sovsäck)",
+    short: "Den lägsta temperatur där en person kan sova avslappnat i sovsäcken och få en god natts sömn.",
+    description: "Komforttemperatur är den lägsta temperatur där man kan sova avslappnat i en sovsäck. Läs om skillnaden mot gränstemperatur och extremtemperatur.",
+    body: [
+      "Många sovsäckar temperaturmärks enligt standarden EN ISO 23537. Sovsäcken provas med en termisk provdocka på ett liggunderlag, och resultatet blir flera värden. Komforttemperaturen är det värde du ska utgå från när du väljer sovsäck till hemberedskapen.",
+      "Gränstemperaturen (limit) är den lägsta temperatur där en person som ligger hopkrupen och kämpar mot kylan ändå kan sova natten igenom. Extremvärdet gäller bara nödlägen och innebär risk för köldskador, så välj aldrig sovsäck efter det. Kontrollera vilket värde som står på sovsäcken, för vissa tillverkare använder gränstemperaturen i produktnamnet.",
+    ],
+    topic: "varme",
+    guides: ["valj-sovsack-for-beredskap", "hall-varmen-vid-stromavbrott"],
+    related: ["raddningsfilt"],
+    source: { name: "Rab: Sleeping bag temperature ratings explained", url: "https://rab.equipment/eu/rab-lab/sleeping-bag-temperature-ratings-explained" },
   },
 ];
 
