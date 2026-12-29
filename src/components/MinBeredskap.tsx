@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { AMNEN, START, analysera, attGora, omdome, poang, type Behov, type Bostad, type Forrad, type Hushall, type Svar } from "@/lib/min-beredskap";
+import AdNotice from "@/components/AdNotice";
 import { PRODUCTS, buyLink } from "@/lib/products";
 
 const KEY = "beredskapshyllan-min-beredskap";
@@ -13,7 +14,7 @@ function Stepper({ label, hint, value, onChange, min = 0, max = 99, step = 1, un
   label: string; hint?: string; value: number; onChange: (n: number) => void; min?: number; max?: number; step?: number; unit?: string;
 }) {
   return (
-    <div className="flex items-center justify-between gap-4 py-3">
+    <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3">
       <div>
         <p className="font-semibold text-ink">{label}</p>
         {hint && <p className="text-sm text-ink/60">{hint}</p>}
@@ -94,7 +95,7 @@ function Forslag({ b }: { b: Behov }) {
   const p = b.produkt ? PRODUCTS.find((x) => x.id === b.produkt) : undefined;
   const link = p ? buyLink(p) : undefined;
   return (
-    <li className="rounded-2xl bg-canvas p-4 sm:p-5">
+    <li className="rounded-2xl bg-canvas p-4 sm:p-5 break-words hyphens-auto">
       <div className="flex flex-wrap items-center gap-2">
         <span className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${STATUS_STIL[b.status]}`}>{STATUS_TEXT[b.status]}</span>
         <span className="text-xs font-bold uppercase tracking-wider text-ink/50">{PRIO_TEXT[b.prioritet]}</span>
@@ -108,9 +109,12 @@ function Forslag({ b }: { b: Behov }) {
       <div className="no-print mt-2.5 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold">
         {b.href && <Link href={b.href} className="text-olive underline underline-offset-2">Läs guiden</Link>}
         {p && link && (
-          <a href={link.url} target="_blank" rel={link.sponsored ? "sponsored nofollow noopener" : "nofollow noopener"} className="text-olive underline underline-offset-2">
-            {p.name}: {link.label.toLowerCase()}
-          </a>
+          <span>
+            <a href={link.url} target="_blank" rel={link.sponsored ? "sponsored nofollow noopener" : "nofollow noopener"} className="text-olive underline underline-offset-2">
+              {p.name}: {link.label.replace("Se", "se")}
+            </a>
+            {link.sponsored && <span className="font-normal text-ink/70"> (annonslänk)</span>}
+          </span>
         )}
       </div>
     </li>
@@ -147,7 +151,7 @@ export default function MinBeredskap() {
 
   return (
     <div className="grid items-start gap-6 lg:grid-cols-[1fr_1.05fr]">
-      <form className="grid gap-5" onSubmit={(e) => e.preventDefault()}>
+      <form className="grid grid-cols-1 gap-5" onSubmit={(e) => e.preventDefault()}>
         <Section nr={1} title="Ert hushåll">
           <Stepper label="Vuxna" hint="från 13 år" value={h.vuxna} onChange={setH("vuxna")} min={1} max={12} />
           <Stepper label="Barn" hint="3–12 år" value={h.barn} onChange={setH("barn")} max={12} />
@@ -247,8 +251,9 @@ export default function MinBeredskap() {
           <h2 className="text-xl font-extrabold text-ink">
             {todo.length ? `Komplettera med (${todo.length})` : "Ni har allt på listan"}
           </h2>
+          {todo.some((b) => b.produkt) && <AdNotice className="mt-2" />}
           {todo.length ? (
-            <ol className="mt-4 grid gap-3">
+            <ol className="mt-4 grid grid-cols-1 gap-3">
               {todo.map((b) => <Forslag key={b.id} b={b} />)}
             </ol>
           ) : (

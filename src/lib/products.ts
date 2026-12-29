@@ -36,6 +36,6 @@ function withAmazonTag(url: string): string {
 /** Var produkten köps: en egen butik i första hand, annars Amazon. */
 export function buyLink(p: Product): { url: string; label: string; sponsored: boolean } {
   if (p.shop) return { url: p.shop.url, label: `Se hos ${p.shop.name}`, sponsored: p.shop.sponsored ?? false };
-  if (p.amazon) return { url: withAmazonTag(p.amazon), label: "Se utbud och priser", sponsored: Boolean(amazonTag) };
+  if (p.amazon) return { url: withAmazonTag(p.amazon), label: "Se utbud hos Amazon", sponsored: Boolean(amazonTag) };
   throw new Error(`Produkten ${p.id} saknar länk`);
 }

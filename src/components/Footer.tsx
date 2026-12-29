@@ -81,7 +81,7 @@ export default function Footer() {
         <div className="border-t border-white/10 mt-6 pt-6 text-sm text-white/50 leading-relaxed">
           © {new Date().getFullYear()} Beredskapshyllan. Råden bygger på rekommendationer från Myndigheten för civilt
           försvar, Riksbanken och andra myndigheter – följ alltid myndigheternas besked i en verklig kris. Vissa länkar
-          till butiker är affiliatelänkar; köper du något via dem kan vi få en liten ersättning utan att det kostar dig
+          till butiker är annonslänkar (affiliatelänkar); köper du något via dem kan vi få en liten ersättning utan att det kostar dig
           något extra.
           {amazonTag && " Som Amazon-partner tjänar Beredskapshyllan pengar på kvalificerande köp."}{" "}
           <Link href="/om#finansiering" className="underline hover:text-white">

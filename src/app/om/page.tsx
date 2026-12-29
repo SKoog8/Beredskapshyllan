@@ -28,9 +28,9 @@ export default function AboutPage() {
       </p>
       <h2 id="finansiering">Så finansieras sajten</h2>
       <p>
-        Sajten är gratis att läsa. Vissa länkar till butiker är affiliatelänkar: köper du något via dem kan vi få en
-        liten provision, utan att det kostar dig något extra. Länkarna är märkta så att sökmotorer förstår att de är
-        sponsrade. Vi rekommenderar bara sådant vi själva skulle ha hemma, och vi skriver alltid om det är vanlig mat
+        Sajten är gratis att läsa. Vissa länkar till butiker är annonslänkar, så kallade affiliatelänkar: köper du något via dem kan vi få en
+        liten provision, utan att det kostar dig något extra. Länkarna är märkta med ”Annonslänk”, även för
+        sökmotorer. Vi rekommenderar bara sådant vi själva skulle ha hemma, och vi skriver alltid om det är vanlig mat
         eller saker du redan har som räcker.
       </p>
       <p>Som Amazon-partner tjänar Beredskapshyllan pengar på kvalificerande köp.</p>

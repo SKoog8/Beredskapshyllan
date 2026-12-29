@@ -1,3 +1,4 @@
+import AdNotice from "@/components/AdNotice";
 import { buyLink, product as findProduct, type Product } from "@/lib/products";
 
 export default function ProductCard({ product }: { product: Product }) {
@@ -24,6 +25,7 @@ export default function ProductCard({ product }: { product: Product }) {
         {buy.label}
         <span aria-hidden="true">→</span>
       </a>
+      {buy.sponsored && <p className="mt-2 text-sm text-ink/70">Annonslänk</p>}
     </div>
   );
 }
@@ -32,15 +34,12 @@ export default function ProductCard({ product }: { product: Product }) {
 export function Products({ ids }: { ids: string[] }) {
   return (
     <div className="not-prose my-8">
+      <AdNotice className="mb-3" />
       <div className="grid gap-4 sm:grid-cols-2">
         {ids.map((id) => (
           <ProductCard key={id} product={findProduct(id)} />
         ))}
       </div>
-      <p className="mt-3 text-sm text-ink/60">
-        Länkarna till butiker kan vara affiliatelänkar. Köper du via dem kan vi få en liten ersättning, utan att priset
-        påverkas.
-      </p>
     </div>
   );
 }

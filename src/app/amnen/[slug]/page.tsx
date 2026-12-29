@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Shell from "@/components/Shell";
 import GuideCard from "@/components/GuideCard";
+import AdNotice from "@/components/AdNotice";
 import ProductCard from "@/components/ProductCard";
 import TopicIcon from "@/components/TopicIcon";
 import JsonLd from "@/components/JsonLd";
@@ -80,7 +81,8 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
       {products.length > 0 && (
         <section className="mt-14">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-ink mb-2">Bra att ha hemma</h2>
-          <p className="text-ink/65 mb-5">Det här ska du titta efter. Länkarna kan vara affiliatelänkar.</p>
+          <p className="text-ink/65 mb-2">Det här ska du titta efter.</p>
+          <AdNotice className="mb-5" />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {products.map((p) => (
               <ProductCard key={p.id} product={p} />

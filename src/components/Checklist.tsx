@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import AdNotice from "@/components/AdNotice";
 import { CHECKLIST } from "@/lib/checklista";
 
 const KEY = "beredskapshyllan-checklista";
@@ -53,10 +54,8 @@ export default function Checklist({ shopLinks }: { shopLinks: Record<string, Sho
         </div>
       </div>
 
-      <p className="no-print mt-4 text-sm text-ink/60">
-        Länkarna efter ”Se utbud” går till Amazon och är affiliatelänkar. Köper du via dem kan vi få en liten ersättning,
-        utan att priset påverkas. Använd i första hand det ni redan har hemma.
-      </p>
+      <AdNotice className="mt-4" />
+      <p className="no-print mt-1 text-sm text-ink/70">Använd i första hand det ni redan har hemma.</p>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-2">
         {CHECKLIST.map((group) => (
@@ -87,7 +86,7 @@ export default function Checklist({ shopLinks }: { shopLinks: Record<string, Sho
                   </label>
                   {!done[item.id] && shopLinks[item.id] && (
                     <p className="no-print ml-8 mt-0.5 text-sm text-ink/60">
-                      Se utbud:{" "}
+                      Annonslänk, Amazon:{" "}
                       {shopLinks[item.id].map((l, i) => (
                         <span key={l.url}>
                           {i > 0 && ", "}
