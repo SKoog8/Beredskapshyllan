@@ -1019,6 +1019,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-28",
     minutes: 4,
   },
+  {
+    slug: "72-timmar-eller-en-vecka",
+    title: "72 timmar eller en vecka: hur lång hemberedskap gäller?",
+    seoTitle: "72 timmar eller en vecka – vad gäller?",
+    description:
+      "I Sverige är rådet att klara sig i minst en vecka, inte 72 timmar. Så hänger siffrorna ihop, och så bygger du ut beredskapen från tre dygn till sju.",
+    topic: "grunderna",
+    published: "2026-12-29",
+    updated: "2026-12-29",
+    minutes: 4,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

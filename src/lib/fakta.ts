@@ -31,7 +31,7 @@ export const TERMS: Term[] = [
       "Myndigheten för civilt försvar rekommenderar att alla har hemberedskap. Ju fler som klarar sig själva, desto mer kan samhällets resurser läggas på dem som behöver hjälp mest.",
     ],
     topic: "grunderna",
-    guides: ["krisplan-for-familjen", "hemberedskap-for-en-vecka", "hemberedskap-pa-budget", "prepping-for-nyborjare", "grannsamarbete-i-kris", "krislada"],
+    guides: ["krisplan-for-familjen", "hemberedskap-for-en-vecka", "hemberedskap-pa-budget", "prepping-for-nyborjare", "grannsamarbete-i-kris", "krislada", "72-timmar-eller-en-vecka"],
     related: ["rullande-lager", "myndigheten-for-civilt-forsvar", "totalforsvar"],
     source: { name: "Myndigheten för civilt försvar", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/" },
   },

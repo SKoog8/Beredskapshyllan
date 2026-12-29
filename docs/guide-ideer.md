@@ -93,7 +93,7 @@ hoppas avsnittet över. Kontrollera årets datum och tema på mcf.se innan du sk
 - [x] Brandskyddskontroll av skorsten, eldstad och braskamin: vad kontrolleras, hur ofta och skillnaden mot sotning (sökord "brandskyddskontroll", "brandskyddskontroll skorsten/eldstad/braskamin"; Search Console dec 2026: plats 3–6 utan egen sida. Länka från `/fakta/sotning`, `braskamin-som-reservvarme` och `ved-for-en-vecka`) → `brandskyddskontroll`
 - [x] Stänga ner sommarstugan inför vintern: vatten, el, mat och brandsäkerhet (sökord "stänga ner sommarstugan"; Search Console dec 2026: plats 7 utan egen sida. Länka från `beredskap-i-fritidshuset`) → `stanga-sommarstugan`
 - [x] Matförråd vid kris – vad ska finnas i skafferiet? (sökord "matförråd kris", Livsmedelsverkets lista) → `matforrad-vid-kris`
-- [ ] Är det 72 timmar eller en vecka som gäller? (MCF tar upp frågan i sina vanliga frågor)
+- [x] Är det 72 timmar eller en vecka som gäller? (MCF tar upp frågan i sina vanliga frågor) → `72-timmar-eller-en-vecka`
 - [ ] Beredskapslista – det viktigaste på en sida att skriva ut (sökord "beredskapslista")
 - [ ] Långvarigt strömavbrott – vad gör man timme för timme? (sökord "strömavbrott vad göra")
 - [x] Ved: hur mycket behövs för en vecka och hur du förvarar den → `ved-for-en-vecka`

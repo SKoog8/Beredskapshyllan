@@ -1,6 +1,7 @@
 // Genereras av scripts/gen-content-index.mjs – ändra inte för hand.
 import type { ComponentType } from "react";
 import type { Source } from "@/components/ArticlePage";
+import * as g_72_timmar_eller_en_vecka from "./72-timmar-eller-en-vecka";
 import * as g_ai_bedragerier_klonad_rost from "./ai-bedragerier-klonad-rost";
 import * as g_ai_hotet_och_hemberedskap from "./ai-hotet-och-hemberedskap";
 import * as g_avbrottsersattning_vid_stromavbrott from "./avbrottsersattning-vid-stromavbrott";
@@ -99,6 +100,7 @@ interface GuideContent {
 }
 
 export const CONTENT: Record<string, GuideContent> = {
+  "72-timmar-eller-en-vecka": g_72_timmar_eller_en_vecka,
   "ai-bedragerier-klonad-rost": g_ai_bedragerier_klonad_rost,
   "ai-hotet-och-hemberedskap": g_ai_hotet_och_hemberedskap,
   "avbrottsersattning-vid-stromavbrott": g_avbrottsersattning_vid_stromavbrott,
