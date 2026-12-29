@@ -49,7 +49,7 @@ export default function Content() {
         ett vindtätt lager. Mössa, raggsockor och tofflor gör stor skillnad. Rör på dig regelbundet och ät och drick
         ordentligt – kroppen behöver energi för att hålla värmen.
       </p>
-      <Products ids={["sovsack"]} />
+      <Products ids={["sovsack", "liggunderlag"]} />
 
       <h2>Värmekällor utan el – och riskerna</h2>
       <h3>Braskamin, kakelugn och vedspis</h3>

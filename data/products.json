@@ -221,6 +221,149 @@
         "Planera inkoppling med behörig elinstallatör"
       ],
       "amazon": "https://www.amazon.se/s?k=inverterelverk"
+    },
+    {
+      "id": "brandvarnare",
+      "name": "Brandvarnare",
+      "topic": "grunderna",
+      "summary": "Det viktigaste brandskyddet hemma. Ha minst en på varje våningsplan och testa dem regelbundet.",
+      "lookFor": [
+        "CE-märkt och testad enligt SS-EN 14604",
+        "Utbytbart batteri, eller inbyggt som håller länge",
+        "Testknapp som är lätt att nå",
+        "Seriekopplade om bostaden är stor"
+      ],
+      "amazon": "https://www.amazon.se/s?k=brandvarnare+EN14604"
+    },
+    {
+      "id": "brandfilt",
+      "name": "Brandfilt 120 × 180 cm",
+      "topic": "grunderna",
+      "summary": "Kväver små bränder i köket och eld i kläder. Myndigheten för civilt försvar rekommenderar minst 120 × 180 centimeter, och många som säljs är mindre.",
+      "lookFor": [
+        "Minst 120 × 180 cm – kontrollera måtten",
+        "Märkt med SS-EN 1869",
+        "Går att hänga upp i eller nära köket",
+        "Snabb att dra ut ur förpackningen"
+      ],
+      "amazon": "https://www.amazon.se/s?k=brandfilt+120x180"
+    },
+    {
+      "id": "brandslackare",
+      "name": "Pulversläckare 6 kg",
+      "topic": "grunderna",
+      "summary": "Den storlek som Myndigheten för civilt försvar rekommenderar hemma. Ställ den nära ytterdörren.",
+      "lookFor": [
+        "6 kg pulver",
+        "Märkt med SS-EN 3-7",
+        "Minst effektivitetsklass 43A 233B C",
+        "Tryckmätare som är lätt att läsa av"
+      ],
+      "amazon": "https://www.amazon.se/s?k=brandsl%C3%A4ckare+6+kg+pulver"
+    },
+    {
+      "id": "led-lykta",
+      "name": "LED-lykta med batteri",
+      "topic": "el-och-ljus",
+      "summary": "Lyser upp hela rummet där ni samlas, utan öppen låga. Ett bra komplement till pannlampan.",
+      "lookFor": [
+        "Vanliga batterier eller laddning via USB",
+        "Lågt ljusläge med lång brinntid",
+        "Krok eller handtag",
+        "Står stadigt på bordet"
+      ],
+      "amazon": "https://www.amazon.se/s?k=led+lykta+camping+batteri"
+    },
+    {
+      "id": "laddbara-batterier",
+      "name": "Laddbara AA-batterier med laddare",
+      "topic": "el-och-ljus",
+      "summary": "Bra till vardagens prylar. Ha även engångsbatterier i förrådet, för laddbara laddar ur sig med tiden.",
+      "lookFor": [
+        "NiMH med låg självurladdning",
+        "Rätt storlek till dina prylar (AA eller AAA)",
+        "Laddare med USB går att driva från en powerbank",
+        "Laddaren ska passa batteritypen"
+      ],
+      "amazon": "https://www.amazon.se/s?k=laddningsbara+aa+batterier+laddare"
+    },
+    {
+      "id": "isdubbar",
+      "name": "Isdubbar med visselpipa",
+      "topic": "grunderna",
+      "summary": "Hjälper dig att dra dig upp om isen brister. Bär dem högt runt halsen, utanpå kläderna, så fort du går ut på isen.",
+      "lookFor": [
+        "Visselpipa av plast utan kula",
+        "Skydd över spetsarna",
+        "Går att lossa med handskarna på",
+        "Handtag som flyter"
+      ],
+      "amazon": "https://www.amazon.se/s?k=isdubbar+visselpipa"
+    },
+    {
+      "id": "liggunderlag",
+      "name": "Liggunderlag",
+      "topic": "varme",
+      "summary": "Kalla golv drar mycket värme. Ett underlag är lika viktigt som sovsäcken när huset är kallt.",
+      "lookFor": [
+        "R-värde: högre siffra isolerar bättre",
+        "Skumplast är tåligt och kan inte punktera",
+        "Uppblåsbart är bekvämare men kan läcka",
+        "Ett per person"
+      ],
+      "amazon": "https://www.amazon.se/s?k=liggunderlag"
+    },
+    {
+      "id": "konservoppnare",
+      "name": "Manuell konservöppnare",
+      "topic": "mat",
+      "summary": "Liten och billig, men utan den kan konserverna vara svåra att öppna när strömmen är borta.",
+      "lookFor": [
+        "Helt manuell",
+        "Rostfritt stål",
+        "Bra grepp, även för svaga händer",
+        "Lägg den i krislådan"
+      ],
+      "amazon": "https://www.amazon.se/s?k=konserv%C3%B6ppnare+manuell"
+    },
+    {
+      "id": "vattenlarm",
+      "name": "Vattenlarm med batteri",
+      "topic": "vatten",
+      "summary": "Piper när golvet blir blött. Lägg ett i källaren, vid varmvattenberedaren eller under diskbänken.",
+      "lookFor": [
+        "Batteridrivet, så att det fungerar vid strömavbrott",
+        "Högt larm som hörs i bostaden",
+        "Smarta modeller kan behöva hubb, wifi och el",
+        "Testa det regelbundet"
+      ],
+      "amazon": "https://www.amazon.se/s?k=vattenlarm"
+    },
+    {
+      "id": "starthjalp",
+      "name": "Starthjälp till bilen (startbooster)",
+      "topic": "el-och-ljus",
+      "summary": "Startar bilen när batteriet är urladdat, utan att en annan bil behövs. Ladda den regelbundet, annars är den tom när du behöver den.",
+      "lookFor": [
+        "Räcker för din motor – bensin eller diesel och storlek",
+        "12 V, som i vanliga personbilar",
+        "Skydd mot felkoppling",
+        "Tål kyla enligt tillverkaren"
+      ],
+      "amazon": "https://www.amazon.se/s?k=starthj%C3%A4lp+bil"
+    },
+    {
+      "id": "dokumentvaska",
+      "name": "Brandsäker dokumentväska",
+      "topic": "grunderna",
+      "summary": "Håller viktiga papper samlade och skyddar mot fukt. Skyddet mot brand varierar mycket, så se den inte som ett brandsäkert skåp.",
+      "lookFor": [
+        "Rymmer A4 utan att vika",
+        "Angiven brandtest – inte bara ordet brandsäker",
+        "Vattentät förslutning",
+        "Lätt att ta med vid utrymning"
+      ],
+      "amazon": "https://www.amazon.se/s?k=dokumentv%C3%A4ska+brands%C3%A4ker+vattent%C3%A4t"
     }
   ]
 }

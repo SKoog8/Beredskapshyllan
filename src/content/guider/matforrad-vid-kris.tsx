@@ -96,7 +96,7 @@ export default function Content() {
           kol ger <Link href="/fakta/kolmonoxid">kolmonoxid</Link>, som varken syns eller luktar.
         </p>
       </Callout>
-      <Products ids={["stormkok", "vattendunk"]} />
+      <Products ids={["stormkok", "vattendunk", "konservoppnare"]} />
 
       <h2>Hur bygger du upp matförrådet steg för steg?</h2>
       <p>Handla lite extra när du ändå är i butiken, i stället för att köpa allt på en gång.</p>

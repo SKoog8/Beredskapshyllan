@@ -59,7 +59,7 @@ export default function Content() {
           isoleringen sin förmåga. Använd den gärna på campingturen – då vet du att den räcker.
         </p>
       </Callout>
-      <Products ids={["sovsack"]} />
+      <Products ids={["sovsack", "liggunderlag"]} />
 
       <p>
         Läs mer om att hålla värmen i guiden{" "}

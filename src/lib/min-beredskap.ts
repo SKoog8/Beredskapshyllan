@@ -173,6 +173,7 @@ export function analysera({ hushall: h, forrad: f }: Svar): Behov[] {
     prioritet: 3,
     rad: "Lätt att glömma – och konserverna är värdelösa utan.",
     href: "/guider/krismat-utan-tillagning",
+    produkt: "konservoppnare",
   });
 
   // Värme
@@ -226,6 +227,7 @@ export function analysera({ hushall: h, forrad: f }: Svar): Behov[] {
     status: ja(f.brandvarnare),
     prioritet: 1,
     rad: "Levande ljus och eld ökar brandrisken vid strömavbrott. Testa brandvarnarna.",
+    produkt: "brandvarnare",
   });
 
   // Kommunikation

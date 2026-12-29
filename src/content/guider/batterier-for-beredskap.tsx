@@ -98,6 +98,7 @@ export default function Content() {
         blir onormalt varmt. Läs mer om laddning och reservkraft i guiden om{" "}
         <Link href="/guider/stromavbrott-ljus-och-laddning">ljus och laddning vid strömavbrott</Link>.
       </p>
+      <Products ids={["laddbara-batterier"]} />
 
       <h2>Hur många batterier behöver du?</h2>
       <p>

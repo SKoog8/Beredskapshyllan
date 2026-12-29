@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Krisinformation.se: Översvämning", url: "https://www.krisinformation.se/din-beredskap/rad-vid-kriser/extremvader-och-naturolyckor/oversvamning/" },
@@ -48,8 +49,10 @@ export default function Content() {
       <p>
         När avloppsnätet blir överfullt kan vatten tryckas upp genom golvbrunnar och toaletter i källaren. Därför hjälper
         det inte alltid att täta fönster och dörrar. Förvara värdefulla och känsliga saker någon annanstans, eller minst
-        50 centimeter över golvet. Det gäller även krislådan – ställ inte hela matförrådet på källargolvet.
+        50 centimeter över golvet. Det gäller även krislådan – ställ inte hela matförrådet på källargolvet. Ett
+        vattenlarm på golvet kan ge dig en tidig varning, om någon är hemma och hör det.
       </p>
+      <Products ids={["vattenlarm"]} />
 
       <h2>Under: när vattnet är på väg</h2>
       <ol>

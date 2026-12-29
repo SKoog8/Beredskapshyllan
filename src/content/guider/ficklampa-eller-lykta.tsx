@@ -101,6 +101,7 @@ export default function Content() {
         Ljusstyrka anges i lumen, som är ett mått på hur mycket ljus lampan sänder ut totalt. Fler lumen betyder mer ljus,
         men för en lykta i ett mörkt rum är det sällan maxläget du behöver.
       </p>
+      <Products ids={["led-lykta"]} />
 
       <h2>Fotogen- och oljelampor: reserv, inte huvudljus</h2>
       <p>

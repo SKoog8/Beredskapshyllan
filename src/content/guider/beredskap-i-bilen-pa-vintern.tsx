@@ -24,11 +24,11 @@ export default function Content() {
         <li>Ficklampa eller pannlampa med extra batterier</li>
         <li>Laddkabel och en laddad powerbank</li>
         <li>Snöborste, isskrapa och en snöskyffel</li>
-        <li>Startkablar och dragkrok-lina</li>
+        <li>Startkablar eller en laddad startbooster, och en bogserlina</li>
         <li>Varningstriangel och reflexväst</li>
         <li>Spolarvätska för minusgrader</li>
       </ul>
-      <Products ids={["powerbank", "sovsack"]} />
+      <Products ids={["powerbank", "sovsack", "starthjalp"]} />
 
       <h2>Håll tanken halvfull</h2>
       <p>
@@ -48,7 +48,7 @@ export default function Content() {
       </ol>
       <Callout title="Kolmonoxid i bilen" tone="brick">
         <p>
-          En igensnöad avgasrör är farligt. Kontrollera det regelbundet om du står still med motorn igång, och läs mer om{" "}
+          Ett igensnöat avgasrör är farligt. Kontrollera det regelbundet om du står still med motorn igång, och läs mer om{" "}
           <Link href="/fakta/kolmonoxid">kolmonoxid</Link>.
         </p>
       </Callout>

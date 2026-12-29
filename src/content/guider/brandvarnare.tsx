@@ -81,6 +81,7 @@ export default function Content() {
         kan få hjälpmedel med blinkande ljus eller vibration – kontakta vårdcentralen, eftersom reglerna skiljer sig
         mellan regionerna.
       </p>
+      <Products ids={["brandvarnare"]} />
 
       <h2>Vem ansvarar för brandvarnaren?</h2>
       <p>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Mat", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/mat/" },
@@ -68,6 +69,7 @@ export default function Content() {
           konserver samma dag om du inte har kyl.
         </p>
       </Callout>
+      <Products ids={["konservoppnare"]} />
 
       <h2>Hur sätter man ihop måltider?</h2>
       <p>

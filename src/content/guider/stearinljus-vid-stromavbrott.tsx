@@ -63,7 +63,7 @@ export default function Content() {
         <Link href="/guider/valj-pannlampa">välja pannlampa</Link> och om{" "}
         <Link href="/guider/batterier-for-beredskap">vilka batterier som passar i förrådet</Link>.
       </p>
-      <Products ids={["pannlampa"]} />
+      <Products ids={["pannlampa", "led-lykta"]} />
 
       <h2>Hur många ljus behöver man hemma?</h2>
       <p>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Grunder i hemberedskap", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/grunder-i-hemberedskap/" },
@@ -115,6 +116,7 @@ export default function Content() {
         telefonlistan och läkemedelslistan där också. Vill du ha kopior digitalt är det bra som komplement, men
         räkna inte med att du kommer åt dem om nätet eller strömmen inte fungerar.
       </p>
+      <Products ids={["dokumentvaska"]} />
 
       <h2>Gå igenom pärmen regelbundet</h2>
       <p>

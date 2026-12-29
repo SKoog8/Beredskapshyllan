@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Issäkerhetsrådet: Isvett", url: "https://www.issakerhet.se/isvett/" },
@@ -47,6 +48,7 @@ export default function Content() {
         Öva med isdubbarna innan du behöver dem: lossa dem med handskarna på, lägg dig ner och dra dig fram. Isdubbarna
         hugger du snett bakåt i isen, en i taget.
       </p>
+      <Products ids={["isdubbar"]} />
 
       <h2>Här är isen ofta svag</h2>
       <p>

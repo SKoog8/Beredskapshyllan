@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Brandsläckare i hemmet", url: "https://www.mcf.se/sv/rad-till-privatpersoner/brandsakerhet/brandsakerhet-i-hemmet/brandskyddsutrustning-i-hemmet/brandslackare-i-hemmet/" },
@@ -30,6 +31,7 @@ export default function Content() {
         <li>Den bör minst ha effektivitetsklassen 43A 233B C. Högre siffror betyder högre effektivitet.</li>
         <li>Färgen spelar ingen roll för hemmabruk, så länge släckaren uppfyller kraven.</li>
       </ul>
+      <Products ids={["brandslackare"]} />
 
       <h2>Var ska brandsläckaren stå?</h2>
       <p>
@@ -71,6 +73,8 @@ export default function Content() {
         filten täcker med god marginal. Brinner det i någons kläder: få personen att lägga sig ned på mage, och kväv
         elden med filten. Börja vid huvudet och fortsätt nedåt.
       </p>
+
+      <Products ids={["brandfilt"]} />
 
       <Callout title="Rädda – Varna – Larma – Släck" tone="brick">
         <p>
