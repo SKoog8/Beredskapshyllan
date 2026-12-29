@@ -1,10 +1,11 @@
 import Link from "next/link";
 import Shell from "@/components/Shell";
 import PageIntro from "@/components/PageIntro";
-import Checklist from "@/components/Checklist";
+import Checklist, { type ShopLink } from "@/components/Checklist";
 import JsonLd from "@/components/JsonLd";
 import Faq from "@/components/Faq";
 import { CHECKLIST } from "@/lib/checklista";
+import { buyLink, product } from "@/lib/products";
 import { SITE_URL } from "@/lib/site";
 import { pageMeta } from "@/lib/meta";
 
@@ -14,6 +15,19 @@ export const metadata = pageMeta({
     "Checklista för hemberedskap enligt myndigheternas råd: vatten, mat, värme, radio, ljus, kontanter, mediciner och hygien. Bocka av och skriv ut listan.",
   path: "/checklista",
 });
+
+// Länkarna tas fram här, så att hela produktlistan inte behöver laddas i webbläsaren.
+const SHOP_LINKS: Record<string, ShopLink[]> = Object.fromEntries(
+  CHECKLIST.flatMap((g) => g.items)
+    .filter((item) => item.products)
+    .map((item) => [
+      item.id,
+      item.products!.map(({ id, label }) => {
+        const { url, sponsored } = buyLink(product(id));
+        return { label, url, sponsored };
+      }),
+    ])
+);
 
 export default function ChecklistPage() {
   return (
@@ -29,7 +43,7 @@ export default function ChecklistPage() {
         </p>
       </PageIntro>
       <div className="mt-6">
-        <Checklist />
+        <Checklist shopLinks={SHOP_LINKS} />
       </div>
       <div className="no-print article mt-16 max-w-3xl">
         <h2>Vad ska man ha hemma vid en kris?</h2>
