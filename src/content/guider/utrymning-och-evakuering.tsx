@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Om du behöver utrymma", url: "https://www.mcf.se/sv/rad-till-privatpersoner/skyddsrum-utrymning-och-varningssystem/om-du-behover-utrymma-eller-evakuera/" },
@@ -93,6 +94,7 @@ export default function Content() {
           hjälp den som inte kan packa själv.
         </p>
       </Callout>
+      <Products ids={["ryggsack", "dokumentvaska", "kompass", "batteriradio"]} />
 
       <h2>Följ myndigheternas instruktioner</h2>
       <p>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Skyddsrum", url: "https://www.mcf.se/sv/rad-till-privatpersoner/skyddsrum-utrymning-och-varningssystem/bra-att-veta-om-skyddsrum/" },
@@ -62,6 +63,7 @@ export default function Content() {
         <Link href="/guider/krisvaska-packlista">Krisväskan</Link> innehåller det mesta. Husdjur får i regel inte följa
         med in i skyddsrum, så planera för dem i förväg.
       </p>
+      <Products ids={["ficklampa", "batteriradio"]} />
 
       <Faq
         items={[

@@ -91,6 +91,7 @@ export default function Content() {
       <p>
         Se <Link href="/guider/krismeny-for-en-vecka">krismenyn för en vecka</Link> för maträtter som passar.
       </p>
+      <Products ids={["termos"]} />
 
       <Faq
         items={[

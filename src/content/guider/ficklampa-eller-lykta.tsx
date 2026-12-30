@@ -72,6 +72,7 @@ export default function Content() {
         gemensamt <Link href="/guider/batterier-for-beredskap">batteriförråd</Link> till allt. Kontrollera ficklamporna
         när du ändå går igenom krisförrådet.
       </p>
+      <Products ids={["ficklampa"]} />
 
       <h2>Pannlampan: händerna fria</h2>
       <p>

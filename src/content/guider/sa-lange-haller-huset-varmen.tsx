@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Energimyndigheten: Så snabbt blir ditt hus kallt", url: "https://www.energimyndigheten.se/energiberedskap/hushall/elavbrott/hall-varmen-i-din-bostad/sa-snabbt-blir-ditt-hus-kallt/" },
@@ -113,6 +114,7 @@ export default function Content() {
           ska vara släckta när ni sover.
         </p>
       </Callout>
+      <Products ids={["inomhustermometer", "tatningslist"]} />
 
       <h2>När fryser vattenrören?</h2>
       <p>

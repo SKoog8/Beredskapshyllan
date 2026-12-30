@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "1177: Influensa", url: "https://www.1177.se/sjukdomar--besvar/infektioner/forkylning-och-influensa/influensa/" },
@@ -80,6 +81,7 @@ export default function Content() {
         <Link href="/guider/krismat-for-en-vecka">krismat för en vecka</Link>. Viktiga nummer hittar du i{" "}
         <Link href="/guider/viktiga-telefonnummer">viktiga telefonnummer i kris</Link>.
       </p>
+      <Products ids={["febertermometer"]} />
 
       <Faq
         items={[

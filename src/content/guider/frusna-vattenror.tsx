@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "NSVA: Skydda vattenmätaren mot frost", url: "https://nsva.se/mitt-vatten/vattenmatare/skydda-vattenmataren-mot-frost/" },
@@ -45,6 +46,7 @@ export default function Content() {
         VA-bolaget äger vattenmätaren, men fastighetsägaren ansvarar för ledningarna på tomten och för att skydda mätaren
         mot frost. Fryser mätaren sönder brukar du få betala för en ny enligt kommunens VA-taxa.
       </Callout>
+      <Products ids={["rorisolering", "inomhustermometer"]} />
 
       <h2>Om vattnet slutar komma – röret har frusit</h2>
       <ol>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Hemberedskap – preppa för en vecka", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/" },
@@ -72,6 +73,7 @@ export default function Content() {
           er. Du får liter vatten, kalorier, kontanter och en lista att handla efter.
         </p>
       </Callout>
+      <Products ids={["vattendunk", "sovsack", "vevradio", "pannlampa"]} />
 
       <h2>Gör en enkel krisplan</h2>
       <p>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Krisinformation.se: Stormar", url: "https://www.krisinformation.se/din-beredskap/rad-vid-kriser/extremvader-och-naturolyckor/stormar-och-ovader/stormar-och-ovader/" },
@@ -71,6 +72,7 @@ export default function Content() {
         Har du egen brunn slutar pumpen när strömmen går, så fyll vatten i tid. Hur mycket ni behöver räknar du ut i{" "}
         <Link href="/kalkylator">kalkylatorn</Link>.
       </p>
+      <Products ids={["spannband", "powerbank", "ficklampa", "batteriradio"]} />
 
       <h2>Huset och tomten: gör det före stormsäsongen</h2>
       <p>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Livsmedelsverket: Elavbrott – så gör du med maten i frysen", url: "https://www.livsmedelsverket.se/livsmedel-och-innehall/tillagning-forvaring-hallbarhet/forvaring/" },
@@ -91,6 +92,7 @@ export default function Content() {
           immunförsvar. Var mer försiktig med kylvaror och färdigmat om någon i hushållet hör till de grupperna.
         </p>
       </Callout>
+      <Products ids={["kyltermometer", "kylklampar"]} />
 
       <h2>Ät i rätt ordning</h2>
       <p>

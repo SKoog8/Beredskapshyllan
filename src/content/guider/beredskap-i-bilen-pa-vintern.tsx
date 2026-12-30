@@ -28,7 +28,7 @@ export default function Content() {
         <li>Varningstriangel och reflexväst</li>
         <li>Spolarvätska för minusgrader</li>
       </ul>
-      <Products ids={["powerbank", "sovsack", "starthjalp"]} />
+      <Products ids={["powerbank", "sovsack", "starthjalp", "snoskyffel-bil", "varningstriangel", "raddningsfilt"]} />
 
       <h2>Håll tanken halvfull</h2>
       <p>

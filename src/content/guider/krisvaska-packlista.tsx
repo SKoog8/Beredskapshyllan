@@ -57,6 +57,7 @@ export default function Content() {
           barn bära sina egna saker. Ställ väskorna nära ytterdörren eller i garderoben i hallen.
         </p>
       </Callout>
+      <Products ids={["ryggsack", "raddningsfilt"]} />
 
       <h2>Håll väskan aktuell</h2>
       <p>

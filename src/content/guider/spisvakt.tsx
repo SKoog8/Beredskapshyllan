@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: För de som behöver extra brandskydd", url: "https://www.mcf.se/sv/rad-till-privatpersoner/brandsakerhet/brandsakerhet-i-hemmet/for-de-som-behover-extra-brandskydd/" },
@@ -134,6 +135,7 @@ export default function Content() {
         <Link href="/guider/beredskap-for-aldre-och-funktionsnedsattning">hemberedskap för äldre och personer med
         funktionsnedsättning</Link>.
       </p>
+      <Products ids={["brandvarnare", "led-ljus"]} />
 
       <Faq
         items={[

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Beredskap för dina husdjur", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/beredskap-for-dina-husdjur/" },
@@ -50,6 +51,7 @@ export default function Content() {
           ensamt hemma om ni utrymmer.
         </p>
       </Callout>
+      <Products ids={["transportbur", "vattendunk"]} />
 
       <h2>Har du lantbruksdjur eller häst?</h2>
       <p>

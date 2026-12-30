@@ -64,7 +64,7 @@ export default function Content() {
         Läs alltid bipacksedeln och följ doseringen, och fråga apoteket om du är osäker på vad som passar dig eller
         barnen. Förvara läkemedel oåtkomligt för barn och lämna gamla läkemedel till apoteket.
       </p>
-      <Products ids={["forsta-hjalpen"]} />
+      <Products ids={["forsta-hjalpen", "febertermometer", "dosett"]} />
 
       <h2>Lär dig första hjälpen</h2>
       <p>

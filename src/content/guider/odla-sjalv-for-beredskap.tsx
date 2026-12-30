@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Odla själv", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/mat/att-odla-sjalv/" },
@@ -53,6 +54,7 @@ export default function Content() {
           Koloniföreningar, studieförbund och odlingsföreningar har kurser och mycket kunskap att dela med sig av.
         </p>
       </Callout>
+      <Products ids={["gronsaksfroer", "regntunna"]} />
 
       <h2>Odla på balkongen</h2>
       <p>

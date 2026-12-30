@@ -49,6 +49,10 @@ for (const g of guides) {
     if ((c.match(/href="\/(guider|fakta)\//g) ?? []).length < 2) warn.push(`${g.slug}: färre än två interna länkar`);
   }
 }
+for (const file of ["src/lib/fakta.ts", "src/lib/checklista.ts"])
+  for (const m of read(file).matchAll(/products: \[(.*)\]/g))
+    for (const [, id] of m[1].matchAll(file.includes("fakta") ? /"([^"]+)"/g : /id: "([^"]+)"/g))
+      if (!productIds.includes(id)) errors.push(`${file}: produkten "${id}" finns inte i data/products.json`);
 for (const f of files) {
   if (!guideSlugs.includes(f)) errors.push(`src/content/guider/${f}.tsx finns men inte i guides.ts`);
   if (!index.includes(`"${f}"`)) errors.push(`${f}: saknas i src/content/guider/index.ts – kör node scripts/gen-content-index.mjs`);

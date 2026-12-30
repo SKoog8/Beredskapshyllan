@@ -35,7 +35,7 @@ export default function Content() {
         <li>Strö på ett nytt lager efter varje besök så att lukten och vätskan binds.</li>
         <li>Knyt ihop påsen när den är ungefär halvfull, så att den inte går sönder när du bär den.</li>
       </ol>
-      <Products ids={["torrdass-pasar"]} />
+      <Products ids={["torrdass-pasar", "campingtoalett"]} />
 
       <h2>Kiss och bajs var för sig</h2>
       <p>

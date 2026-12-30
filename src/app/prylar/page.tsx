@@ -9,11 +9,12 @@ import { pageMeta } from "@/lib/meta";
 export const metadata = pageMeta({
   title: "Prylar för hemberedskap – det här ska du titta efter",
   description:
-    "Vevradio, vattendunkar, stormkök, pannlampor, powerbanks och kolmonoxidvarnare: vad du behöver för hemberedskapen och vad du ska titta efter.",
+    "Vevradio, vattendunk, stormkök, ficklampa, brandvarnare och mer: prylar för hemberedskapen och vad du ska titta efter när du väljer.",
   path: "/prylar",
 });
 
 export default function ProductsPage() {
+  const topics = TOPICS.filter((t) => productsIn(t.slug).length > 0);
   return (
     <Shell>
       <PageIntro eyebrow="Prylar" title="Prylar för hemberedskap">
@@ -23,8 +24,15 @@ export default function ProductsPage() {
         </p>
       </PageIntro>
       <AdNotice className="mt-6" />
-      {TOPICS.filter((t) => productsIn(t.slug).length > 0).map((t) => (
-        <section key={t.slug} className="mt-14">
+      <nav aria-label="Ämnen" className="mt-6 flex flex-wrap gap-2">
+        {topics.map((t) => (
+          <a key={t.slug} href={`#${t.slug}`} className="rounded-full bg-white px-3.5 py-1.5 text-sm font-semibold text-ink/80 hover:text-olive">
+            {t.name}
+          </a>
+        ))}
+      </nav>
+      {topics.map((t) => (
+        <section key={t.slug} id={t.slug} className="mt-14 scroll-mt-6">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-ink mb-5">{t.name}</h2>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {productsIn(t.slug).map((p) => (

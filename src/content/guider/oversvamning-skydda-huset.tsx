@@ -44,6 +44,7 @@ export default function Content() {
         <li>Ha en pump eller ett tillfälligt översvämningsskydd hemma om risken är stor.</li>
         <li>Fotografera rummen och läs villkoren i försäkringen.</li>
       </ul>
+      <Products ids={["drankbar-pump"]} />
 
       <h2>Källaren: det som oftast drabbas</h2>
       <p>

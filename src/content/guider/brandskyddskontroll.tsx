@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Sotning och brandskyddskontroll", url: "https://www.mcf.se/sv/amnesomraden/skydd-mot-olyckor-och-farliga-amnen/stod-till-kommunal-raddningstjanst/brandskydd-och-forebyggande/sotning-och-brandskyddskontroll/" },
@@ -123,6 +124,7 @@ export default function Content() {
         <Link href="/guider/braskamin-som-reservvarme">braskamin som reservvärme</Link> och{" "}
         <Link href="/guider/ved-for-en-vecka">ved för en vecka</Link>.
       </p>
+      <Products ids={["brandvarnare", "kolmonoxidvarnare"]} />
 
       <Faq
         items={[

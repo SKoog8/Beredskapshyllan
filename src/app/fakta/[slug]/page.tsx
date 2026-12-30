@@ -3,10 +3,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Shell from "@/components/Shell";
 import GuideCard from "@/components/GuideCard";
+import { Products } from "@/components/ProductCard";
 import JsonLd from "@/components/JsonLd";
 import { TERMS, term as findTerm, termDescription } from "@/lib/fakta";
 import { guide as findGuide } from "@/lib/guides";
 import { topic as findTopic } from "@/lib/topics";
+import { avstava } from "@/lib/avstava";
 import { SITE_URL } from "@/lib/site";
 import { pageMeta } from "@/lib/meta";
 
@@ -43,7 +45,7 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
         <p className="eyebrow mb-3">
           <Link href={`/amnen/${topic.slug}`} className="hover:underline">{topic.name}</Link>
         </p>
-        <h1 className="text-4xl sm:text-5xl font-extrabold leading-[1.05] text-ink">{t.term}</h1>
+        <h1 className="text-4xl sm:text-5xl font-extrabold leading-[1.05] text-ink">{avstava(t.term)}</h1>
         <p className="mt-5 text-xl text-ink leading-relaxed">{t.short}</p>
         <div className="article mt-6">
           {t.body.map((p) => (
@@ -57,6 +59,12 @@ export default async function TermPage({ params }: { params: Promise<{ slug: str
               {t.source.name}
             </a>
           </p>
+        )}
+        {t.products && (
+          <section className="no-print mt-10">
+            <h2 className="-mb-5 text-lg font-bold text-ink">Rekommenderad utrustning</h2>
+            <Products ids={t.products} />
+          </section>
         )}
         {related.length > 0 && (
           <section className="mt-10">

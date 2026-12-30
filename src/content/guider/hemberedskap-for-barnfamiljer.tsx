@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Hemberedskap", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/" },
@@ -35,6 +36,7 @@ export default function Content() {
           barnen.
         </p>
       </Callout>
+      <Products ids={["febertermometer", "pannlampa"]} />
 
       <h2>Prata med barnen – lagom mycket</h2>
       <p>

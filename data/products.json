@@ -364,6 +364,331 @@
         "Lätt att ta med vid utrymning"
       ],
       "amazon": "https://www.amazon.se/s?k=dokumentv%C3%A4ska+brands%C3%A4ker+vattent%C3%A4t"
+    },
+    {
+      "id": "ficklampa",
+      "name": "Ficklampa med AA-batterier",
+      "topic": "el-och-ljus",
+      "summary": "Lägg en på ett bestämt ställe som alla i hushållet hittar till i mörkret.",
+      "lookFor": [
+        "Vanliga batterier (AA eller AAA)",
+        "Flera ljuslägen",
+        "Tål regn och stötar",
+        "Enkel strömbrytare"
+      ],
+      "amazon": "https://www.amazon.se/s?k=ficklampa+led+AA+batterier"
+    },
+    {
+      "id": "led-ljus",
+      "name": "LED-ljus med batteri",
+      "topic": "el-och-ljus",
+      "summary": "Ger ett mjukt sken utan öppen låga. Ett tryggare alternativ till levande ljus, särskilt med barn, äldre och husdjur hemma.",
+      "lookFor": [
+        "Vanliga batterier, helst AA eller AAA",
+        "Barnsäkert batterilock",
+        "Timer eller strömbrytare som är lätt att nå",
+        "Står stadigt"
+      ],
+      "amazon": "https://www.amazon.se/s?k=led+blockljus+batteridrivna"
+    },
+    {
+      "id": "bensindunk",
+      "name": "Godkänd bensindunk",
+      "topic": "el-och-ljus",
+      "summary": "Till elverket eller som reservdunk i bilen. Kolla först hur stora dunkar du får ha där du bor.",
+      "lookFor": [
+        "Gjord för bensin och UN-märkt",
+        "Högst 5 liter om den ska stå i lägenhet",
+        "Kork som sluter tätt",
+        "Pip som gör det lätt att hälla utan spill"
+      ],
+      "amazon": "https://www.amazon.se/s?k=bensindunk+10+liter"
+    },
+    {
+      "id": "termos",
+      "name": "Ståltermos 1 liter",
+      "topic": "mat",
+      "summary": "Koka en gång och ha varmt vatten till flera måltider. Det sparar bränsle.",
+      "lookFor": [
+        "Rostfritt stål",
+        "Tätt lock",
+        "Bred öppning är lättare att diska",
+        "Tillverkarens uppgift om hur länge den håller värmen"
+      ],
+      "amazon": "https://www.amazon.se/s?k=termos+1+liter+rostfritt+st%C3%A5l"
+    },
+    {
+      "id": "kylklampar",
+      "name": "Kylklampar",
+      "topic": "mat",
+      "summary": "Ha dem i frysen till vardags. Vid ett strömavbrott flyttar du dem till kylen för att hålla maten kall längre.",
+      "lookFor": [
+        "Hårda klampar håller formen",
+        "Flera små är lättare att placera än en stor",
+        "Tål att frysas om många gånger",
+        "Passar i din frys"
+      ],
+      "amazon": "https://www.amazon.se/s?k=kylklampar"
+    },
+    {
+      "id": "kyltermometer",
+      "name": "Kyl- och frystermometer",
+      "topic": "mat",
+      "summary": "Visar om kylen fortfarande är kall nog när strömmen har varit borta. Ställ kylen på 4 °C till vardags.",
+      "lookFor": [
+        "Utan batteri, till exempel med visare",
+        "Mäter både kyl- och frystemperatur",
+        "Tydlig skala",
+        "Går att hänga eller ställa"
+      ],
+      "amazon": "https://www.amazon.se/s?k=kylsk%C3%A5pstermometer+frys"
+    },
+    {
+      "id": "forvaringsburkar",
+      "name": "Täta burkar till torrvaror",
+      "topic": "mat",
+      "summary": "Skyddar pasta, ris, mjöl och havregryn mot fukt och mjölbaggar.",
+      "lookFor": [
+        "Lock med tätning",
+        "Gjorda för livsmedel",
+        "Går att stapla",
+        "Plats för en lapp med datum"
+      ],
+      "amazon": "https://www.amazon.se/s?k=f%C3%B6rvaringsburkar+luftt%C3%A4ta+torrvaror"
+    },
+    {
+      "id": "gronsaksfroer",
+      "name": "Grönsaksfröer",
+      "topic": "mat",
+      "summary": "För dig som vill börja odla. Välj sådant som är lätt att lyckas med, som sallad, rädisor, ärtor och bönor.",
+      "lookFor": [
+        "Sorter som passar svenskt klimat",
+        "Bäst före-datum på påsen",
+        "Odlingsråd på svenska",
+        "Förvara dem svalt och torrt"
+      ],
+      "amazon": "https://www.amazon.se/s?k=gr%C3%B6nsaksfr%C3%B6er"
+    },
+    {
+      "id": "ullunderstall",
+      "name": "Underställ i ull",
+      "topic": "varme",
+      "summary": "Det innersta lagret när huset är kallt. Ull värmer även när den är fuktig.",
+      "lookFor": [
+        "Merinoull kliar oftast mindre",
+        "Hög andel ull",
+        "Rätt storlek – det ska sitta nära kroppen",
+        "Tvättråd som passar dig"
+      ],
+      "amazon": "https://www.amazon.se/s?k=underst%C3%A4ll+merinoull"
+    },
+    {
+      "id": "raddningsfilt",
+      "name": "Räddningsfilt",
+      "topic": "varme",
+      "summary": "Väger nästan ingenting och skyddar mot vind och väta. Bra i krisväskan och bilen, men den ersätter inte filtar eller sovsäck.",
+      "lookFor": [
+        "Stor nog för en vuxen",
+        "En per person",
+        "Tunn folie är oftast för engångsbruk",
+        "Ha den lätt att nå"
+      ],
+      "amazon": "https://www.amazon.se/s?k=r%C3%A4ddningsfilt"
+    },
+    {
+      "id": "handvarmare",
+      "name": "Handvärmare",
+      "topic": "varme",
+      "summary": "Skön hjälp för kalla händer utomhus eller i ett kallt hus.",
+      "lookFor": [
+        "Engångs, återanvändbar eller laddbar",
+        "Hur länge den värmer enligt tillverkaren",
+        "Laddbara behöver el eller powerbank",
+        "Lägg den inte direkt mot huden"
+      ],
+      "amazon": "https://www.amazon.se/s?k=handv%C3%A4rmare"
+    },
+    {
+      "id": "inomhustermometer",
+      "name": "Inomhustermometer med batteri",
+      "topic": "varme",
+      "summary": "Följ hur snabbt huset kyls ut, och håll koll där vattenrören är mest utsatta. Bra i värmebölja också.",
+      "lookFor": [
+        "Batteri eller helt utan el",
+        "Lätt att läsa av",
+        "Gärna flera, till olika rum",
+        "Minne för lägsta temperatur"
+      ],
+      "amazon": "https://www.amazon.se/s?k=inomhustermometer+hygrometer"
+    },
+    {
+      "id": "tatningslist",
+      "name": "Tätningslist till fönster och dörrar",
+      "topic": "varme",
+      "summary": "Minskar draget, så att värmen stannar längre i rummet. Täta aldrig ventilationen.",
+      "lookFor": [
+        "Rätt tjocklek för springan",
+        "Självhäftande",
+        "Gummi (EPDM) håller ofta längre än skumplast",
+        "Fönstret ska gå att öppna"
+      ],
+      "amazon": "https://www.amazon.se/s?k=t%C3%A4tningslist+f%C3%B6nster+d%C3%B6rr+sj%C3%A4lvh%C3%A4ftande"
+    },
+    {
+      "id": "rorisolering",
+      "name": "Rörisolering",
+      "topic": "vatten",
+      "summary": "Isolerar vattenledningar i kalla utrymmen som krypgrund, garage och källare. Den bromsar kylan men stoppar den inte.",
+      "lookFor": [
+        "Rätt innerdiameter för röret",
+        "Slitsad, så att den går att trä på",
+        "Tejp till skarvarna",
+        "Avsedd för vattenrör"
+      ],
+      "amazon": "https://www.amazon.se/s?k=r%C3%B6risolering+vattenr%C3%B6r"
+    },
+    {
+      "id": "regntunna",
+      "name": "Regntunna med lock och kran",
+      "topic": "vatten",
+      "summary": "Vatten till toalett, disk och odling, så att dricksvattnet räcker längre. Drick inte regnvatten utan rening.",
+      "lookFor": [
+        "Lock som sitter fast – viktigt om det finns barn",
+        "Kran nära botten",
+        "Stadig sockel",
+        "Anslutning till stuprör"
+      ],
+      "amazon": "https://www.amazon.se/s?k=regnvattentunna+med+kran"
+    },
+    {
+      "id": "drankbar-pump",
+      "name": "Dränkbar pump",
+      "topic": "vatten",
+      "summary": "Pumpar bort vatten från källaren. Den behöver el, så den hjälper bara om strömmen finns kvar eller om du har reservkraft.",
+      "lookFor": [
+        "Gjord för smutsvatten",
+        "Lyfthöjd som räcker ut från källaren",
+        "Automatisk start med flottör",
+        "Slang som passar pumpen"
+      ],
+      "amazon": "https://www.amazon.se/s?k=dr%C3%A4nkbar+pump+smutsvatten"
+    },
+    {
+      "id": "febertermometer",
+      "name": "Febertermometer",
+      "topic": "hygien-och-halsa",
+      "summary": "Hör till hemapoteket. Kolla batteriet när du går igenom förrådet.",
+      "lookFor": [
+        "Digital och lätt att läsa av",
+        "CE-märkt",
+        "Batteri som går att byta",
+        "Passar den ålder den ska användas för"
+      ],
+      "amazon": "https://www.amazon.se/s?k=febertermometer+digital"
+    },
+    {
+      "id": "dosett",
+      "name": "Dosett",
+      "topic": "hygien-och-halsa",
+      "summary": "Håller ordning på veckans tabletter och är lätt att ta med. Fråga apoteket vilka av dina mediciner som kan ligga i dosett.",
+      "lookFor": [
+        "Fack för alla tider på dygnet du behöver",
+        "Lätt att öppna för den som ska använda den",
+        "Lock som håller stängt i väskan",
+        "Tydlig märkning av dagarna"
+      ],
+      "amazon": "https://www.amazon.se/s?k=dosett+medicin"
+    },
+    {
+      "id": "campingtoalett",
+      "name": "Campingtoalett eller toaletthink",
+      "topic": "hygien-och-halsa",
+      "summary": "Ett stadigare alternativ till hink och påse, särskilt för barn, äldre och den som har svårt att sitta lågt.",
+      "lookFor": [
+        "Sits och lock som sluter tätt",
+        "Bekväm sitthöjd",
+        "Klarar vikten på den som ska använda den",
+        "Lätt att tömma och rengöra"
+      ],
+      "amazon": "https://www.amazon.se/s?k=campingtoalett+hink"
+    },
+    {
+      "id": "ryggsack",
+      "name": "Ryggsäck till krisväskan",
+      "topic": "grunderna",
+      "summary": "Lättare att bära långt än en väska. Har ni redan en som passar räcker den bra.",
+      "lookFor": [
+        "30–40 liter räcker ofta för en vuxen",
+        "Regnskydd",
+        "Midjebälte som avlastar axlarna",
+        "En per person som orkar bära"
+      ],
+      "amazon": "https://www.amazon.se/s?k=vandringsryggs%C3%A4ck+40+liter"
+    },
+    {
+      "id": "kompass",
+      "name": "Kompass",
+      "topic": "grunderna",
+      "summary": "Hittar rätt tillsammans med en papperskarta när mobilen är urladdad. Öva innan du behöver den.",
+      "lookFor": [
+        "Genomskinlig platta med linjal",
+        "Vätskefylld nål som stannar snabbt",
+        "Snöre",
+        "Tydliga markeringar"
+      ],
+      "amazon": "https://www.amazon.se/s?k=kompass+orientering"
+    },
+    {
+      "id": "spannband",
+      "name": "Spännband",
+      "topic": "grunderna",
+      "summary": "Surra fast studsmatta, utemöbler och annat löst innan det blåser upp.",
+      "lookFor": [
+        "Märkt med SS-EN 12195-2",
+        "Spärr som är lätt att lossa",
+        "Längd som räcker runt det du ska säkra",
+        "Något stadigt att fästa i"
+      ],
+      "amazon": "https://www.amazon.se/s?k=sp%C3%A4nnband+med+sp%C3%A4rr"
+    },
+    {
+      "id": "snoskyffel-bil",
+      "name": "Hopfällbar snöskyffel till bilen",
+      "topic": "grunderna",
+      "summary": "Skotta fram hjulen – och håll avgasröret fritt från snö om du står still med motorn igång.",
+      "lookFor": [
+        "Ryms i bagageutrymmet",
+        "Blad i metall eller stark plast",
+        "Skaft som låser ordentligt",
+        "Grepp som fungerar med vantar"
+      ],
+      "amazon": "https://www.amazon.se/s?k=sn%C3%B6skyffel+bil+hopf%C3%A4llbar"
+    },
+    {
+      "id": "varningstriangel",
+      "name": "Varningstriangel och reflexväst",
+      "topic": "grunderna",
+      "summary": "Gör dig synlig om bilen blir stående. Ha västen i kupén, så att du kan ta på den innan du går ut.",
+      "lookFor": [
+        "Triangel märkt med E 27 (ECE R27)",
+        "Väst enligt EN ISO 20471",
+        "En väst per person i bilen",
+        "Fällbar triangel i fodral"
+      ],
+      "amazon": "https://www.amazon.se/s?k=varningstriangel+reflexv%C3%A4st"
+    },
+    {
+      "id": "transportbur",
+      "name": "Transportbur till husdjuret",
+      "topic": "grunderna",
+      "summary": "Gör det möjligt att få med katten eller den lilla hunden om ni måste lämna hemmet. Låt djuret vänja sig i förväg.",
+      "lookFor": [
+        "Djuret kan stå, vända sig och ligga",
+        "Bra ventilation",
+        "Lås som håller",
+        "Lätt att rengöra"
+      ],
+      "amazon": "https://www.amazon.se/s?k=transportbur+katt"
     }
   ]
 }

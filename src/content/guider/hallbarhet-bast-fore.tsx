@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Livsmedelsverket: Bäst före och sista förbrukningsdag", url: "https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/tips/vad-betyder-datummarkningen/" },
@@ -67,6 +68,7 @@ export default function Content() {
         mjölbaggar och fukt inte kommer åt dem. Nötter och fullkornsprodukter innehåller fett som kan härskna, så de
         håller kortare tid. Knäckebröd kan bli mjukt men är fortfarande ätbart.
       </p>
+      <Products ids={["forvaringsburkar"]} />
 
       <h2>Förvara rätt så håller maten längre</h2>
       <ul>

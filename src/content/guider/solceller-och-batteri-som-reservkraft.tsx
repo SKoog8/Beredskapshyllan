@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
 ];
@@ -56,6 +57,7 @@ export default function Content() {
         <a href="https://smartstyra.se/guider/solceller-och-batteri" target="_blank" rel="noopener">Smartstyra</a> en
         guide om det.
       </p>
+      <Products ids={["kraftstation", "solcellsladdare"]} />
 
       <Faq
         items={[

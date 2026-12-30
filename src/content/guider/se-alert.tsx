@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: SE-Alert – viktigt meddelande direkt i mobilen", url: "https://www.mcf.se/sv/rad-till-privatpersoner/skyddsrum-utrymning-och-varningssystem/viktigt-meddelande-till-allmanheten-vma-och-andra-varningar/se-alert/" },
@@ -102,6 +103,7 @@ export default function Content() {
         batteri, sol eller vev – läs mer om att <Link href="/guider/valj-vevradio">välja vevradio</Link>. Fler sätt att få
         information finns i guiden om <Link href="/guider/kommunikation-i-kris">kommunikation i kris</Link>.
       </p>
+      <Products ids={["vevradio", "batteriradio"]} />
 
       <Faq
         items={[

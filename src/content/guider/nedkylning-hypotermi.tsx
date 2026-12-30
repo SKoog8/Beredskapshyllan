@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Issäkerhetsrådet: Nedkylning (Peter Lundgren och Andreas Claesson)", url: "https://www.issakerhet.se/nedkylning/" },
@@ -71,6 +72,7 @@ export default function Content() {
         <li>Vinterbada aldrig ensam, och avstå om du inte är frisk.</li>
         <li>Ät och drick – kroppen behöver energi för att hålla värmen.</li>
       </ul>
+      <Products ids={["ullunderstall", "sovsack"]} />
 
       <h2>Nedkylning inomhus vid strömavbrott</h2>
       <p>

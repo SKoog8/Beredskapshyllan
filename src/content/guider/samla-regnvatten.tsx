@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Tvätt och toalett i kris", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/vatten/hygien-tvatt-och-toalett/" },
@@ -29,6 +30,7 @@ export default function Content() {
         <li>Ställ tunnan på en stadig sockel så att du kan få in en hink eller kanna under kranen.</li>
         <li>Töm tunnan inför vintern så att den inte fryser sönder.</li>
       </ul>
+      <Products ids={["regntunna"]} />
 
       <h2>Kan man dricka regnvatten?</h2>
       <p>

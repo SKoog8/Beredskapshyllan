@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Energimyndigheten: Värme i villan vid el- och värmeavbrott (broschyr, kopia hos Storumans kommun)", url: "https://www.storuman.se/contentassets/978dc7d8203e479687a8f2a0e128e6f0/varme_i_villan.pdf" },
@@ -76,6 +77,7 @@ export default function Content() {
         <li>Ordna en värmekälla som fungerar utan el, om huset tillåter det.</li>
         <li>Fråga försäkringsbolaget vad som krävs av dig för att undvika frysskador.</li>
       </ul>
+      <Products ids={["inomhustermometer", "sovsack"]} />
 
       <Faq
         items={[

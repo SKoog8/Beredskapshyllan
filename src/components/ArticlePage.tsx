@@ -1,3 +1,4 @@
+import { avstava } from "@/lib/avstava";
 import Link from "next/link";
 import Header from "./Header";
 import Footer from "./Footer";
@@ -49,8 +50,7 @@ export default function ArticlePage({ title, subtitle, path, guide, sources, chi
           </nav>
         )}
         <h1 className="text-4xl sm:text-5xl font-extrabold leading-[1.08] text-ink">
-          {/* Mjukt bindestreck: orden är för breda för smala mobiler */}
-          {title.replace(/(brandskydds|beredskaps|mönstrings|kolmonoxid|försvars|bostadsrätts|funktions|avbrotts|krisberedskaps|informations|trygghets)(kontroll|lager|pärm|underlag|varnare|organisation|förening|nedsättning|ersättning|ansvar|punkt|hyllan)/gi, "$1\u00AD$2")}
+          {avstava(title)}
         </h1>
         <p className="mt-5 text-lg sm:text-xl text-ink/70 leading-relaxed">{subtitle}</p>
         {guide && (

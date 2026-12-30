@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Mängd brandfarlig vätska och gas du får förvara hemma", url: "https://www.mcf.se/sv/rad-till-privatpersoner/brandsakerhet/brandfarliga-gaser-och-vatskor-i-hem--och-fritidsmiljo/mangd-brandfarlig-vatska-och-gas-du-far-forvara-hemma/" },
@@ -94,6 +95,7 @@ export default function Content() {
           svalna helt, fyll på, stäng flaskan och ställ undan den innan du tänder.
         </p>
       </Callout>
+      <Products ids={["bensindunk"]} />
 
       <h2>Hur mycket bränsle behövs för en vecka?</h2>
       <p>

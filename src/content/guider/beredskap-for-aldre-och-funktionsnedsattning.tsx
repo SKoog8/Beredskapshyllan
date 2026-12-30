@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 
 export const sources = [
   { name: "Myndigheten för civilt försvar: Extra stöd", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/extra-stod/" },
@@ -54,6 +55,7 @@ export default function Content() {
         <li>Ha extra batterier till hörapparater och laddade reservbatterier till hjälpmedel.</li>
         <li>Placera ficklampor på flera ställen så att du alltid har en nära till hands.</li>
       </ul>
+      <Products ids={["ficklampa", "dosett"]} />
 
       <h2>Information du kan ta till dig</h2>
       <p>
