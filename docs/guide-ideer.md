@@ -94,7 +94,7 @@ hoppas avsnittet över. Kontrollera årets datum och tema på mcf.se innan du sk
 - [x] Stänga ner sommarstugan inför vintern: vatten, el, mat och brandsäkerhet (sökord "stänga ner sommarstugan"; Search Console dec 2026: plats 7 utan egen sida. Länka från `beredskap-i-fritidshuset`) → `stanga-sommarstugan`
 - [x] Matförråd vid kris – vad ska finnas i skafferiet? (sökord "matförråd kris", Livsmedelsverkets lista) → `matforrad-vid-kris`
 - [x] Är det 72 timmar eller en vecka som gäller? (MCF tar upp frågan i sina vanliga frågor) → `72-timmar-eller-en-vecka`
-- [ ] Beredskapslista – det viktigaste på en sida att skriva ut (sökord "beredskapslista")
+- [x] Beredskapslista – det viktigaste på en sida att skriva ut (sökord "beredskapslista") → `beredskapslista`
 - [ ] Långvarigt strömavbrott – vad gör man timme för timme? (sökord "strömavbrott vad göra")
 - [x] Ved: hur mycket behövs för en vecka och hur du förvarar den → `ved-for-en-vecka`
 - [x] Hemberedskap på budget – det viktigaste för under 1 000 kr → `hemberedskap-pa-budget` (skriven utan prisgränser)

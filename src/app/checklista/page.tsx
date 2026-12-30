@@ -65,6 +65,8 @@ export default function ChecklistPage() {
           <li>
             Skriv ut listan och sätt den på kylskåpet eller i förrådet. Gå igenom den ett par gånger om året, till
             exempel under Beredskapsveckan på hösten.
+            Vill du ha en kortare variant med plats för telefonnummer? Skriv ut{" "}
+            <Link href="/guider/beredskapslista">beredskapslistan på en sida</Link>.
           </li>
           <li>
             Vill du veta mängderna för just er familj? Använd <Link href="/min-beredskap">Min beredskap</Link> eller{" "}

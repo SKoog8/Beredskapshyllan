@@ -20,6 +20,7 @@ try {
       html
         .replace(/<!--[\s\S]*?-->/g, "")
         .replace(/<script[\s\S]*?<\/script>/g, "")
+        .replace(/<style[\s\S]*?<\/style>/g, "")
         .replace(/<span[^>]*aria-hidden="true"[^>]*>[\s\S]*?<\/span>/g, "")
         .replace(/<summary[^>]*>([\s\S]*?)<\/summary>/g, "\n### $1\n")
         .replace(/<h2[^>]*>([\s\S]*?)<\/h2>/g, "\n## $1\n")

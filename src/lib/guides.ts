@@ -1030,6 +1030,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-29",
     minutes: 4,
   },
+  {
+    slug: "beredskapslista",
+    title: "Beredskapslista: det viktigaste på en sida att skriva ut",
+    seoTitle: "Beredskapslista att skriva ut",
+    description:
+      "Beredskapslista att skriva ut: det viktigaste för en vecka hemma, nummer att ringa och rader för era egna uppgifter. Bygger på myndigheternas råd.",
+    topic: "grunderna",
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    minutes: 4,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);
