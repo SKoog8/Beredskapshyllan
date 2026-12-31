@@ -58,6 +58,7 @@ import * as g_krismeny_for_en_vecka from "./krismeny-for-en-vecka";
 import * as g_krisplan_for_familjen from "./krisplan-for-familjen";
 import * as g_krisvaska_packlista from "./krisvaska-packlista";
 import * as g_laga_mat_utan_el from "./laga-mat-utan-el";
+import * as g_langvarigt_stromavbrott from "./langvarigt-stromavbrott";
 import * as g_matforrad_vid_kris from "./matforrad-vid-kris";
 import * as g_mobilen_i_kris from "./mobilen-i-kris";
 import * as g_monstring_och_monstringsunderlaget from "./monstring-och-monstringsunderlaget";
@@ -158,6 +159,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "krisplan-for-familjen": g_krisplan_for_familjen,
   "krisvaska-packlista": g_krisvaska_packlista,
   "laga-mat-utan-el": g_laga_mat_utan_el,
+  "langvarigt-stromavbrott": g_langvarigt_stromavbrott,
   "matforrad-vid-kris": g_matforrad_vid_kris,
   "mobilen-i-kris": g_mobilen_i_kris,
   "monstring-och-monstringsunderlaget": g_monstring_och_monstringsunderlaget,

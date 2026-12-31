@@ -1041,6 +1041,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-30",
     minutes: 4,
   },
+  {
+    slug: "langvarigt-stromavbrott",
+    title: "Långvarigt strömavbrott: vad gör man timme för timme?",
+    seoTitle: "Strömavbrott – vad gör man timme för timme?",
+    description:
+      "Vad gör man vid ett långt strömavbrott? Följ stegen från första kvarten till efter ett dygn: säkringar, vatten, radio, mat, värme och när ni bör flytta.",
+    topic: "el-och-ljus",
+    published: "2026-12-31",
+    updated: "2026-12-31",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

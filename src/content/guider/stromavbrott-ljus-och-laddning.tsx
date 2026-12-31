@@ -15,6 +15,8 @@ export default function Content() {
         Gudrun och Per eller Alfrida – påverkar allt: ljus, värme, vatten, matlagning och möjligheten att få information.
         Med rätt saker hemma blir det mycket lättare att klara. Har SMHI varnat för oväder? Börja med{" "}
         <Link href="/guider/forbered-huset-for-storm">checklistan inför storm</Link>.
+        Är strömmen redan borta? Följ guiden om{" "}
+        <Link href="/guider/langvarigt-stromavbrott">långvarigt strömavbrott timme för timme</Link>.
       </p>
 
       <h2>Ljus: pannlampor först</h2>

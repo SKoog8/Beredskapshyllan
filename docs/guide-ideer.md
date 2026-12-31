@@ -95,7 +95,7 @@ hoppas avsnittet över. Kontrollera årets datum och tema på mcf.se innan du sk
 - [x] Matförråd vid kris – vad ska finnas i skafferiet? (sökord "matförråd kris", Livsmedelsverkets lista) → `matforrad-vid-kris`
 - [x] Är det 72 timmar eller en vecka som gäller? (MCF tar upp frågan i sina vanliga frågor) → `72-timmar-eller-en-vecka`
 - [x] Beredskapslista – det viktigaste på en sida att skriva ut (sökord "beredskapslista") → `beredskapslista`
-- [ ] Långvarigt strömavbrott – vad gör man timme för timme? (sökord "strömavbrott vad göra")
+- [x] Långvarigt strömavbrott – vad gör man timme för timme? (sökord "strömavbrott vad göra") → `langvarigt-stromavbrott`
 - [x] Ved: hur mycket behövs för en vecka och hur du förvarar den → `ved-for-en-vecka`
 - [x] Hemberedskap på budget – det viktigaste för under 1 000 kr → `hemberedskap-pa-budget` (skriven utan prisgränser)
 - [x] Batterier för beredskap: AA, AAA och laddbara – vad håller längst? → `batterier-for-beredskap`
