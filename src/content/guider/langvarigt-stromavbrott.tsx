@@ -9,7 +9,7 @@ export const sources = [
   { name: "Energimyndigheten: Inget vatten i kranen – så förbereder du dig", url: "https://www.energimyndigheten.se/energiberedskap/hushall/elavbrott/inget-vatten-i-kranen--sa-forbereder-du-dig/" },
   { name: "Energimyndigheten: Tips – så bor du kvar vid ett längre värmeavbrott", url: "https://www.energimyndigheten.se/energiberedskap/hushall/elavbrott/tips--sa-bor-du-kvar-vid-ett-langre-varmeavbrott/" },
   { name: "Energimyndigheten: Laga mat utan el eller gas – så gör du det säkert", url: "https://www.energimyndigheten.se/energiberedskap/hushall/elavbrott/laga-mat-utan-el--sa-gor-du-det-sakert/" },
-  { name: "Energimyndigheten: Värme i lägenheten vid elavbrott (broschyr, ET 2019:11)", url: "https://energimyndigheten.a-w2m.se/System/TemplateView.aspx?p=Arkitektkopia&id=bc3dd45d915844efa78bf431a06bbc4b" },
+  { name: "Energimyndigheten: Värme i villan vid längre elavbrott (broschyr, ET 2019:12)", url: "https://energimyndigheten.a-w2m.se/System/TemplateView.aspx?p=Arkitektkopia&id=16e894e9c3b94b7db363bf4d2105a049" },
   { name: "Livsmedelsverket: Elavbrott – så gör du med maten i kylskåpet", url: "https://www.livsmedelsverket.se/livsmedel-och-innehall/tillagning-forvaring-hallbarhet/elavbrott--sa-gor-du-med-maten-i-kylskapet/" },
   { name: "Myndigheten för civilt försvar: Tillgång till värme i kris", url: "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/tillgang-till-varme-i-kris/" },
   { name: "Krisinformation.se: Trygghetspunkter", url: "https://www.krisinformation.se/din-beredskap/skydd-och-hjalp/trygghetspunkter/" },
