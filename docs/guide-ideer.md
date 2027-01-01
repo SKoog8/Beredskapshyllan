@@ -136,6 +136,7 @@ hoppas avsnittet över. Kontrollera årets datum och tema på mcf.se innan du sk
 - [x] AI-hotet och hemberedskap (NCSC, MPF) → `ai-hotet-och-hemberedskap`
 - [x] AI-bedrägerier med klonad röst och kodord i familjen → `ai-bedragerier-klonad-rost`
 - [x] Sam Altmans beredskapslager jämfört med svenska råd (uppdatera om nya uppgifter kommer) → `sam-altmans-beredskapslager`
+- [x] Skotta taket: när behövs det, hur görs det säkert och vad gäller för istappar och försäkring? (sökord "skotta taket", "snö på taket") → `skotta-taket`
 
 ### Faktaord
 - [x] Krigsplacering → `/fakta/krigsplacering`
@@ -151,6 +152,7 @@ hoppas avsnittet över. Kontrollera årets datum och tema på mcf.se innan du sk
 - [x] Komforttemperatur (sovsäck) → `/fakta/komforttemperatur`
 - [x] Frivilliga försvarsorganisationer → `/fakta/frivilliga-forsvarsorganisationer`
 - [x] Sotning → `/fakta/sotning`
+- [x] Snölast → `/fakta/snolast`
 
 ## Klara
 - [x] Hemberedskap för en vecka

@@ -74,6 +74,7 @@ import * as g_sam_altmans_beredskapslager from "./sam-altmans-beredskapslager";
 import * as g_samla_regnvatten from "./samla-regnvatten";
 import * as g_se_alert from "./se-alert";
 import * as g_skogsbrand_nara_hemmet from "./skogsbrand-nara-hemmet";
+import * as g_skotta_taket from "./skotta-taket";
 import * as g_skyddsrum from "./skyddsrum";
 import * as g_snooveder_hemma from "./snooveder-hemma";
 import * as g_solceller_och_batteri_som_reservkraft from "./solceller-och-batteri-som-reservkraft";
@@ -175,6 +176,7 @@ export const CONTENT: Record<string, GuideContent> = {
   "samla-regnvatten": g_samla_regnvatten,
   "se-alert": g_se_alert,
   "skogsbrand-nara-hemmet": g_skogsbrand_nara_hemmet,
+  "skotta-taket": g_skotta_taket,
   "skyddsrum": g_skyddsrum,
   "snooveder-hemma": g_snooveder_hemma,
   "solceller-och-batteri-som-reservkraft": g_solceller_och_batteri_som_reservkraft,

@@ -1052,6 +1052,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2026-12-31",
     minutes: 5,
   },
+  {
+    slug: "skotta-taket",
+    title: "Skotta taket: när behövs det och hur gör du det säkert?",
+    seoTitle: "Skotta taket: när behövs det och hur gör man?",
+    description:
+      "De flesta villatak klarar snön utan skottning. Läs när du behöver skotta taket, hur det görs säkert och vad som gäller för istappar och försäkring.",
+    topic: "grunderna",
+    published: "2027-01-01",
+    updated: "2027-01-01",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

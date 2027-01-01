@@ -105,6 +105,8 @@ export default function Content() {
           ut.</li>
         <li>Gå aldrig nära elledningar som har hamnat på marken. De kan vara strömförande och livsfarliga.</li>
         <li>Var försiktig i skogen, där skadade träd kan falla plötsligt.</li>
+        <li>Titta efter snö och istappar som kan falla från taket. Läs när du behöver{" "}
+          <Link href="/guider/skotta-taket">skotta taket</Link> och hur det görs säkert.</li>
         <li>Hör efter hur grannarna har det, särskilt de som är äldre eller bor ensamma.</li>
       </ul>
       <p>

@@ -842,6 +842,19 @@ export const TERMS: Term[] = [
     related: ["raddningsfilt"],
     source: { name: "Rab: Sleeping bag temperature ratings explained", url: "https://rab.equipment/eu/rab-lab/sleeping-bag-temperature-ratings-explained" },
   },
+  {
+    slug: "snolast",
+    term: "Snölast",
+    short: "Tyngden av snö som en byggnad ska tåla, räknad per kvadratmeter.",
+    description: "Snölast är tyngden av snö som en byggnad ska tåla. Den beror på var huset står och hur taket ser ut. Läs hur snölasten bestäms i Sverige.",
+    body: [
+      "Boverket har en karta som delar in Sverige i zoner med olika snölast på mark. Värdet för taket räknas sedan fram utifrån bland annat takets form, hur vinden driver snön och hur mycket värme som läcker ut. Snö som driver ihop sig, eller regn som faller på snön, kan öka lasten.",
+      "Tak ska byggas för en snölast som återkommer i genomsnitt en gång på 50 år, med en säkerhetsmarginal. Därför behöver de flesta villatak inte skottas, enligt Boverket, om taket är rätt byggt och underhållet.",
+    ],
+    topic: "grunderna",
+    guides: ["skotta-taket", "snooveder-hemma"],
+    source: { name: "Boverket: Snölaster", url: "https://www.boverket.se/sv/PBL-kunskapsbanken/regler-om-byggande/barformaga-stadga-bestandighet/laster/snolaster/" },
+  },
 ];
 
 export const term = (slug: string) => TERMS.find((t) => t.slug === slug);
