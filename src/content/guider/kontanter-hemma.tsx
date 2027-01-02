@@ -30,7 +30,8 @@ export default function Content() {
         <li>
           <strong>Fysiska kort och pinkoder lätt tillgängliga</strong>. Betalar du vanligtvis med mobilen behöver du
           ändå ha kortet med dig om mobilen laddar ur. Kortets chip kan i vissa fall användas för betalningar även när
-          terminalen inte har kontakt med banken.
+          terminalen inte har kontakt med banken. Läs mer om att{" "}
+          <Link href="/guider/betala-med-kort-offline">betala med kort offline</Link>.
         </li>
         <li>
           <strong>Cirka 1 000 kronor i kontanter per vuxen</strong>, i blandade valörer.

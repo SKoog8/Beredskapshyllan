@@ -1063,6 +1063,17 @@ export const GUIDES: GuideMeta[] = [
     updated: "2027-01-01",
     minutes: 5,
   },
+  {
+    slug: "betala-med-kort-offline",
+    title: "Betala med kort offline: så fungerar det när internet ligger nere",
+    seoTitle: "Betala med kort offline när internet ligger nere",
+    description:
+      "Med fysiskt kort och pinkod kan du ofta köpa mat, läkemedel och drivmedel även när internet ligger nere. Se vilka kort som fungerar och vilka gränser som finns.",
+    topic: "pengar",
+    published: "2027-01-02",
+    updated: "2027-01-02",
+    minutes: 5,
+  },
 ];
 
 export const guide = (slug: string) => GUIDES.find((g) => g.slug === slug);

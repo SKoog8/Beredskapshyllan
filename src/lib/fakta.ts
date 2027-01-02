@@ -279,11 +279,28 @@ export const TERMS: Term[] = [
       "Riksbanken uppmanar också till att använda kontanter regelbundet i vardagen, så att kontanthanteringen hålls i gång och fungerar i en kris.",
     ],
     topic: "pengar",
-    guides: ["kontanter-hemma", "giltiga-sedlar-och-mynt", "ekonomisk-beredskap", "viktiga-papper-i-kris"],
-    related: ["hemberedskap"],
+    guides: ["kontanter-hemma", "betala-med-kort-offline", "giltiga-sedlar-och-mynt", "ekonomisk-beredskap", "viktiga-papper-i-kris"],
+    related: ["offlinebetalning", "hemberedskap"],
     source: {
       name: "Riksbanken",
       url: "https://www.riksbank.se/sv/betalningar--kontanter/betalningsberedskap/rekommendationer-till-allmanheten/",
+    },
+  },
+  {
+    slug: "offlinebetalning",
+    term: "Offlinebetalning",
+    short: "Ett kortköp som godkänns av kortets chip när butiken saknar kontakt med banken.",
+    description: "Offlinebetalning är ett kortköp som godkänns av kortets chip när butiken saknar kontakt med banken. Det kräver fysiskt kort och pinkod.",
+    body: [
+      "Vid en offlinebetalning sätter du in kortet i terminalen och slår din pinkod. Chipet kan då godkänna köpet upp till en viss gräns. Köpet sparas i terminalen och skickas vidare när uppkopplingen fungerar igen. Det går inte att blippa offline.",
+      "Sedan den 1 juli 2026 finns utökade möjligheter att köpa livsmedel, läkemedel och drivmedel offline i Sverige. Det bygger på en överenskommelse mellan Riksbanken och bland annat banker, kortnätverk och handeln, och ska fungera vid störningar i datakommunikationen i upp till sju dagar.",
+    ],
+    topic: "pengar",
+    guides: ["betala-med-kort-offline", "kontanter-hemma"],
+    related: ["betalningsberedskap"],
+    source: {
+      name: "Riksbanken",
+      url: "https://www.riksbank.se/sv/betalningar--kontanter/betalningsberedskap/offlinebetalningar/",
     },
   },
   {
